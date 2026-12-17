@@ -1,0 +1,2741 @@
+{
+  "brief_claim_ids": [],
+  "claims": [],
+  "contradictions": [],
+  "coverage": {
+    "east_catalysts_risks": {
+      "cost_usd": 0.0,
+      "error": "success",
+      "ok": false
+    },
+    "east_launches_prices": {
+      "cost_usd": 0.0,
+      "error": "success",
+      "ok": false
+    },
+    "government_watch": {
+      "cost_usd": 0.0,
+      "error": "success",
+      "ok": false
+    },
+    "market_baseline": {
+      "cost_usd": 0.0,
+      "error": "success",
+      "ok": false
+    },
+    "metro_watch": {
+      "cost_usd": 0.0,
+      "error": "success",
+      "ok": false
+    },
+    "north_south_west": {
+      "cost_usd": 0.0,
+      "error": "success",
+      "ok": false
+    },
+    "social_signals": {
+      "cost_usd": 0.0,
+      "error": "success",
+      "ok": false
+    }
+  },
+  "feeds": {
+    "failed": [
+      {
+        "reason": "no response",
+        "source": "gnews:Varthur Bengaluru",
+        "url": "https://news.google.com/rss/search?q=Varthur+Bengaluru+when:3d&hl=en-IN&gl=IN&ceid=IN:en"
+      },
+      {
+        "reason": "no response",
+        "source": "gnews:Hoskote real estate",
+        "url": "https://news.google.com/rss/search?q=Hoskote+real+estate+when:3d&hl=en-IN&gl=IN&ceid=IN:en"
+      },
+      {
+        "reason": "no response",
+        "source": "gnews:KR Puram Bengaluru metro",
+        "url": "https://news.google.com/rss/search?q=KR+Puram+Bengaluru+metro+when:3d&hl=en-IN&gl=IN&ceid=IN:en"
+      },
+      {
+        "reason": "no response",
+        "source": "gnews:Old Madras Road Bengaluru",
+        "url": "https://news.google.com/rss/search?q=Old+Madras+Road+Bengaluru+when:3d&hl=en-IN&gl=IN&ceid=IN:en"
+      },
+      {
+        "reason": "no response",
+        "source": "gnews:Marathahalli Bellandur Outer Ring Road",
+        "url": "https://news.google.com/rss/search?q=Marathahalli+Bellandur+Outer+Ring+Road+when:3d&hl=en-IN&gl=IN&ceid=IN:en"
+      },
+      {
+        "reason": "no response",
+        "source": "gnews:Namma Metro BMRCL",
+        "url": "https://news.google.com/rss/search?q=Namma+Metro+BMRCL+when:3d&hl=en-IN&gl=IN&ceid=IN:en"
+      },
+      {
+        "reason": "no response",
+        "source": "gnews:Bengaluru suburban rail K-RIDE",
+        "url": "https://news.google.com/rss/search?q=Bengaluru+suburban+rail+K-RIDE+when:3d&hl=en-IN&gl=IN&ceid=IN:en"
+      },
+      {
+        "reason": "no response",
+        "source": "gnews:Peripheral Ring Road Bengaluru Business Corridor",
+        "url": "https://news.google.com/rss/search?q=Peripheral+Ring+Road+Bengaluru+Business+Corridor+when:3d&hl=en-IN&gl=IN&ceid=IN:en"
+      },
+      {
+        "reason": "no response",
+        "source": "gnews:Satellite Town Ring Road Bengaluru",
+        "url": "https://news.google.com/rss/search?q=Satellite+Town+Ring+Road+Bengaluru+when:3d&hl=en-IN&gl=IN&ceid=IN:en"
+      },
+      {
+        "reason": "no response",
+        "source": "gnews:BWSSB Cauvery water Bengaluru",
+        "url": "https://news.google.com/rss/search?q=BWSSB+Cauvery+water+Bengaluru+when:3d&hl=en-IN&gl=IN&ceid=IN:en"
+      },
+      {
+        "reason": "no response",
+        "source": "gnews:Greater Bengaluru Authority",
+        "url": "https://news.google.com/rss/search?q=Greater+Bengaluru+Authority+when:3d&hl=en-IN&gl=IN&ceid=IN:en"
+      },
+      {
+        "reason": "no response",
+        "source": "gnews:Karnataka RERA",
+        "url": "https://news.google.com/rss/search?q=Karnataka+RERA+when:3d&hl=en-IN&gl=IN&ceid=IN:en"
+      },
+      {
+        "reason": "no response",
+        "source": "gnews:BDA Bengaluru layout",
+        "url": "https://news.google.com/rss/search?q=BDA+Bengaluru+layout+when:3d&hl=en-IN&gl=IN&ceid=IN:en"
+      },
+      {
+        "reason": "no response",
+        "source": "gnews:Bengaluru tunnel road",
+        "url": "https://news.google.com/rss/search?q=Bengaluru+tunnel+road+when:3d&hl=en-IN&gl=IN&ceid=IN:en"
+      },
+      {
+        "reason": "no response",
+        "source": "gnews:Bengaluru second airport",
+        "url": "https://news.google.com/rss/search?q=Bengaluru+second+airport+when:3d&hl=en-IN&gl=IN&ceid=IN:en"
+      },
+      {
+        "reason": "no response",
+        "source": "gnews:KIADB Bengaluru",
+        "url": "https://news.google.com/rss/search?q=KIADB+Bengaluru+when:3d&hl=en-IN&gl=IN&ceid=IN:en"
+      },
+      {
+        "reason": "no response",
+        "source": "gnews:Bengaluru master plan zoning",
+        "url": "https://news.google.com/rss/search?q=Bengaluru+master+plan+zoning+when:3d&hl=en-IN&gl=IN&ceid=IN:en"
+      },
+      {
+        "reason": "no response",
+        "source": "gnews:Bengaluru housing sales",
+        "url": "https://news.google.com/rss/search?q=Bengaluru+housing+sales+when:3d&hl=en-IN&gl=IN&ceid=IN:en"
+      },
+      {
+        "reason": "no response",
+        "source": "gnews:Bengaluru residential launch",
+        "url": "https://news.google.com/rss/search?q=Bengaluru+residential+launch+when:3d&hl=en-IN&gl=IN&ceid=IN:en"
+      },
+      {
+        "reason": "no response",
+        "source": "gnews:Bengaluru plotted development",
+        "url": "https://news.google.com/rss/search?q=Bengaluru+plotted+development+when:3d&hl=en-IN&gl=IN&ceid=IN:en"
+      },
+      {
+        "reason": "no response",
+        "source": "gnews:Bengaluru villa project launch",
+        "url": "https://news.google.com/rss/search?q=Bengaluru+villa+project+launch+when:3d&hl=en-IN&gl=IN&ceid=IN:en"
+      },
+      {
+        "reason": "no response",
+        "source": "gnews:Bengaluru property prices",
+        "url": "https://news.google.com/rss/search?q=Bengaluru+property+prices+when:3d&hl=en-IN&gl=IN&ceid=IN:en"
+      },
+      {
+        "reason": "no response",
+        "source": "gnews:Bengaluru rental housing",
+        "url": "https://news.google.com/rss/search?q=Bengaluru+rental+housing+when:3d&hl=en-IN&gl=IN&ceid=IN:en"
+      },
+      {
+        "reason": "no response",
+        "source": "gnews:Devanahalli real estate",
+        "url": "https://news.google.com/rss/search?q=Devanahalli+real+estate+when:3d&hl=en-IN&gl=IN&ceid=IN:en"
+      },
+      {
+        "reason": "no response",
+        "source": "gnews:Hebbal Yelahanka property",
+        "url": "https://news.google.com/rss/search?q=Hebbal+Yelahanka+property+when:3d&hl=en-IN&gl=IN&ceid=IN:en"
+      },
+      {
+        "reason": "no response",
+        "source": "gnews:Hennur Thanisandra",
+        "url": "https://news.google.com/rss/search?q=Hennur+Thanisandra+when:3d&hl=en-IN&gl=IN&ceid=IN:en"
+      },
+      {
+        "reason": "no response",
+        "source": "gnews:Electronic City Bengaluru property",
+        "url": "https://news.google.com/rss/search?q=Electronic+City+Bengaluru+property+when:3d&hl=en-IN&gl=IN&ceid=IN:en"
+      },
+      {
+        "reason": "no response",
+        "source": "gnews:Kanakapura Road Bengaluru",
+        "url": "https://news.google.com/rss/search?q=Kanakapura+Road+Bengaluru+when:3d&hl=en-IN&gl=IN&ceid=IN:en"
+      },
+      {
+        "reason": "no response",
+        "source": "gnews:Bannerghatta Road Bengaluru",
+        "url": "https://news.google.com/rss/search?q=Bannerghatta+Road+Bengaluru+when:3d&hl=en-IN&gl=IN&ceid=IN:en"
+      },
+      {
+        "reason": "no response",
+        "source": "gnews:Mysore Road Bengaluru property",
+        "url": "https://news.google.com/rss/search?q=Mysore+Road+Bengaluru+property+when:3d&hl=en-IN&gl=IN&ceid=IN:en"
+      },
+      {
+        "reason": "no response",
+        "source": "gnews:Tumkur Road Nelamangala",
+        "url": "https://news.google.com/rss/search?q=Tumkur+Road+Nelamangala+when:3d&hl=en-IN&gl=IN&ceid=IN:en"
+      }
+    ],
+    "ok": [
+      "thehindu_bengaluru",
+      "toi_bengaluru",
+      "etrealty_top",
+      "ht_realestate",
+      "businessline_economy",
+      "mint_money",
+      "gnews:Whitefield Bengaluru property",
+      "gnews:Sarjapur Road Bengaluru",
+      "gnews:Gunjur Bengaluru",
+      "gnews:Panathur Bengaluru",
+      "gnews:Budigere Bengaluru"
+    ]
+  },
+  "illustrations": [],
+  "meta": {
+    "changes": [
+      "Compared with edition 2026-12-05:",
+      "- 0 new claim(s), 0 usable.",
+      "- 0 infrastructure stage change(s)."
+    ],
+    "edition": "2026-12-06",
+    "gates": {
+      "hard_failures": [],
+      "passed": true,
+      "warnings": [
+        "research tasks failed or skipped: east_catalysts_risks, east_launches_prices, government_watch, market_baseline, metro_watch, north_south_west, social_signals",
+        "31 RSS feed(s) failed"
+      ]
+    },
+    "generated_at": "2026-12-06T18:50:26+05:30",
+    "status": "partial",
+    "status_text": "Completed with partial coverage (see Sources and Coverage Gaps).",
+    "window": {
+      "end": "2026-12-06T06:00:00+05:30",
+      "start": "2026-12-03T06:00:00+05:30"
+    }
+  },
+  "model": {
+    "cells": [
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "whitefield",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-67c107e830",
+              "C-7f37f0b82e",
+              "C-9e421472b8"
+            ],
+            "score": 2,
+            "value": 0.5
+          },
+          "risk": {
+            "claim_ids": [
+              "C-63e022af4e"
+            ],
+            "score": 4,
+            "value": 0.5
+          }
+        },
+        "property_type": "plot",
+        "rank_status": "Unranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "whitefield",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-67c107e830",
+              "C-7f37f0b82e",
+              "C-9e421472b8"
+            ],
+            "score": 2,
+            "value": 0.5
+          },
+          "risk": {
+            "claim_ids": [
+              "C-63e022af4e"
+            ],
+            "score": 4,
+            "value": 0.5
+          }
+        },
+        "property_type": "villa",
+        "rank_status": "Unranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "whitefield",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-67c107e830",
+              "C-7f37f0b82e",
+              "C-9e421472b8"
+            ],
+            "score": 2,
+            "value": 0.5
+          },
+          "risk": {
+            "claim_ids": [
+              "C-63e022af4e"
+            ],
+            "score": 4,
+            "value": 0.5
+          }
+        },
+        "property_type": "apartment",
+        "rank_status": "Unranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "orr_east",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-265e562d8b",
+              "C-3fc3628df2",
+              "C-450f9e7f3e",
+              "C-67c107e830",
+              "C-6eb9b59f59",
+              "C-7f37f0b82e"
+            ],
+            "score": 4,
+            "value": 1.6
+          }
+        },
+        "property_type": "plot",
+        "rank_status": "Unranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "orr_east",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-265e562d8b",
+              "C-3fc3628df2",
+              "C-450f9e7f3e",
+              "C-67c107e830",
+              "C-6eb9b59f59",
+              "C-7f37f0b82e"
+            ],
+            "score": 4,
+            "value": 1.6
+          }
+        },
+        "property_type": "villa",
+        "rank_status": "Unranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "orr_east",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-265e562d8b",
+              "C-3fc3628df2",
+              "C-450f9e7f3e",
+              "C-67c107e830",
+              "C-6eb9b59f59",
+              "C-7f37f0b82e"
+            ],
+            "score": 4,
+            "value": 1.6
+          }
+        },
+        "property_type": "apartment",
+        "rank_status": "Unranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "varthur_gunjur",
+        "factors": {
+          "risk": {
+            "claim_ids": [
+              "C-35080ac748",
+              "C-8188fbb063"
+            ],
+            "score": 3,
+            "value": 1.0
+          }
+        },
+        "property_type": "plot",
+        "rank_status": "Unranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "varthur_gunjur",
+        "factors": {
+          "risk": {
+            "claim_ids": [
+              "C-35080ac748",
+              "C-8188fbb063"
+            ],
+            "score": 3,
+            "value": 1.0
+          }
+        },
+        "property_type": "villa",
+        "rank_status": "Unranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "varthur_gunjur",
+        "factors": {
+          "risk": {
+            "claim_ids": [
+              "C-35080ac748",
+              "C-8188fbb063"
+            ],
+            "score": 3,
+            "value": 1.0
+          }
+        },
+        "property_type": "apartment",
+        "rank_status": "Unranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "panathur_balagere",
+        "factors": {
+          "risk": {
+            "claim_ids": [
+              "C-5ffb1c115b"
+            ],
+            "score": 4,
+            "value": 0.5
+          }
+        },
+        "property_type": "plot",
+        "rank_status": "Unranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "panathur_balagere",
+        "factors": {
+          "risk": {
+            "claim_ids": [
+              "C-5ffb1c115b"
+            ],
+            "score": 4,
+            "value": 0.5
+          }
+        },
+        "property_type": "villa",
+        "rank_status": "Unranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": 3.64,
+        "confidence": "Low",
+        "corridor": "panathur_balagere",
+        "factors": {
+          "affordability": {
+            "claim_ids": [
+              "C-5cd668ed74"
+            ],
+            "score": 1,
+            "value": 1.54
+          },
+          "momentum": {
+            "claim_ids": [
+              "C-7c8db9c532"
+            ],
+            "score": 5,
+            "value": 17.08
+          },
+          "risk": {
+            "claim_ids": [
+              "C-5ffb1c115b"
+            ],
+            "score": 4,
+            "value": 0.5
+          }
+        },
+        "property_type": "apartment",
+        "rank": 4,
+        "rank_status": "Ranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [
+            "C-7c8db9c532"
+          ],
+          "reason": "1 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": null
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "sarjapur_road",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-265e562d8b",
+              "C-3fc3628df2",
+              "C-450f9e7f3e"
+            ],
+            "score": 2,
+            "value": 0.4
+          }
+        },
+        "property_type": "plot",
+        "rank_status": "Unranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "sarjapur_road",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-265e562d8b",
+              "C-3fc3628df2",
+              "C-450f9e7f3e"
+            ],
+            "score": 2,
+            "value": 0.4
+          }
+        },
+        "property_type": "villa",
+        "rank_status": "Unranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": 3.5,
+        "confidence": "Low",
+        "corridor": "sarjapur_road",
+        "factors": {
+          "affordability": {
+            "claim_ids": [
+              "C-529e991d12"
+            ],
+            "score": 3,
+            "value": 1.09
+          },
+          "connectivity": {
+            "claim_ids": [
+              "C-265e562d8b",
+              "C-3fc3628df2",
+              "C-450f9e7f3e"
+            ],
+            "score": 2,
+            "value": 0.4
+          },
+          "momentum": {
+            "claim_ids": [
+              "C-2e2f581f04",
+              "C-b98c18d7ae"
+            ],
+            "score": 5,
+            "value": 17.89
+          }
+        },
+        "property_type": "apartment",
+        "rank": 5,
+        "rank_status": "Ranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [
+            "C-2e2f581f04",
+            "C-b98c18d7ae"
+          ],
+          "reason": "1 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": null
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "budigere_cross",
+        "factors": {},
+        "property_type": "plot",
+        "rank_status": "Unranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 0 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "budigere_cross",
+        "factors": {},
+        "property_type": "villa",
+        "rank_status": "Unranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 0 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "budigere_cross",
+        "factors": {},
+        "property_type": "apartment",
+        "rank_status": "Unranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 0 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "kr_puram_hoskote",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-017bad3171",
+              "C-07d1a56918",
+              "C-370fd4384e",
+              "C-67c107e830",
+              "C-6eb9b59f59",
+              "C-7f37f0b82e"
+            ],
+            "score": 4,
+            "value": 2.4
+          },
+          "risk": {
+            "claim_ids": [
+              "C-b2199cd841"
+            ],
+            "score": 4,
+            "value": 0.5
+          }
+        },
+        "property_type": "plot",
+        "rank_status": "Unranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "kr_puram_hoskote",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-017bad3171",
+              "C-07d1a56918",
+              "C-370fd4384e",
+              "C-67c107e830",
+              "C-6eb9b59f59",
+              "C-7f37f0b82e"
+            ],
+            "score": 4,
+            "value": 2.4
+          },
+          "risk": {
+            "claim_ids": [
+              "C-b2199cd841"
+            ],
+            "score": 4,
+            "value": 0.5
+          }
+        },
+        "property_type": "villa",
+        "rank_status": "Unranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "kr_puram_hoskote",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-017bad3171",
+              "C-07d1a56918",
+              "C-370fd4384e",
+              "C-67c107e830",
+              "C-6eb9b59f59",
+              "C-7f37f0b82e"
+            ],
+            "score": 4,
+            "value": 2.4
+          },
+          "risk": {
+            "claim_ids": [
+              "C-b2199cd841"
+            ],
+            "score": 4,
+            "value": 0.5
+          }
+        },
+        "property_type": "apartment",
+        "rank_status": "Unranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "hennur_bagalur",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-67c107e830",
+              "C-6eb9b59f59",
+              "C-7f37f0b82e",
+              "C-9e421472b8",
+              "C-b8d7fc339a",
+              "C-c3a64cac00"
+            ],
+            "score": 3,
+            "value": 1.2
+          }
+        },
+        "property_type": "plot",
+        "rank_status": "Unranked",
+        "region": "north",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "hennur_bagalur",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-67c107e830",
+              "C-6eb9b59f59",
+              "C-7f37f0b82e",
+              "C-9e421472b8",
+              "C-b8d7fc339a",
+              "C-c3a64cac00"
+            ],
+            "score": 3,
+            "value": 1.2
+          }
+        },
+        "property_type": "villa",
+        "rank_status": "Unranked",
+        "region": "north",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "hennur_bagalur",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-67c107e830",
+              "C-6eb9b59f59",
+              "C-7f37f0b82e",
+              "C-9e421472b8",
+              "C-b8d7fc339a",
+              "C-c3a64cac00"
+            ],
+            "score": 3,
+            "value": 1.2
+          },
+          "momentum": {
+            "claim_ids": [
+              "C-1cb6d89872",
+              "C-d72298949f"
+            ],
+            "score": 5,
+            "value": 18.56
+          }
+        },
+        "property_type": "apartment",
+        "rank_status": "Unranked",
+        "region": "north",
+        "scenarios": {
+          "evidence_claim_ids": [
+            "C-1cb6d89872",
+            "C-d72298949f"
+          ],
+          "reason": "1 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "hebbal_yelahanka",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-0e60934995",
+              "C-265e562d8b",
+              "C-3fc3628df2",
+              "C-450f9e7f3e",
+              "C-67c107e830",
+              "C-6b46d4e6cc"
+            ],
+            "score": 4,
+            "value": 2.3
+          },
+          "risk": {
+            "claim_ids": [
+              "C-42f972ad29",
+              "C-baac0723bf",
+              "C-c0204778c6"
+            ],
+            "score": 2,
+            "value": 1.5
+          }
+        },
+        "property_type": "plot",
+        "rank_status": "Unranked",
+        "region": "north",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "hebbal_yelahanka",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-0e60934995",
+              "C-265e562d8b",
+              "C-3fc3628df2",
+              "C-450f9e7f3e",
+              "C-67c107e830",
+              "C-6b46d4e6cc"
+            ],
+            "score": 4,
+            "value": 2.3
+          },
+          "risk": {
+            "claim_ids": [
+              "C-42f972ad29",
+              "C-baac0723bf",
+              "C-c0204778c6"
+            ],
+            "score": 2,
+            "value": 1.5
+          }
+        },
+        "property_type": "villa",
+        "rank_status": "Unranked",
+        "region": "north",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "hebbal_yelahanka",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-0e60934995",
+              "C-265e562d8b",
+              "C-3fc3628df2",
+              "C-450f9e7f3e",
+              "C-67c107e830",
+              "C-6b46d4e6cc"
+            ],
+            "score": 4,
+            "value": 2.3
+          },
+          "risk": {
+            "claim_ids": [
+              "C-42f972ad29",
+              "C-baac0723bf",
+              "C-c0204778c6"
+            ],
+            "score": 2,
+            "value": 1.5
+          }
+        },
+        "property_type": "apartment",
+        "rank_status": "Unranked",
+        "region": "north",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": 4.11,
+        "confidence": "Low",
+        "corridor": "devanahalli_airport",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-411c3a5eb7",
+              "C-41deada7da",
+              "C-5c4f32c303",
+              "C-67c107e830",
+              "C-6eb9b59f59",
+              "C-7f37f0b82e"
+            ],
+            "score": 5,
+            "value": 3.0
+          },
+          "employment": {
+            "claim_ids": [
+              "C-338ab10046",
+              "C-6bb5d4338d",
+              "C-a8d96a2c50"
+            ],
+            "score": 4,
+            "value": 1.5
+          },
+          "risk": {
+            "claim_ids": [
+              "C-0ffd04d79c",
+              "C-d44b0425ef"
+            ],
+            "score": 3,
+            "value": 1.0
+          }
+        },
+        "property_type": "plot",
+        "rank": 2,
+        "rank_status": "Ranked",
+        "region": "north",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": null
+      },
+      {
+        "attractiveness": 4.11,
+        "confidence": "Low",
+        "corridor": "devanahalli_airport",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-411c3a5eb7",
+              "C-41deada7da",
+              "C-5c4f32c303",
+              "C-67c107e830",
+              "C-6eb9b59f59",
+              "C-7f37f0b82e"
+            ],
+            "score": 5,
+            "value": 3.0
+          },
+          "employment": {
+            "claim_ids": [
+              "C-338ab10046",
+              "C-6bb5d4338d",
+              "C-a8d96a2c50"
+            ],
+            "score": 4,
+            "value": 1.5
+          },
+          "risk": {
+            "claim_ids": [
+              "C-0ffd04d79c",
+              "C-d44b0425ef"
+            ],
+            "score": 3,
+            "value": 1.0
+          }
+        },
+        "property_type": "villa",
+        "rank": 3,
+        "rank_status": "Ranked",
+        "region": "north",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": null
+      },
+      {
+        "attractiveness": 4.11,
+        "confidence": "Low",
+        "corridor": "devanahalli_airport",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-411c3a5eb7",
+              "C-41deada7da",
+              "C-5c4f32c303",
+              "C-67c107e830",
+              "C-6eb9b59f59",
+              "C-7f37f0b82e"
+            ],
+            "score": 5,
+            "value": 3.0
+          },
+          "employment": {
+            "claim_ids": [
+              "C-338ab10046",
+              "C-6bb5d4338d",
+              "C-a8d96a2c50"
+            ],
+            "score": 4,
+            "value": 1.5
+          },
+          "risk": {
+            "claim_ids": [
+              "C-0ffd04d79c",
+              "C-d44b0425ef"
+            ],
+            "score": 3,
+            "value": 1.0
+          }
+        },
+        "property_type": "apartment",
+        "rank": 1,
+        "rank_status": "Ranked",
+        "region": "north",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": null
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "electronic_city",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-240547e005",
+              "C-74b65fbcb2",
+              "C-960c385f69",
+              "C-a742864100",
+              "C-bb6cf07b90",
+              "C-e6682a2b50"
+            ],
+            "score": 3,
+            "value": 1.1
+          }
+        },
+        "property_type": "plot",
+        "rank_status": "Unranked",
+        "region": "south",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "electronic_city",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-240547e005",
+              "C-74b65fbcb2",
+              "C-960c385f69",
+              "C-a742864100",
+              "C-bb6cf07b90",
+              "C-e6682a2b50"
+            ],
+            "score": 3,
+            "value": 1.1
+          }
+        },
+        "property_type": "villa",
+        "rank_status": "Unranked",
+        "region": "south",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "electronic_city",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-240547e005",
+              "C-74b65fbcb2",
+              "C-960c385f69",
+              "C-a742864100",
+              "C-bb6cf07b90",
+              "C-e6682a2b50"
+            ],
+            "score": 3,
+            "value": 1.1
+          }
+        },
+        "property_type": "apartment",
+        "rank_status": "Unranked",
+        "region": "south",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "bannerghatta_road",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-2c2b18377d",
+              "C-6eb9b59f59",
+              "C-960c385f69",
+              "C-a742864100",
+              "C-b8d7fc339a",
+              "C-bb6cf07b90"
+            ],
+            "score": 4,
+            "value": 1.75
+          },
+          "risk": {
+            "claim_ids": [
+              "C-88ab1efd9e"
+            ],
+            "score": 4,
+            "value": 0.5
+          }
+        },
+        "property_type": "plot",
+        "rank_status": "Unranked",
+        "region": "south",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "bannerghatta_road",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-2c2b18377d",
+              "C-6eb9b59f59",
+              "C-960c385f69",
+              "C-a742864100",
+              "C-b8d7fc339a",
+              "C-bb6cf07b90"
+            ],
+            "score": 4,
+            "value": 1.75
+          },
+          "risk": {
+            "claim_ids": [
+              "C-88ab1efd9e"
+            ],
+            "score": 4,
+            "value": 0.5
+          }
+        },
+        "property_type": "villa",
+        "rank_status": "Unranked",
+        "region": "south",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "bannerghatta_road",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-2c2b18377d",
+              "C-6eb9b59f59",
+              "C-960c385f69",
+              "C-a742864100",
+              "C-b8d7fc339a",
+              "C-bb6cf07b90"
+            ],
+            "score": 4,
+            "value": 1.75
+          },
+          "risk": {
+            "claim_ids": [
+              "C-88ab1efd9e"
+            ],
+            "score": 4,
+            "value": 0.5
+          }
+        },
+        "property_type": "apartment",
+        "rank_status": "Unranked",
+        "region": "south",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "kanakapura_road",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-411c3a5eb7",
+              "C-906f62e9af",
+              "C-e0502b1800",
+              "C-e3657ddd6b"
+            ],
+            "score": 1,
+            "value": 0.1
+          },
+          "risk": {
+            "claim_ids": [
+              "C-f7439d0555"
+            ],
+            "score": 4,
+            "value": 0.5
+          }
+        },
+        "property_type": "plot",
+        "rank_status": "Unranked",
+        "region": "south",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "kanakapura_road",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-411c3a5eb7",
+              "C-906f62e9af",
+              "C-e0502b1800",
+              "C-e3657ddd6b"
+            ],
+            "score": 1,
+            "value": 0.1
+          },
+          "risk": {
+            "claim_ids": [
+              "C-f7439d0555"
+            ],
+            "score": 4,
+            "value": 0.5
+          }
+        },
+        "property_type": "villa",
+        "rank_status": "Unranked",
+        "region": "south",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "kanakapura_road",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-411c3a5eb7",
+              "C-906f62e9af",
+              "C-e0502b1800",
+              "C-e3657ddd6b"
+            ],
+            "score": 1,
+            "value": 0.1
+          },
+          "risk": {
+            "claim_ids": [
+              "C-f7439d0555"
+            ],
+            "score": 4,
+            "value": 0.5
+          }
+        },
+        "property_type": "apartment",
+        "rank_status": "Unranked",
+        "region": "south",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "south_core",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-0e60934995",
+              "C-265e562d8b",
+              "C-3fc3628df2",
+              "C-41deada7da",
+              "C-450f9e7f3e",
+              "C-6b46d4e6cc"
+            ],
+            "score": 4,
+            "value": 2.35
+          },
+          "risk": {
+            "claim_ids": [
+              "C-3182777830",
+              "C-55ac794229",
+              "C-d483037bf9"
+            ],
+            "score": 2,
+            "value": 1.5
+          }
+        },
+        "property_type": "plot",
+        "rank_status": "Unranked",
+        "region": "south",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "south_core",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-0e60934995",
+              "C-265e562d8b",
+              "C-3fc3628df2",
+              "C-41deada7da",
+              "C-450f9e7f3e",
+              "C-6b46d4e6cc"
+            ],
+            "score": 4,
+            "value": 2.35
+          },
+          "risk": {
+            "claim_ids": [
+              "C-3182777830",
+              "C-55ac794229",
+              "C-d483037bf9"
+            ],
+            "score": 2,
+            "value": 1.5
+          }
+        },
+        "property_type": "villa",
+        "rank_status": "Unranked",
+        "region": "south",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "south_core",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-0e60934995",
+              "C-265e562d8b",
+              "C-3fc3628df2",
+              "C-41deada7da",
+              "C-450f9e7f3e",
+              "C-6b46d4e6cc"
+            ],
+            "score": 4,
+            "value": 2.35
+          },
+          "risk": {
+            "claim_ids": [
+              "C-3182777830",
+              "C-55ac794229",
+              "C-d483037bf9"
+            ],
+            "score": 2,
+            "value": 1.5
+          }
+        },
+        "property_type": "apartment",
+        "rank_status": "Unranked",
+        "region": "south",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "mysore_road",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-67c107e830",
+              "C-7f37f0b82e",
+              "C-960c385f69",
+              "C-9e421472b8",
+              "C-a742864100",
+              "C-bb6cf07b90"
+            ],
+            "score": 4,
+            "value": 1.5
+          },
+          "risk": {
+            "claim_ids": [
+              "C-43c5c656b4",
+              "C-49064aaa62",
+              "C-4c7bc849ee",
+              "C-cd0cacc4d9",
+              "C-ed5c42a42c"
+            ],
+            "score": 1,
+            "value": 2.5
+          }
+        },
+        "property_type": "plot",
+        "rank_status": "Unranked",
+        "region": "west",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "mysore_road",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-67c107e830",
+              "C-7f37f0b82e",
+              "C-960c385f69",
+              "C-9e421472b8",
+              "C-a742864100",
+              "C-bb6cf07b90"
+            ],
+            "score": 4,
+            "value": 1.5
+          },
+          "risk": {
+            "claim_ids": [
+              "C-43c5c656b4",
+              "C-49064aaa62",
+              "C-4c7bc849ee",
+              "C-cd0cacc4d9",
+              "C-ed5c42a42c"
+            ],
+            "score": 1,
+            "value": 2.5
+          }
+        },
+        "property_type": "villa",
+        "rank_status": "Unranked",
+        "region": "west",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "mysore_road",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-67c107e830",
+              "C-7f37f0b82e",
+              "C-960c385f69",
+              "C-9e421472b8",
+              "C-a742864100",
+              "C-bb6cf07b90"
+            ],
+            "score": 4,
+            "value": 1.5
+          },
+          "risk": {
+            "claim_ids": [
+              "C-43c5c656b4",
+              "C-49064aaa62",
+              "C-4c7bc849ee",
+              "C-cd0cacc4d9",
+              "C-ed5c42a42c"
+            ],
+            "score": 1,
+            "value": 2.5
+          }
+        },
+        "property_type": "apartment",
+        "rank_status": "Unranked",
+        "region": "west",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "tumkur_road",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-411c3a5eb7",
+              "C-67c107e830",
+              "C-7f37f0b82e",
+              "C-906f62e9af",
+              "C-960c385f69",
+              "C-9e421472b8"
+            ],
+            "score": 4,
+            "value": 1.6
+          }
+        },
+        "property_type": "plot",
+        "rank_status": "Unranked",
+        "region": "west",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "tumkur_road",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-411c3a5eb7",
+              "C-67c107e830",
+              "C-7f37f0b82e",
+              "C-906f62e9af",
+              "C-960c385f69",
+              "C-9e421472b8"
+            ],
+            "score": 4,
+            "value": 1.6
+          }
+        },
+        "property_type": "villa",
+        "rank_status": "Unranked",
+        "region": "west",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "tumkur_road",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-411c3a5eb7",
+              "C-67c107e830",
+              "C-7f37f0b82e",
+              "C-906f62e9af",
+              "C-960c385f69",
+              "C-9e421472b8"
+            ],
+            "score": 4,
+            "value": 1.6
+          }
+        },
+        "property_type": "apartment",
+        "rank_status": "Unranked",
+        "region": "west",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "magadi_road",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-41deada7da",
+              "C-bf7e756acb",
+              "C-c937c10493"
+            ],
+            "score": 2,
+            "value": 0.5
+          }
+        },
+        "property_type": "plot",
+        "rank_status": "Unranked",
+        "region": "west",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "magadi_road",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-41deada7da",
+              "C-bf7e756acb",
+              "C-c937c10493"
+            ],
+            "score": 2,
+            "value": 0.5
+          }
+        },
+        "property_type": "villa",
+        "rank_status": "Unranked",
+        "region": "west",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "magadi_road",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-41deada7da",
+              "C-bf7e756acb",
+              "C-c937c10493"
+            ],
+            "score": 2,
+            "value": 0.5
+          }
+        },
+        "property_type": "apartment",
+        "rank_status": "Unranked",
+        "region": "west",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "west_core",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-41deada7da",
+              "C-bf7e756acb",
+              "C-c937c10493"
+            ],
+            "score": 2,
+            "value": 0.5
+          }
+        },
+        "property_type": "plot",
+        "rank_status": "Unranked",
+        "region": "west",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "west_core",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-41deada7da",
+              "C-bf7e756acb",
+              "C-c937c10493"
+            ],
+            "score": 2,
+            "value": 0.5
+          }
+        },
+        "property_type": "villa",
+        "rank_status": "Unranked",
+        "region": "west",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "west_core",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-41deada7da",
+              "C-bf7e756acb",
+              "C-c937c10493"
+            ],
+            "score": 2,
+            "value": 0.5
+          }
+        },
+        "property_type": "apartment",
+        "rank_status": "Unranked",
+        "region": "west",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "strr",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-960c385f69",
+              "C-a742864100",
+              "C-bb6cf07b90"
+            ],
+            "score": 3,
+            "value": 1.0
+          }
+        },
+        "property_type": "plot",
+        "rank_status": "Unranked",
+        "region": "peripheral",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "strr",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-960c385f69",
+              "C-a742864100",
+              "C-bb6cf07b90"
+            ],
+            "score": 3,
+            "value": 1.0
+          }
+        },
+        "property_type": "villa",
+        "rank_status": "Unranked",
+        "region": "peripheral",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "strr",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-960c385f69",
+              "C-a742864100",
+              "C-bb6cf07b90"
+            ],
+            "score": 3,
+            "value": 1.0
+          }
+        },
+        "property_type": "apartment",
+        "rank_status": "Unranked",
+        "region": "peripheral",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "prr_bbc",
+        "factors": {},
+        "property_type": "plot",
+        "rank_status": "Unranked",
+        "region": "peripheral",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 0 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "prr_bbc",
+        "factors": {},
+        "property_type": "villa",
+        "rank_status": "Unranked",
+        "region": "peripheral",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 0 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "prr_bbc",
+        "factors": {},
+        "property_type": "apartment",
+        "rank_status": "Unranked",
+        "region": "peripheral",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 0 of 6 factors evidenced (need 3)"
+      }
+    ],
+    "price_medians": {
+      "unknown_basis|analyst_estimate": 9931
+    }
+  },
+  "projects": [],
+  "recheck": {
+    "agent_error": null,
+    "calc_errors": [],
+    "downgraded": [],
+    "links_checked": 0,
+    "links_unreachable": [],
+    "reviewed": 0,
+    "targets": 0
+  },
+  "stage_changes": [],
+  "stories": [
+    {
+      "novelty": "new",
+      "published_at": "2026-12-05T19:50:09+05:30",
+      "publishers": [
+        "thehindu.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-bf708c8df4",
+      "title": "Ten tree parks across Bengaluru to cost ₹315.55 crore",
+      "url": "https://www.thehindu.com/news/national/karnataka/ten-tree-parks-across-bengaluru-to-cost-31555-crore/article71780933.ece"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-05T08:34:40+05:30",
+      "publishers": [
+        "thehindu.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-a8bbe14db3",
+      "title": "Over 140 who sought deletion citing foreign citizenship remain on Karnataka SSR electoral roll",
+      "url": "https://www.thehindu.com/news/cities/bangalore/over-140-who-sought-deletion-citing-foreign-citizenship-remain-on-karnataka-ssr-electoral-roll/article71777212.ece"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-04T23:31:50+05:30",
+      "publishers": [
+        "thehindu.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-77fee15f58",
+      "title": "Aero India 2027: Bengaluru civic body proposes translocation of 200 trees 'obstructing traffic’",
+      "url": "https://www.thehindu.com/news/cities/bangalore/aero-india-2027-bengaluru-civic-body-proposes-translocation-of-200-trees-obstructing-traffic/article71777101.ece"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-04T23:28:32+05:30",
+      "publishers": [
+        "thehindu.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-94c7998ed4",
+      "title": "Preliminary analysis flags potential impact of GBA road plan on 111 Bengaluru lakes",
+      "url": "https://www.thehindu.com/news/cities/bangalore/preliminary-analysis-flags-potential-impact-of-gba-road-plan-on-111-bengaluru-lakes/article71776869.ece"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-04T17:56:20+05:30",
+      "publishers": [
+        "thehindu.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-7f48678548",
+      "title": "Two arrested after yet another road rage incident in Bengaluru; released",
+      "url": "https://www.thehindu.com/news/cities/bangalore/two-arrested-after-yet-another-road-rage-incident-in-bengaluru-released/article71776646.ece"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-04T10:24:26+05:30",
+      "publishers": [
+        "thehindu.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-219b27dfda",
+      "title": "Hundreds of medicines, medical devices sold at up to 72 times their landing cost, finds Karnataka FDA",
+      "url": "https://www.thehindu.com/news/cities/bangalore/hundreds-of-medicines-medical-devices-sold-at-up-to-72-times-their-landing-cost-karnataka-fda-finds/article71774383.ece"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-03T22:52:20+05:30",
+      "publishers": [
+        "thehindu.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-803a02b5f7",
+      "title": "Bengaluru Jatre: Over 200 cultural events to be held across city starting December 4",
+      "url": "https://www.thehindu.com/news/cities/bangalore/bengaluru-jatre-over-200-cultural-events-to-be-held-across-city-starting-december-4/article71773095.ece"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-03T21:42:56+05:30",
+      "publishers": [
+        "thehindu.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-a91b4f2e22",
+      "title": "Karnataka government withdraws controversial parks Bill",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-government-withdraws-controversial-parks-bill/article71773977.ece"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-03T21:33:53+05:30",
+      "publishers": [
+        "thehindu.com"
+      ],
+      "regions": [
+        "north",
+        "south"
+      ],
+      "stale_flags": [],
+      "story_id": "S-a3875813f4",
+      "title": "With Lalbagh dropped, Hebbal–Silk Board tunnel may be routed through Shanthinagar or RGICD",
+      "url": "https://www.thehindu.com/news/cities/bangalore/with-lalbagh-dropped-hebbalsilk-board-tunnel-may-be-routed-through-shanthinagar-or-rgicd/article71773757.ece"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-03T13:03:34+05:30",
+      "publishers": [
+        "The Hindu",
+        "thehindu.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-7e40f23f50",
+      "title": "BMRCL to explore double-decker option for Bengaluru metro, PPP funding for four proposed corridors spanning 88 km",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOYmhydXpqQjlGT2xjR3BLdXlVa2lTMUJuUzZHYkQ1UFdxYWNjb25fQjduOTR0STRzZld0WkhBc3ZNMDJDRVJxYzk4VGRleHd3TUdBZjVHOVFKckwwTVNaT3VOUFlPT214ckJ0STRqa3QzaEJlT1ZFNmg1Ulo4OENTcVBrd2tVNHM0LXljbDVhRE9NU3NOX0VLaGdSOWVDR1dXNEZ6Wi1pdHBLTTJYZEp3Y256M0wxbUMxV21sQ3VEUXZKZm40NEVPNUFneGVUb2RPY19YWlBOeTZ4a0R1dVNKbmNzSFVlemc4QjV1TGpMS29UMWVIZVZkQkZaTkJldl9lYnh3X21ocDJ5WU3SAZICQVVfeXFMTjR4bW1aclNmYWtiMDZDRGVhd0JmR0VQbVBiRV9Mbi1FYXpZU2FTWGkyMS14Ry1XeExkYW0wb3MtMUdpTWw5WlFUSnJnN1pXLWV3OVlKWHg0ajg4YkdMcFFVVTZTa01BcWMyYkRtcW5JOUlhT2haVHRfX3I0RnI1WEFoc0J6ZFdGUkM2Tld0NU9STXpwc01NTFlSLTZTQmRSTU9KS01iTzFkUi0tWWkzd3YxNHpIUFRTM19GeDlRMFpDNE9WVWNweS12dDk4VW1BU3RuMEtGSnFPUHlpVEpEQjVkVXJVUUREVUFsUjJ1QnBlaE5LSHgzU3lPeUdmR01qRUJNUXctVHp4VUk5c3gwUF8zQQ?oc=5"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-03T19:46:11+05:30",
+      "publishers": [
+        "thehindu.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-975a7b503b",
+      "title": "Karnataka government committed to holding GBA polls, awaiting SC hearing on December 9: Krishna Byre Gowda",
+      "url": "https://www.thehindu.com/news/cities/bangalore/karnataka-government-committed-to-holding-gba-polls-awaiting-sc-hearing-on-december-9-krishna-byre-gowda/article71772532.ece"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-03T15:25:30+05:30",
+      "publishers": [
+        "thehindu.com"
+      ],
+      "regions": [
+        "west"
+      ],
+      "stale_flags": [],
+      "story_id": "S-1be417cd58",
+      "title": "Drunk woman blocks Mysuru Road in Bengaluru, disrupts traffic for two hours",
+      "url": "https://www.thehindu.com/news/cities/bangalore/drunk-woman-blocks-mysuru-road-in-bengaluru-disrupts-traffic-for-two-hours/article71772438.ece"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-03T10:20:19+05:30",
+      "publishers": [
+        "thehindu.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-bae9cf0846",
+      "title": "Bengaluru North civic body gets SEBI nod for ₹200-crore municipal bond, boasts best credit rating",
+      "url": "https://www.thehindu.com/news/cities/bangalore/bengaluru-north-civic-body-gets-sebi-nod-for-200-crore-municipal-bond/article71770089.ece"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-03T08:34:54+05:30",
+      "publishers": [
+        "thehindu.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-1a97469989",
+      "title": "Bengaluru has 80,200 swanky ‘ghost homes’ priced at ₹2 crore and above",
+      "url": "https://www.thehindu.com/news/cities/bangalore/bengaluru-has-80200-swanky-ghost-homes-priced-at-1-crore-and-above/article71770505.ece"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-02T21:03:41+05:30",
+      "publishers": [
+        "thehindu.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [
+        "outside_window"
+      ],
+      "story_id": "S-5c2c85ba20",
+      "title": "Bengaluru metro invites bids for DPRs, feasibility studies of four metro corridors spanning 88 km",
+      "url": "https://www.thehindu.com/news/national/karnataka/bengaluru-metro-invites-bids-for-dprs-feasibility-studies-of-four-metro-corridors-spanning-88-km/article71769482.ece"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-02T20:48:55+05:30",
+      "publishers": [
+        "thehindu.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [
+        "outside_window"
+      ],
+      "story_id": "S-0cc5268fed",
+      "title": "Bengaluru: 19-year-old woman falls from e-scooter after skidding on pothole; mother files complaint against GBA engineer",
+      "url": "https://www.thehindu.com/news/national/karnataka/bengaluru-19-year-old-woman-falls-from-e-scooter-after-skidding-on-pothole-mother-files-complaint-against-gba-engineer/article71768487.ece"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-02T19:08:07+05:30",
+      "publishers": [
+        "thehindu.com"
+      ],
+      "regions": [
+        "north"
+      ],
+      "stale_flags": [
+        "outside_window"
+      ],
+      "story_id": "S-b6dd675993",
+      "title": "L&T bags contract for construction of Terminal 2 Phase II of Bengaluru airport",
+      "url": "https://www.thehindu.com/news/cities/bangalore/lt-bagscontractfor-construction-of-terminal-2phase-iiof-bengaluru-airport/article71768404.ece"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-02T18:57:16+05:30",
+      "publishers": [
+        "thehindu.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [
+        "outside_window"
+      ],
+      "story_id": "S-28450f04a1",
+      "title": "ICICI Foundation offers ₹500 crore to IISc Bengaluru for cancer care and research",
+      "url": "https://www.thehindu.com/news/cities/bangalore/icici-foundation-to-give-500-crore-to-iisc-bengaluru-for-cancer-care-and-research/article71768095.ece"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-02T09:37:53+05:30",
+      "publishers": [
+        "thehindu.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [
+        "outside_window"
+      ],
+      "story_id": "S-e3d85d7f26",
+      "title": "Bengaluru metro’s Pink, Yellow Line trains to go fully driverless by 2028",
+      "url": "https://www.thehindu.com/news/national/karnataka/bengaluru-metros-pink-yellow-line-trains-to-go-fully-driverless-by-2028/article71765849.ece"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-01T22:57:50+05:30",
+      "publishers": [
+        "thehindu.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [
+        "outside_window"
+      ],
+      "story_id": "S-f198957c19",
+      "title": "Karnataka offers BTC 29-year lease for four-acre premises, seeks withdrawal of court cases",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-offers-btc-29-year-lease-for-four-acre-premises-seeks-withdrawal-of-court-cases/article71766202.ece"
+    },
+    {
+      "novelty": "new",
+      "published_at": null,
+      "publishers": [
+        "timesofindia.indiatimes.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [
+        "undated"
+      ],
+      "story_id": "S-38a38f9944",
+      "title": "Social media influencer arrested for bank vandalism, causing damage of Rs 12 lakh and cop assault in Bengaluru",
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/social-media-influencer-arrested-for-bank-vandalism-causing-damage-of-rs-12-lakh-and-cop-assault-in-bengaluru/articleshow/136487876.cms"
+    },
+    {
+      "novelty": "new",
+      "published_at": null,
+      "publishers": [
+        "timesofindia.indiatimes.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [
+        "undated"
+      ],
+      "story_id": "S-e5160c3b3c",
+      "title": "Greater Bengaluru Authority launches walkfest to rate city footpaths under Bengaluru Jatre 2026",
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/greater-bengaluru-authority-launches-walkfest-to-rate-city-footpaths-under-bengaluru-jatre-2026/articleshow/136487136.cms"
+    },
+    {
+      "novelty": "new",
+      "published_at": null,
+      "publishers": [
+        "timesofindia.indiatimes.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [
+        "undated"
+      ],
+      "story_id": "S-f174b5cb27",
+      "title": "Minister Krishna Byre Gowda says Bengaluru Metro platform screen doors would cost Rs 300 crore, need tech integration and funding support",
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/minister-krishna-byre-gowda-says-bengaluru-metro-platform-screen-doors-would-cost-rs-300-crore-need-tech-integration-and-funding-support/articleshow/136487043.cms"
+    },
+    {
+      "novelty": "new",
+      "published_at": null,
+      "publishers": [
+        "timesofindia.indiatimes.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [
+        "undated"
+      ],
+      "story_id": "S-8b0ffe0d80",
+      "title": "Bengaluru Metro Pink Line underground trial runs begin; full corridor operations expected by mid-2027",
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-metro-pink-line-underground-trial-runs-begin-full-corridor-operations-expected-by-mid-2027/articleshow/136486935.cms"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-02T08:02:33+05:30",
+      "publishers": [
+        "realty.economictimes.indiatimes.com"
+      ],
+      "regions": [
+        "south"
+      ],
+      "stale_flags": [
+        "outside_window"
+      ],
+      "story_id": "S-ece7cd6ca6",
+      "title": "Wipro leases 10.5 lakh sq ft commercial space in Bengaluru to InterviewBit Software Services",
+      "url": "https://realty.economictimes.indiatimes.com/news/commercial/wipro-leases-10-5-lakh-sq-ft-commercial-space-in-bengaluru-to-interviewbit-software-services/136355306"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-05T18:55:11+05:30",
+      "publishers": [
+        "hindustantimes.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-6103673d68",
+      "title": "Denmark's biotech firm's Indian subsidiary Novozymes leases 2.01 lakh sq ft office space in Bengaluru for a total rent of ₹167 crore",
+      "url": "https://www.hindustantimes.com/real-estate/denmarks-biotech-firms-indian-subsidiary-novozymes-leases-2-01-lakh-sq-ft-office-space-in-bengaluru-for-a-total-rent-of-167-crore-101796476706665.html"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-04T14:55:34+05:30",
+      "publishers": [
+        "hindustantimes.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-7f8e486535",
+      "title": "Puravankara to develop ₹650-crore luxury housing project in North Bengaluru",
+      "url": "https://www.hindustantimes.com/real-estate/puravankara-to-develop-650-crore-luxury-housing-project-in-north-bengaluru-101796375469789.html"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-05T20:12:02+05:30",
+      "publishers": [
+        "The Indian Express"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-7c75168442",
+      "title": "Bengaluru influencer held for bank ruckus, property damage, cop attack",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZU1WR1c3ejNUMnAybnlhUGlUUnFRTnktVnF4aTRkLWdPZXdiNkszOU84UXlhVDhmMlFfb0EtQXluLTE4S19iN2N0MXZYV1Z3Yml1Y0pObUJWeXJKeXZvTVh4QklsWk9MR1ZBenBRS3V6OW9nSVd5dmxtTmVsSEhOVmo1cEoyVkxaNkliSWtLTDRKN3R5V0QxSER0YjNyajdBQ3FuT0sxS2E3MFlBSE1aWGtLT0RiQUZKTjNNcm1iUVdGWmo5Ml9TetIBzwFBVV95cUxQZm1OczE5SFVzbmFrTFRIaDdrOTh6NzlvUy1USFRtelB6OFcxa0tsTkdPNUtMR1p6WndlQTNZQ01Qb2tDWTZ2RkZUSV85UVBwTnBnb3VlTGU0SkJDSThicC1zYnA2LXdHendVaGNkZVdfdzFNb2NwMGpCUF9zMHJWN3B1QnN6SjJUMnRlXzRqU1VmTk5HeHVXNUx3eUFIaUtxREVqOHRCQWx3T2psbzY1VnRJeFctd1BxTFBIcG1rUktZaDBjdE0zNXZUVDlfWGs?oc=5"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-03T22:51:56+05:30",
+      "publishers": [
+        "Oneindia"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-c5d7d1bf55",
+      "title": "Bengaluru ASI Suspended For Pulling Woman By Hair, Complaints Filed Against Her for Damaging Bank Property",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdFFEdVhQWS03OWZqVjZBdUhER05KYmFaRWRNZ1VIRXc4aHFVSHZNbnh6U3VLUHN3VFNJaVJiRmxPQmJoSGZjUURPQUVyY0FpQS1mdkh0YzEteUo4dFhEOHRtM2lyRGhkQTlrTFNxU0p5bk1FWFFqU0J5SURNQXNuMWZlMUNMRXJWT19wQVpCaHh6NjJtMjRJVzY0OEhQTTBrMjA5RWkxYTdTSFRhc2REdVpEV2k3ZENZeDIwbmhNNnQxMm5fNkFhVjMtdFhZVU9zWEUxTk9hWXBsWU9ER3R4Mw?oc=5"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-04T21:55:00+05:30",
+      "publishers": [
+        "The Times of India"
+      ],
+      "regions": [
+        "east"
+      ],
+      "stale_flags": [],
+      "story_id": "S-775ec4eb3c",
+      "title": "Traffic diversions on Sarjapur Road in Bengaluru from Monday for Ejipura flyover work",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPck1Yd0cwVi1oUmRLeEk3cXVuVjZUYVp4LXNSRVFaNEQ5S2hfSG1hTDZlSWVXSlhEOG82VnowMFhxRjR3TWVOcF91WXlSd0lzQUFIY0VBMHVITERlSXFYdG1BeVFERzQzMWZFSzNTWGdUQ3VZWFFrRmViUnFHdmd6REFLRHl5eWV1eVZhZlc5ZWNXLUNRQk43d0ljVUpCcG1xOUFBbXgyTHFLWXFxcW9DVkZaUDFMQ3RJOGY3ZGoxazJWdUNxR2hyUmx4TWdmUFlfY3UwdThwbGpFcC10aXVMNW9YT3JVTElJSEp1cWQ2UHZlRDJu0gH6AUFVX3lxTFA2R2gtOUlZSnV2SlZic1Nmc3hBTEw3OFVWS3lxUXFHNnFGTEtaaEMxRFlQWTJhbHlHWkpZRHJ1WlpCV1M0dWZFc2lUTER6SDJlR2ZhT3BRMVktWl95ckdkbjY1cXlITUtzWUJmX1VuQXhBcnVUeFpnTTkyWmRIRTlzQV9zeWV4aUZaWThDTTc1ZVFoaUNOYjhYOGFUeGJhU2gyd3NORU10OTdDRmVnclZGNVR4cHBEZ19ZY1EweFlraFhCUlZERGVZTmFfWjNyNk4tNUNUcTlUTm54eEQydlJYZ1dfRHM0UHc4a3dUZm95aHQ3YXhBWTVnUlE?oc=5"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-05T01:22:17+05:30",
+      "publishers": [
+        "Deccan Herald"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-de16e13fe2",
+      "title": "Ejipura flyover work: Traffic diversions in Bengaluru for a week from December 7",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQc1ppdGY5akVxY3o1b1loUWlJZWx4MjhFQmNIZUkxWGZWQmJrNE1EaW1BbG1hV2phdDJRWnFZQlJJVmtEcWgwNmFncUg3bWZ6Q1ZUVU9ZN04yMExCdmFOUS10Z0ZxeHp4c3JLNjZ3S1JtUEdLWkxJNkxBZGNSRk5xclA1RTc1bEZGaFNJcE51NkZIZmJpY1o3Z1R0TFlVV1poRTZ6VDBpSC12MXRnZHJDeGIwM1dFdXMwUy0xWmNtYUg2anZ2THNNYWVZNGdhY3hJSldKVGkzNm9xZw?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-03T12:05:43+05:30",
+      "publishers": [
+        "NammaWard"
+      ],
+      "regions": [
+        "peripheral"
+      ],
+      "stale_flags": [],
+      "story_id": "S-480c1a2b69",
+      "title": "BDA’s second PRR-1 possession notice: 23 entries after correction",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVXB5WG5sNGNJWFBKeG0xTS1CLUU3dWpDbE5IamtRVGIyMl9RS3U3YzZ0R2ZaNDktZFl4cEtnMVFUem1LMHZmQTVZeTJUWFhoUUlaOTdzUnVCSUdZdVNDbzc0aHZjVy1pZkt2bVNPMEdSaGZPZzBtb0xuTXk1cnNSZlhyVlgzMDFZYlhDYUpMVEZITGhNY0M4VVZGbjJPZnhLbXN6bmJxcGhhMF83TkVqeQ?oc=5"
+    },
+    {
+      "novelty": "update",
+      "published_at": "2026-12-05T02:31:00+05:30",
+      "publishers": [
+        "The Times of India"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-fa76fcd345",
+      "title": "Delivery agent, 3 associates held for assaulting apartment security guard in Bengaluru",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMzRvUV9PSWhhZEY5TU94OTd5bUhIZmQ2clQ5SWNpS0x6cFNVMjU0LUs0aWZBYjU2RGY3ckxkLUlfQnFNSC1KQXl3cWVBdDhzX2FoT3BIbzZFazBMdldpN3FxMmlwdTA1WXVNODdodk1GQ2RXWE9LNVhhZndCUGUwTFVUZC1xMW95R3E0dU85ZWFlRjlfRE5mcFROQmJtbkltNElnbU10US1VcGVuTC00WTE4aEpwTmhxTm1YWUg2Qm5OT1hJX1VIUHJRYjU1SDEwZGIxSFMzcldUMS0xaEVLeEpzM1NWRTRnTGpKODl2cjdOSkxF0gH6AUFVX3lxTE04V2xnYkNGX0psaXhNTDJTOTRwNUpBQ3M3aUFTbThlNTBGazJsTXZfQkxmNWVxcHotLVU0NlQ1eHZTTHBPYkNzVkxxY0FZRVJtSzhVNGV4SjNlQ0x5b2xkaXFXUnlXNlZDNzBSV1dqVlVsYnhQSlRiRXVJbDJ3dG1FY05TZVFjWW5Yb0R2dXBzakZrdXFObkxuYlB0dy1zNDFsWnMySm1wRzc4N2x3ZTJRY0xxMF9oSW5fLUhpdDJzeVMxaTl0Zm9aR0t6T0ZqWkJzTjlPRnRYcnpsSGNKc2dNUlFaUjI0ZFBuVnB0c1FfVHJaSUVTM3FCcGc?oc=5"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-05T01:35:38+05:30",
+      "publishers": [
+        "Urban Acres"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-536bd00c95",
+      "title": "Ejipura flyover work to close Bengaluru junction",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80WDZObnZFTzNGM2xMQ2ljUnYxczlhcWNBTVNjOGJyVHN4OE02UzgtaVNfSFVzeGRral9YSHBEY2JhM0ZJRm53YnJEdTJKekhsU0VNVjk2RjRrVFE1UUZtc2gya3RweTFmQktLNkR1LXRJdTZlcVJCZQ?oc=5"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-03T21:37:00+05:30",
+      "publishers": [
+        "The Times of India"
+      ],
+      "regions": [
+        "east"
+      ],
+      "stale_flags": [],
+      "story_id": "S-c6fb1f15c3",
+      "title": "After 3-month wait, revenue department clears land swap for Bengaluru’s delayed Panathur Road",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNWjJZTzZsaEZCYXJaTm84ZTc5ZkdPMEJrRDVhak9fRnBDcWh6b1c4VFR1aGxvcDZTV00tLTdOLWJXZi1sbGs1WkFVNC1OeUpvZHFteXdkcVdXc1JzbHVpRWE4N3FQczhSOVl0cURVNHZoQzhjbW1zeFVJRHlQcHAzOFVrR2RvNTRsUkZDalNPZTN0VUJja21aNVRmRGM0NVRqQVFGZlJITmNwbTN3UVlGOFoyOFgxaF9oYjhXaXgyNlF4a05KbVgwVm1MMWJHUDNnZlgwOVpzZy1UWVR6LVhzMG5PZlhZaVZVbkQzaVdMU05lZk1DRmtVeFRxWnnSAYICQVVfeXFMUGJxa0VReGg4MTdjb1VlbWhSSzd5OUFKeHM3c3dzdUVjV0pVdFZJY0dnY211dEVvLU5hVXBWakZWbFV4bVZEZVJ1QmgtNVdUYjN3S1lQRFhIY2VkdWFqSTRMRm51c2psTEEzZEdIRF9Ib2NRRHd6bXRpR1YyXzFfamZISGhxRUdhUUFJbVVlQVA4My1pZ29aRVQ1U1VXdjdqczBmZGEzM25UUGd4RWhyWkpHWWN6cXFRSkNRUm9kZU95cjJia3B3RWJNd2o0Z1ZKeTd0bk85MUtfc3JDc3JzTXpYczNqTFYxSzVyM3RsTU1DTUFRckt3MXZyR1ktTHFlaWRn?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-04T11:01:52+05:30",
+      "publishers": [
+        "Construction World"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-acf229f1bc",
+      "title": "Bengaluru Metro Seeks Bids for Studies on Four 88 km Corridors",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNlJfMGRSX09mOHlkd1hESTZHUXNVNzMzX2Nub3o3VjFwWF8wQU1ubFZkQzVMN3lHRklqNUlnQ3N0V21rb2VCR09mVE4zanFLMDROMFZ5ajdRTGhCWUsyZ3hwTXFERHN1dEFJamZZb1FuWThScTlrdVkwTlAyWjRILXNpZjdkWS1DRkxzb0NXcGxNbDlGaHdvTkNBZ01yVVlqZFhKaFdMckJsbGpnbkpvaC1jbGYwSDBGSFlhSXRFTm9jTjRPbksxZC1rYjVJRS1vZjJPZHNuX1BfV1ZOUF9rR2MwQi1HbnRVVFE?oc=5"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-03T19:13:25+05:30",
+      "publishers": [
+        "The Indian Express"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-0efcae578a",
+      "title": "Bengaluru Metro plans 2 airport links as part of expansion across 4 corridors",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUGVaX1diYzhoaFNnZFAta0ZHVUdlUVVURU9ab1NSandhdF9CdFFwOVVkZmxVNFhyd1o0TWFOamIxS1hEckRLRGhvRXh6aUIwS052dTRxNk1lM3VkRHloUGU3Q204TkhKNjFxQW5EY0w2djk0UjFZV0xyaGdoUjdrMm1wRk5NeWlJUzBkcUlaeDY5Z2pzbXlkdUl5cjR5S2N1TEMxdHZKRnNYUdIBsAFBVV95cUxOaVBGZ0VLaW5TdmdjYTBGenF1Y3R5bnJHYW9feDUxTmppUU1oNzF4aDJqMUxXNEZfcXBKNHBqNGVQbEpKUE12NU8wVlJyczBBM2tYWkQ4SG0wSngwUzRKSWxtUGdxd3gzd09pdWllZktEYjhxdDFsV2VIQ2V2TlRzTzV3cnlUQ0ZfUTNHS2ZNTk5tZFpzekd1SktQX3d4OV9wTzM2ZDRjU09HbEVBYTNXVQ?oc=5"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-04T10:21:22+05:30",
+      "publishers": [
+        "The Bengaluru Live"
+      ],
+      "regions": [
+        "east"
+      ],
+      "stale_flags": [],
+      "story_id": "S-b345c6ea84",
+      "title": "Alternative Land for Forest Department to Restart Panathur-Gunjur CDP Road Work Within Six Weeks: Krishna Byre Gowda",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVlM4UXpaYmYwQ0hubEs0UmxBMDNNanRzRnJlM1p0bVNaWkpBVzFDZlZjcy1rLUFmSkh5ei1OMkRkVEFHMGRnempmYUQtWWlsMG9fNm9UNVF6VWZkbUswbndwc2VJekp0cTVmUklyU0hldTdqem01T1RXalJ0ODkwQWNNWGdYaVdjb1d5NHJGM2FpVVhSSUo1ZVo4R040TVFycDEzT3hUTjktVUdGcTlOakJ1aHRYQTA3VVRjVTZmRW1kRnZtaTB1emFzQnRac2YxenhhWjZZc1BaWjhDSmc?oc=5"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-03T21:40:00+05:30",
+      "publishers": [
+        "The Times of India"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-a88c0f47e4",
+      "title": "Bengaluru Metro Green Line services hit by train snag",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMjh4bXpiYWoxMlJPbElCRk8tTDlBYm15bm5oN3BsWmNmSEZYMUpWYnZWd1ktbDVBREFyVVFIVGZTRmJvNWo4NkFfT1h0SXRjSjYzVXBOeVpkZjRXYjE5aTdSYXJIcDFlVFpmdFc3dU1mSWNmZENlWUpfVzNwVHF5ZXdwU2VTVm10VnpWSlZIRGVfeUpzQ2RSN3hyLXBZX3NMNmo2Z2swWDZ6aG14RnczYmJRU3RfbXlGRXR2djZILWlpZTBIX254Ry1n0gHPAUFVX3lxTE95d2g0YkZoX3d0VGpwZXBLY05UWXVraU1WNWFYTFBMUThXTFE1Q0NJNWVBZjlMR1ZtVWFFR0RtV0l5QlViN1JjTDZwczIwWHpncy1qbGFoTkJxNGZCQkVQWFQzYVRxSzV2c1BlQlkzM3M3Q3BDamloMlJNX3pzaHd1VmlzNXBRNGV1R294NFVIZWhqX2JCLVdBWU81c3g1bzRXMW1IalRSTllUbGxxRlFPOXVBRU55T1VaQmNINlZTQmU4QTRuMUJkcnczVUNIUQ?oc=5"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-04T01:05:00+05:30",
+      "publishers": [
+        "The Times of India"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-544a52c7f5",
+      "title": "Three firms keen on 3.5km skywalk along Bengaluru Metro’s Blue Line on Outer Ring Road",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQRDNPdG0zSEt2Y04zYzRkTGlhcDMxaFRUUDhJX1BUM0JPbmltSlA4QkxoUlp1aTBDUnd1bzd2XzNEQ2g4eFE3azFTd3ZldEs5b0k5LXdKNzJ0aHp1clZBUTNscUdYdF9BaTB3aHhMSDFMM0NXaHNDV1lmMmFrN252aEc1M2IySkZUVEhWNGwzenpMUkZDdkhCNFdqYUtmZWlyVUMydWtfT1o0U0dKb0hFUFhrclJ3c1liazFvZnNLdXVaR09YR3JzanV1Y29PZ1dsS1JJYUlhVTdudmpQdVBITG8yVGlDYnhta1RZQjcta2haTzRqZzFQLUpB0gH6AUFVX3lxTFBEM090bTNIS3ZjTjNjNGRMaWFwMzFoVFRQOElfUFQzQk9uaW1KUDhCTGhSWnVpMENSd3VvN3ZfM0RDaDh4UTdrMVN3dmV0SzlvSTktd0o3MnRoenVyVkFRM2xxR1h0X0FpMHdoeExIMUwzQ1doc0NXWWYyYWs3bnZoRzUzYjJKRlRUSFY0bDN6ekxSRkN2SEI0V2phS2ZlaXJVQzJ1a19PWjRTR0pvSEVQWGtyUndzWWJrMW9mc0t1dVpHT1hHcnNqdXVjb09nV2xLUklhSWFVN252alB1UEhMbzJUaUNieG1rVFlCNy1raFpPNGpnMVAtSkE?oc=5"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-04T01:03:00+05:30",
+      "publishers": [
+        "The Times of India"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-8831bccf5a",
+      "title": "Bengaluru North City Corporation gets Sebi nod for municipal bond issue to raise Rs 200 crore, funds to b",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNNC1XcVNCWG9YTHR4SFdsc0ozWE15aS1PTGxmVUV3RWRUQVhsYlBjeExlNEIwOWV3OTFBalo4bXkzbXdYN0Q2a0IyakxJVFlZcWc4NGRUdGNqYjhWd3didFdNWm54UlRkckU2aThoTlpndHl1SkNjeEtXSk9Ta3FCTG1CQS1jU2RfQkdPTlc2LTZYaFZXY1UtbEZjeVAwNWlLZXR6YkljVXhfMG0tZEtub2V2WDFqUE5rbkNzX0FLU3ZkQkVxZkpINmVKTEhTX2lBaGF6eU82UnFsZDZscHB3WEZpd0Z3Z2RaZ3ZhcTRmX19XaFRtOTBReUVFdzdTSWZ4YUpydzdzMG9yMVRyRTczODhUcDlXT0tfay1pNy1fa1JjMm50TVZjcjg0WDZCS001Z0paMzRianZsUdIBugJBVV95cUxNNC1XcVNCWG9YTHR4SFdsc0ozWE15aS1PTGxmVUV3RWRUQVhsYlBjeExlNEIwOWV3OTFBalo4bXkzbXdYN0Q2a0IyakxJVFlZcWc4NGRUdGNqYjhWd3didFdNWm54UlRkckU2aThoTlpndHl1SkNjeEtXSk9Ta3FCTG1CQS1jU2RfQkdPTlc2LTZYaFZXY1UtbEZjeVAwNWlLZXR6YkljVXhfMG0tZEtub2V2WDFqUE5rbkNzX0FLU3ZkQkVxZkpINmVKTEhTX2lBaGF6eU82UnFsZDZscHB3WEZpd0Z3Z2RaZ3ZhcTRmX19XaFRtOTBReUVFdzdTSWZ4YUpydzdzMG9yMVRyRTczODhUcDlXT0tfay1pNy1fa1JjMm50TVZjcjg0WDZCS001Z0paMzRianZsUQ?oc=5"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-03T22:18:00+05:30",
+      "publishers": [
+        "The Times of India"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-38662b52ed",
+      "title": "AI will mean fewer jobs in some white-collar categories: Celonis president Carsten Thoma",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNN2ZFQU92RGl1NXJYRkpvd0tsNXRES19tdzdxd1RhenRvaEFxcDBoM3g3VFVNSVV3SE5xaXdsUjMyNTdELTlOT1FGZGE5NTROU1lCNklOV1h6TGR2VGp4SzQ1S0RlUDVVNXBsc2tYTkhJYThHMEZiT3h6Z3d5M21zQTlrR2xUOXhlMjhGbXdsYzlOcV9adVZ5U1B1ZVFXZk9EWFFrVzZJRDV6bnZNdWNHY1BkRk9jaXhGNWg4Z3EyVVJIRGM1Q2FaNXVCMlFIcU54S0dSY3pDbkRqOEZQRnJWLVdlaFFYTTZsWm55OTA1bmk0RllNV1ROeXk0S2fSAfwBQVVfeXFMTTdmRUFPdkRpdTVyWEZKb3dLbDV0REtfbXc3cXdUYXp0b2hBcXAwaDN4N1RVTUlVd0hOcWl3bFIzMjU3RC05Tk9RRmRhOTU0TlNZQjZJTldYekxkdlRqeEs0NUtEZVA1VTVwbHNrWE5ISWE4RzBGYk94emd3eTNtc0E5a0dsVDl4ZTI4Rm13bGM5TnFfWnVWeVNQdWVRV2ZPRFhRa1c2SUQ1em52TXVjR2NQZEZPY2l4RjVoOGdxMlVSSERjNUNhWjV1QjJRSHFOeEtHUmN6Q25EajhGUEZyVi1XZWhRWE02bFpueTkwNW5pNEZZTVdUTnl5NEtn?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-04T13:38:50+05:30",
+      "publishers": [
+        "Asianet Newsable"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-ea03095c39",
+      "title": "Bengaluru Metro Update: BMRCL Invites Bids For 4 Proposed Corridors Spanning 88 Km",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQWl4eFZIRFNpa2VjekRuNkF5dWxOd2FtRF81cjVqRjNjcDg0VzFhUVVDZ3FuaWJJNnd1b1J6Z2N2UUZndnNEbWVKekdSUlhTamluRnFXMGR5SzNIcFFYNW5XN2JWb28xQ3h5dGNVRDdRTzdudHNFRnltaVNpUWM3TlJiazllVVpobENjQ2VqMHlNdl82bkIyNDhjcHpqcF9KRnE3bzQxczYtRzVVU3kwa3RPRHFJV1ZQWG9INjVRbzRsdjZmbC15SXVZTFJYZ0tqMEVhT21GRERwTTFHdU1XN1EyWdIB4wFBVV95cUxQQWl4eFZIRFNpa2VjekRuNkF5dWxOd2FtRF81cjVqRjNjcDg0VzFhUVVDZ3FuaWJJNnd1b1J6Z2N2UUZndnNEbWVKekdSUlhTamluRnFXMGR5SzNIcFFYNW5XN2JWb28xQ3h5dGNVRDdRTzdudHNFRnltaVNpUWM3TlJiazllVVpobENjQ2VqMHlNdl82bkIyNDhjcHpqcF9KRnE3bzQxczYtRzVVU3kwa3RPRHFJV1ZQWG9INjVRbzRsdjZmbC15SXVZTFJYZ0tqMEVhT21GRERwTTFHdU1XN1EyWQ?oc=5"
+    }
+  ],
+  "unavailable": []
+}
