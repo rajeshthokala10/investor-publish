@@ -1206,19 +1206,19 @@
     }
   ],
   "daily": {
-    "edition": "2026-12-17",
+    "edition": "2026-12-18",
     "status": "partial",
     "window": {
-      "end": "2026-12-17T06:00:00+05:30",
-      "start": "2026-12-14T06:00:00+05:30"
+      "end": "2026-12-18T06:00:00+05:30",
+      "start": "2026-12-15T06:00:00+05:30"
     }
   },
   "downloads": {
     "daily": {
       "file": "bangalore-realestate-delta-latest.pdf",
       "pages": 5,
-      "size_mb": 0.8,
-      "title": "Bangalore Realestate Delta — 2026-12-17"
+      "size_mb": 0.9,
+      "title": "Bangalore Realestate Delta — 2026-12-18"
     },
     "magazine": {
       "cover": "magazine-cover.png",
@@ -1228,7 +1228,7 @@
       "title": "Bengaluru Property Review — November 2026"
     }
   },
-  "generated_at": "2026-12-17T07:23:04+05:30",
+  "generated_at": "2026-12-18T06:22:35+05:30",
   "growth_towns": [
     {
       "claim_ids": [
@@ -2250,370 +2250,366 @@
     ]
   },
   "news": {
-    "evening_refresh": "2026-12-16T18:16:55+05:30",
+    "evening_refresh": "2026-12-17T18:06:25+05:30",
     "headlines": [
       {
-        "published_at": "2026-12-17T04:03:29+05:30",
+        "published_at": "2026-12-18T04:34:26+05:30",
         "publishers": [
-          "Deccan Herald"
+          "Urban Acres"
         ],
-        "title": "Karnataka HC refuses to quash ED proceedings against Embassy promoters in KIADB land case",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWHdyTmJEUFMzUWtVNFFVM3U1ZDhwd3NZbm1YNGQ4SkVfUFhwVjJnR0VpM1N4MjFhNG41cWN0SWxnT0NhbW5kOTlHQnJvNFg0LTRGblA5WWNCbm53Z2hJMjkyaDhaS3VRQXJrcnNybDRXV0otWmRob21hN3NLU3Zya19VNjlxZzY1SFZaNEZSaGVsTkUwdEFfSGxzZFktNGRnc0haWlRPVzRtZUlJaHlXdzdyOWtBNVY3WmVjSXNQa1IxMjBGVEdOMjRLd0xKNlBzeEowczBuWDhLalBuckVRSmttUE5oME0?oc=5",
+        "title": "K-100 Drain in Bengaluru Hit by Sewage and Garbage",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5hMld0bGRBQVJiaTFveGNNRC0xVF9FNEkweEs1VkhvYjR3clFlR1J0RWRRcEVmZDEybXF0aW41YzNva3VTZ3NTRHpfME5XZVRrcXRoTGhYb0pybVNMVVMxOWkzdVVqZ3ZDZjlQdGxkbG5EUW01bTdSdzB3?oc=5",
         "zone": "City-wide"
       },
       {
-        "published_at": "2026-12-17T00:08:45+05:30",
+        "published_at": "2026-12-18T00:18:00+05:30",
         "publishers": [
-          "Asianet Newsable"
+          "The Times of India"
         ],
-        "title": "Bengaluru Water Cut: BWSSB Announces 12-Hour Supply Disruption On December 17-18, Check Affected Areas",
-        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObzZmMFR3eHNuaTJfbGlkXzFMNTF2aWpmSE16THRPN0pxNFdzOHM5SHhJaXJyVDd1ZVo2Y3BVUktseGRTamptUHBBSVktdERDNzNNR21CVFY5ZUJtTDBzV05FemNSWFZZQ1RPT243YnJmY3BSWU1RdEZyNDl1SHlVQXJPVERBbzZJQ1JVMU9vUktDZTRIc0MtMkhtcUZqa3RkNU5hSEpDeGhxVGM3RzQyQ2JNTTVyXzlZU0JDU2FLZG9xZHZ4ajZpRlkxSVladDF5dUhZcy04MXFuNnNTNGZ5R0pFY3JiYmRMUmpv0gHwAUFVX3lxTFB3TjA1Z2p4aTBzX1ExRzBxWVNWTF9IaUtuY2hENUVrc0Q1XzZWaTVDT2tabnREVi1KcW1KNEJ5ZHhzYkYwSmxuZmIzVG9reGRmLTloWXAtd3llalRVRlRvNmhxdHpGNXZxWWF4bE9oUFJBVVJlYmQ4N281LWV2TXFkUDQzcnlBQ1JpcUVXb0RDU2NjNV9wajF4TzFMZk9UWjNQS21uVm9kQkFxQzhEeFZvZFpQaFZFS1hCa3piVmphSDBLRlVNVFFaR2xkbWpYMlNZX181d0t4ZEg0Vi1CRXJmV2NIcmt5blQyeUx6OG43Qg?oc=5",
+        "title": "‘It’s already 230 minutes’: Namma Metro clarifies overtime limit",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYjlKS0ZRR1ktY1NBRVBCbDJ6cVdZNFZJdHZ5MUdfdXU5TFZMOU1ab2ZvN2ZYNkhzZVVoZEdpQWE5aXF3S3o2ZGd5WUJmaU1iM2JwTTJVLXk5ZkltNXBIaml0d3RsUklUMGw3Q1FSTkhJcGpvWXBWOFVqNTMwMl9HTlpDV0ZHc1V1aHFIbjdSbE83WnUtdHJDNkJFTUhmUUFxNEdWSFF1Zk0wbDd5dmhPdHItNlZ4Y1Nub0lWZHJoX1lZUnBzdzhqR0Jrb1lTTXh4aXNB0gHYAUFVX3lxTE1QcFR1U2s3WmlFOEpRbjhxX0RGNUEwSW0yMzVaNUxKZUlEZzI4TXZXaUJJLVp0TUxiaVNVV2pOREFnOEEwVVl1c3dQMThyUi1XLWh5ZGRYR2ZPYk5YQ1NpSkR4dEdlQjRzUjI0QS1UWXpWVm1NV2lfSkF5bHZURzhvOHVJc3ZUQ2RNRHhva0pXTFpQLUNGYlBNNTRCLWFRSlVOSUZ3QUNOZE9SRzlpRUZVU0ZsNnF1d1RBNG5EZk1qUkNWeW1UNkpqX1FabDRuTmtkczAxUEpnbA?oc=5",
         "zone": "City-wide"
       },
       {
-        "published_at": "2026-12-16T23:37:13+05:30",
+        "published_at": "2026-12-18T00:05:06+05:30",
         "publishers": [
-          "India Today"
+          "Vartha Bharati"
         ],
-        "title": "No Cauvery water for pools, car wash in Bengaluru; violators may face Rs 5,000 fine",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUExLWUN2TUxzRWFSYnZlVld4LWR2UzgwcmFvZ2kxYlVfblR5Wk1MdVZOTmRnbGZqcnIxRm95VjhuYkZfbFV0NkRzUjN1UlJpR3B2TTBCU0dQX09xMVAtbldUa0dwVktGcTF5ZjE3YnFlejloWUVLMG51ZE1XTXBEQm9NUHVBUF9nd0lhWmxkVzhnQktxdXlPdmRBY2ZiaUVobG5KelBzek1JOXRmOXZYMldJN21jbDRGeFlDbHlVTUxwWE3SAcgBQVVfeXFMUF9DWFktellhWjhtRk8wV09Ma0t0ZEowR1dtRjFSVmZmc3l1R1NnczFGSUlSa2lMeUk1cXpFZktTVUNPWEFnWEJkTF9qN1RLancxckdLT0lsc1otRDZkV0VVTEUzQkV2aF9LdEx6SXl5Rl9kdFplNmxyS2dRR3hpcGhhdTVSajdTalJPX3ZqWmxfc1pWWmJRLWRLVmFMem9jZzBRRXBVRFlCMklHeGR0WUdibVRvdFNHem5ub3ZlS0Y5R3RDSE1YLVc?oc=5",
+        "title": "Karnataka Ready to Hold GBA Elections as Directed by Supreme Court: CM Shivakumar",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQUZHZDl3aTNYN0k2QlU0YVU0SG9wYVNsaU9WTTdDdW5tWGk2U05Bc3FDbm5DcC1INnp0ZEJmZmRBV1VHTkdPZldnSFIzLTRyNFFsZkFkN3lDMVBwLVVQRlR0TXg0dHJkVUo3SDRPaGRBUHU0dVI0LVZCX3FHWUQ4V0ZYT1pEZUNCdmEtT3QxMnJoaURsY2wzaV9ReTZmOVltRXBFRzhZdkl0RlZSbEREQUZjUWJmSkVETmw5T1VsVEQ0enFkblVnRDAxVdIB0AFBVV95cUxPMUh5cFl0cE9IdHhIRzlOUVpfeWdZQVpNNmlZMXRyYnM2MnNMbU9yZjE5WGw4ekFSQjJiWVhpSUU1N0JtQ2pmU2Njbjhqd2h3Mk9EQ2psS1ZpcUdCRDNUbVBSMExmNDJ4bGZFZUlWSU1YU3NjdFpfQ3BJVndyUlc2TEE2anBGZTlfdFRLVXVmS2F4bC14Y2J0Uy1ZWWNfVVBlWnF1REVHaXI4YjdqVkZ4M0phb0JhTl9Ra1dOS2dnZGo1ME1hZHg3cjNOS05FT0h3?oc=5",
         "zone": "City-wide"
       },
       {
-        "published_at": "2026-12-16T23:11:21+05:30",
-        "publishers": [
-          "The New Indian Express"
-        ],
-        "title": "BWSSB bans use of Cauvery water supply for other purposes",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQak5INjdlb2lqckF4MkVmRWtyUVdrR082LTQ1TXEwYzJsZjNhcHAxRjRrMXU5Tlo1Rno5aHRUTlI5NDdkcXZHR1RiT05jYWdyWUJCWkk2Y0c5ZWcxU29wQmNTSzZnUDJPWm9nT0c5TkNSWUlpMC1iUjZzWG9XU1M2YUlLSlRUcmh4MG9aTXdNRmVGSWhXbG9aTjBLdUdTMlpXdXF2TnhJaXlRTEg3b25tOFZBbVdsY1FJZzZ30gHIAUFVX3lxTFBzaWc0WElLMmlEcnlpak1yWDM2TFNSR3h3UWxQVmdkeGl4WEtBdmk2TDR5T1VvdUdweS1FSktXSWpCajMzNlU5LS1iRlU0RmRMTGFCUy1icVB2VTlELWhUN1FVbVZCRWZDRnc1dTF5bmN4QTA5MmpXNVZYOWtkN2xXYjdwcDdIcm15b0VzRGRBQ3hqNkZySWRpSlVVYjdPVC02RGs3N0x6QmdnYzNNLWJkTVY4SUdlMEpUS1RURTFkcFN4clFuOF9F?oc=5",
-        "zone": "City-wide"
-      },
-      {
-        "published_at": "2026-12-16T21:48:01+05:30",
-        "publishers": [
-          "thehindu.com"
-        ],
-        "title": "Green SM cab vandalised, driver harassed near Bengaluru airport",
-        "url": "https://www.thehindu.com/news/cities/bangalore/green-sm-cab-vandalised-driver-harassed-near-bengaluru-airport/article71824090.ece",
-        "zone": "North"
-      },
-      {
-        "published_at": "2026-12-16T21:40:45+05:30",
-        "publishers": [
-          "The Hindu",
-          "thehindu.com"
-        ],
-        "title": "Tunnel roads, Peripheral Ring Road make headway despite criticism",
-        "url": "https://www.thehindu.com/news/cities/bangalore/tunnel-roads-peripheral-ring-road-make-headway-despite-criticism/article71823827.ece",
-        "zone": "Outer ring"
-      },
-      {
-        "published_at": "2026-12-16T21:15:00+05:30",
-        "publishers": [
-          "Organiser"
-        ],
-        "title": "Karnataka Lokayukta Justice BS Patil suspends DySP over illegal asset snooping & Rs 1 crore extortion plot",
-        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQYjdELWYwU1FzZ3ZJOGFPbHIweGhwWDY5T0JPSHY0R25vdzUwTlFQblYwYU5CRVkxbjVtYWtla2NSR2lvSzZTWEp5ekhkak5Zbm5fMGNKLWdfRWMtZHhjN0NDalhMbUNnUThiMnYzZmx6UTIzQ25BVTBBMUc1NHR3UUk3UWt5NXdwYWhGQkNlWk92NzBBM1JNenlUdUJnNHNSV2sxSzI0VmY1YTl3LU00SV9weGltRm82dmwza2t2RVpZQnp6TGhRaFlBUjd1VGF2RXkzME9Bc2tqX3ZXUHFJQkJ0dFZ4Z0NkY1lHVE1NeW9LTUd20gH6AUFVX3lxTE01Q1VraEJUQXJKbDR3YkRRVGlPcHFtSFdTTmN5eVZvZHgyN01iU1pEaWp2VDBPRl81RElwUFhEeFlzSndHeloxRms3LVkwUHM0Z3VaV3ZpWkpHYkJQVk1XRHQ5bUlzUF9BZzB5b0l5TGZqWHNjaGtOOEFIZ09PYjdBd0NqVHRrTTFEZDRidUJ2Z1prNG1hQTVEcWQxcjBSaEd4R3lOc0hqaFFLZ05fMGZZdk9VYzUtQnZsRTBEUlI4RktZcktrOEQwaXA4ZmF4Z1g1NXZLNHB0R1Y3dVNZOFpNazBSbnVzcGxLbGtOeFBMRVJqZkFjTHZwQXc?oc=5",
-        "zone": "City-wide"
-      },
-      {
-        "published_at": "2026-12-16T21:06:00+05:30",
-        "publishers": [
-          "The Times of India",
-          "timesofindia.indiatimes.com"
-        ],
-        "title": "No Cauvery water for pools, car wash; construction sites told to use treated water in Bengaluru",
-        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNdXZMaGVWNVZEaWxmYVRRTnRxVDBaWWlpMFdDbmpFWDFBaElpZDZIT3pLV3ZiYnE4YmhWQmx5SGxXQmFlbV9OY3ZoUkdWQ241NDZOaVRndnlhSTBoZVlCNW5UZ1h4U1ZyYzE3RmI5WlJMdTFGcERnUXpIXzFlaU8zdXl5SWpBNHpETWpHcWQyNzh0OFJxNl95YXBZeXlkbUJZemZMaThHcEJ3TVJqd1hHOVlXNVJrOHQyZ3d6ZTM3aGx5TlF6UXlqZ3BqU296eFlMVFEwR3RwYzBQV1dyOF9wbjh0eEs5STBqLURwRHNweXNiQXcxcklxMG1DQ1hDUDTSAYQCQVVfeXFMT2JqV0lLcnVlSDBlMThudUlMUnlOaTEwbW9nd01BWUprWktmVEdQWnczWFA0dU1hdEkwOTh4N2RtSkpCeGJDRTVFNzNwaXFZcThDb1hZc2o1YjNkNUtvck1Kb1JaZzJBTlc5a0tMTHZZekIxMzhHMXEwaFcza1VnRG1xUm44aXhtVF9HVE1FUTM3OUxxTEhOZnRZWmoxS1FtSGlnTV9jX3Bsd2NGM3ZkNG1fMlJXa3pXdkI0VVVLM2xOTUFFb0JNbnV2Qk91Q3I0WXFHMkZza1BGRERMR2g5VHFhMmVkeGtKNjM0WHg4WGx1Uzk5ZFEzMDN5TU9iWDRweEFVRWk?oc=5",
-        "zone": "City-wide"
-      },
-      {
-        "published_at": "2026-12-16T20:45:12+05:30",
+        "published_at": "2026-12-17T22:58:49+05:30",
         "publishers": [
           "The Hindu"
         ],
-        "title": "BWSSB reiterates restrictions on use of Cauvery water for non-potable purposes",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORndkSmc2LWExZ3ZoOUhEZzJFZXI4NFFvUkx4NTcya21QZkJzcU1KdXpkYXpsZzJyUmY4SGhrUjAwZWhObjRnUGdJUVFDd2NRSWQ3U09Zdl8tZ0Q5dXRCMEM2VXVDaDB6RUZoSHptYUgwclRKQUdCd2ozUHB5OXdzSllTTDdRNmFGV054M1hXZk9zbWhfVnpZZ01NNEp5b1dqbE1CSXBaazNKV29ESlg0UERjc1BFbWwzMTZiZ0xHTVIxY0k2OW9EQ2NQSTJ4V1hCdVdwRzhNZ2pWc3JmT3fSAeQBQVVfeXFMTjJJbUNKaHFZWEhRbzFndDZVcHZFR3IxUDlRWVF2VVZEM1BqUmdhdHVtcjBmbnFiN1FwMkg3Tm5PRkJvVEJIX18wcXUtRUgtV1RkVV9xeTFaU3o2a3JXRFFrNmEyM3Z6WjZVVkN3MGRHZHdNTDlYYkh2bUNpc0NvMS00OFJOVU1VTFRlcDdjc29UcmZxQmpvVDNER0xZYk9WbGdNSWI4S1g2c25WekhLMHd4ZUt3dW5FOGtFRUJBZE5hbzNNbE5FcmlBaDMwSkdNanI5aWttVkpSdG11MkJRN0lPdkxE?oc=5",
+        "title": "Not possible to complete GBA polls by February 15, Karnataka SEC tells Supreme Court",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdl90dzV0b0pfSDBNWjBqeG5TQTBRdzQ0UUJyNFFBbHVZTkRYNmFWMmFtV1ctYUZFbkx5S21DYklUbmJfZlpWOXhmXy1Ib2d6ZlRIdUtNZml3R2dZV04zTW0taDhfRUFvZGpsU2hXNGxVRHBXeXhBYWxzNDBfbVl6NTVzR2VwelZJYXpDc3dnMU9NMHAtanFWWlVHeFFMdkEwYVBJQlFwcFIzWFJkWUZKenJlTkV6ZnlZbjdHblhvdDhDTUN1X1piTE1xSnU5LUtqV0JLUWJKYjBYZ9IB4AFBVV95cUxQVnBzZ0FiNW52MDEwczFsUWRtM0VQa2s4a3VlU01wOV9la3Z4VXFIRVJub3lxVWI2VTdNSnBXQ09CdmFyck9ENGF6czloMzZaTlBacUF3VFE4ODJWTGcwaWhIdGtCdnNIa1otSEdRV3JHYzI2RzBiNFNFWHNCdVYwZ3lZYkpSb0dxdUctZXBrRXZHb0V1TW5naHhZaUZDRTYyN3B0V2pRcVpOZDRjSUlfU2pUUFhjdGdlSFBDSE0zaHJWRGdpTVU1ZzFKOGxJY205c2hEX053aDcxMTk3MmhxUg?oc=5",
         "zone": "City-wide"
       },
       {
-        "published_at": "2026-12-16T19:09:47+05:30",
-        "publishers": [
-          "Moneycontrol.com"
-        ],
-        "title": "Karnataka High Court rejects Embassy Group pleas, allows ED to continue probe into alleged KIADB land...",
-        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMjNiNC1HNkhnTkFqbDBtSTlrTzFPcGg4Y1lHemlodFNwWXJqLTlRZ2pOdEliaGJfUURLQS12THRuT0Q4bHMzM1Zrd2hoREVTLURIZzVCTjRPS0lnRG5Wc2FsejVYRFpxMVhhaXNuUndDdkFrNkJQTmhFUlpSU1FMcWZ4WTlPSVN3YXk3a0MzN24zeTZkZEoyaTlJUzJKYi1pRmszVUp3TGt0Qjh2RHp4SE1ISEZBNWhjdnRBeUlsZm9XRXliMHFrbnpLQnAyZ0hvcHNMUzRfV0s5UnRDWXZIWDNvem1EMDlFM2UwXzhBQldROWt1T1BOTF83YlZpd9IBgwJBVV95cUxONVZDNWdFaURwT2h2M1F4Y2JXeDgzYldDMXNsOG9IVFlCNkM0enJqUVlyX0YybjMyMjQ0OHBjRUxqVXNkWnZtTDJWTndfeHZDTDI4NGdEZTA0Wk1lWFEzcE9renNYSi1sT2lnNGZza0ZXVUY5Z0RUUEc3aElJLTVoeng5R1h6NGlrbGZOb2NWSGVvWkVEbUs5M05TRkNtbGo2VGJ4ank1N094R25GOVFDVndXaGNzb1VDMGJxQ1QyM3lnQU13WlFSaUpnb0JOR2M1el9tUmx2Q0E3VDZQajVHSHJCSExVbnRHNFhpMURFSmtmdThQNjhocmZsYlVMZHB2M1M4?oc=5",
-        "zone": "City-wide"
-      },
-      {
-        "published_at": "2026-12-16T17:52:41+05:30",
+        "published_at": "2026-12-17T22:37:58+05:30",
         "publishers": [
           "Urban Acres"
         ],
-        "title": "Bengaluru imposes BWSSB water-use restrictions",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBhTV82QmFPb3dNTm52NUNpckYtY3Q1alV3Q08zcDg3aWV4T3VuRGd6d2MzeGtCNzctd3NlaDVzRm9BQVdhSTNjVkdvOVo4bk1FQlBlZVdNSU5LTjRwWVNWdk1BWEtBNWcwUi1KaGN0Nm1QajBpYnRNWTJB?oc=5",
+        "title": "Namma Metro travel limit extended to 230 minutes",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QTXhzYkJVV2ZQUWlDVWc1c1o2TElSZXM4OXZ0VjQ2NWJZbWVSajFJa2pHRFRKamY1OURuZVVyR1pzS0JwY21SR3dwa0RnMVhzUkowZGxpVjI2bldTMzR0UzNEbXN6bEJfb0ZyTUZJdHJKQWZBMEdZaGVn?oc=5",
         "zone": "City-wide"
       },
       {
-        "published_at": "2026-12-16T17:15:31+05:30",
-        "publishers": [
-          "LiveLawBiz"
-        ],
-        "title": "Developers Who Fail To Deliver Advertised Amenities Commit Misrepresentation: Karnataka RERA",
-        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxONjZBZnVNRHZIallhZkRwNUlmdUJBWmJoczZ4S3drX05jbzROQWhLaWIwa05mNDFES1ZnYlNkQjdkblh2aE0tMElmMHd5dFZHUF9aUjdBeU1aVFJtUzZEUzdaNHcxX1Rid2lDUGtUZUFFUVBEalJFZUdlbXVCU2ZveklyZnZVV3dQVF9xYlFOZG1PbzRsZndoYXdoVG5veW83b3hCRC02cXItVVl3dzNQejIyTzBFUEdZLXYzMlZUdmwzQUlvenFqMVpyY29pQ2dIeXRuN1RoN3dEZDB2dlN5TXZ5cFpLWGQyMGJvV0ZUN1hCMFE5TENB0gH8AUFVX3lxTE1OdUF4VEVuckF4cDJUWTBELTE0WHNXWmptd3ZhazRUUW9ld3l2bm95UFZMd1NlZXNsTjFVdUtvZXF6eWpFWGx2cUFVbmJPejhSXzNqLVd5ZGFleGxtZVRDZ08xV2U0MHNoUE5zY21vaWF4UVhDUDlHcTI2Rm03cnFpcG5VLVhWSWkySGFqQ0pCa1VKSVpuRTlvZTQ4ZkdYdlBpRk9UcUhGbDEwenZEbTMtSGsyV3VWaFBFTWFBVDJaZzdwcVIwckp5UXFmcmpNS3Y5WFJ0SDBlcjd0bndmQWdGblhDendXcklNV1NTYzlwSndKSEFUV3AxX1U2NA?oc=5",
-        "zone": "City-wide"
-      },
-      {
-        "published_at": "2026-12-16T16:48:41+05:30",
-        "publishers": [
-          "Indian Aviation News Net"
-        ],
-        "title": "New indigenous systems at Bengaluru Airport to streamline aircraft movements, reduce delays",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMl9ySlBzOF9VUURVLW9OOTJabk9aM1BGTXA3Y1NuLUl0Z2hnRXlUeTg0RGlFQ0hrdDNmZzgzVVVRMmVfMzg1Z3czRlpWN2dGZkhtSC1IVXQ3R1ZPaEFPczVxbmt6Nkx0YTJJbHU4RUxnVENDS292eWdzZ0NaVXNUMy03MTItWjdUNTFSM0U0Y1NucVdNQVU0aTZabWJ1ek83OEVxX043cFAxT04zcG5MWndkOVlOQnR0bDVWdFh2ZGs0OUNabjRuOU9LWDZHWUdPQk8zc1Vzc1pfYWM?oc=5",
-        "zone": "North"
-      },
-      {
-        "published_at": "2026-12-16T16:37:57+05:30",
-        "publishers": [
-          "livemint.com"
-        ],
-        "title": "Can children claim a share in ancestral land partitioned between father and uncle? Here’s what Karnataka HC said",
-        "url": "https://www.livemint.com/money/can-children-claim-a-share-in-ancestral-land-partitioned-between-father-and-uncle-here-s-what-karnataka-hc-said-11797416976327.html",
-        "zone": "City-wide"
-      },
-      {
-        "published_at": "2026-12-16T15:56:36+05:30",
-        "publishers": [
-          "Urban Acres"
-        ],
-        "title": "Bengaluru Airport Begins ₹6,000-Crore T2 Expansion",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZ3gtMW13U1RkYWdhUG5jNXBwWG5DNi16bDhSRUFlcTg2a2gxY25IRE8zckZRREVVVWQxZk1SVGp0WUFvVEVGVERIVDNXRk5tWUFMSzhjY1FZMkk3WE1hZVZGV092NzZ1RWxoT3E4VF85RHYwR09ySW55eGw0eHhmOXNwZXE?oc=5",
-        "zone": "North"
-      },
-      {
-        "published_at": "2026-12-16T14:56:32+05:30",
-        "publishers": [
-          "The Indian Express"
-        ],
-        "title": "More gates, faster landings: Bengaluru airport revamp to serve 4.5 cr more flyers",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUWNKT2k2OG5tcnR1MWNwb2ZaT1VTX0tRRGdnTjNjZmdiZ1RydHZSWjU1N1Izb2pVc0s0WU5QaUVvSVlLVEN5MEV4QXE4SWw1M1FtSC1qdURQY1Y2S0FCbElIS0Vzcks3SlZ6clVNdVBEbXlnYkJNb044TFJlSUY0MmZXQVFLNUR1NU9BX0hNS3Z0QU1ock1FMHhKX1VzNUVHRVQtVkFQVDFJRWU2SXgtSHpUa0ozZWp2SFZuQTJ6VGpUdmFYVlREV2ZEYnk3ZW1IWTFmMENtONIB3gFBVV95cUxPRnY4M3FUa0ZBRFZ2XzF2WUxfOHRhYzB2OVZKS2tlU2ljcUFWdlpYOFpDLTJtTHN1c0lEVFM0TTRXV2xUekI0TGJDc2RTQjB4ZXpwSTdyeDJfR0UxS01QLTA5bkR4VkU4dGloTGNtQklydTBWLXNSZlVibWJsTFVTSVZsTUNaeXhBcnA3aVhwTEZkMkcwNThnMUxMbmZUa0k5d2tiN0Q4d21hUjl3dkNfVEZ5aFU1RklpT3loU0pQZDdPTFRSYlh1MzVhd3FZdzFCUHNNVmJCVFFTemZVNHc?oc=5",
-        "zone": "North"
-      },
-      {
-        "published_at": "2026-12-16T14:12:25+05:30",
-        "publishers": [
-          "News Karnataka"
-        ],
-        "title": "Bengaluru Metro Yellow Line Ridership Remains Low",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS0FIWkh6YzhnLWRDcWdLb0NPa2NVa1BhRGZDVUpDXzlaS3JRZGxnMWZZZTBQSUlBSmdfT25UYVJHRGxUbXo3VGgzQmdhdFlrYld2OTRueHdsWDJuRHd1VjB3Qm9CTkphRldqVUJ6ZWtrd1BuTmJuR0xRY3FnR2lrZDVXc05tZHprOWp6SGJ0WmR4RUVoUW9CSmxZbw?oc=5",
-        "zone": "City-wide"
-      },
-      {
-        "published_at": "2026-12-16T14:06:47+05:30",
-        "publishers": [
-          "Construction World"
-        ],
-        "title": "Sattva Group launches Rs 6 billion plotted project in North Bengaluru",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbHlyVmhRZHh3ZUJHR3NOcnlsSC1VZ3RSUVpXZnhjYXFzaVVpZnB1MGMtV0VySVBPZWZlLU1XanpYM09xeUhEOF9WZi1yaE5CYnczUzQ0UlV1MWNSQVk0NkYyakM1SnlMWld0UEdDNmFBTEVwZjNoMHlUX3MySFBsOTV3TGw4Y241R3RvYWoya1NoOHUyMHNvX2pESmJKc0pXbWlRUWZXTi1tQzhQN0hwOHpldDZwa0F5eldFdUhJdXZWUkJtcU0za054OHVySENVZkNWcnkzc1NzdVFLY1VCbFhZenhtdw?oc=5",
-        "zone": "City-wide"
-      },
-      {
-        "published_at": "2026-12-16T13:00:27+05:30",
-        "publishers": [
-          "Oneindia"
-        ],
-        "title": "GBA Naksha Launched In Bengaluru: Citizens Can Track Road Works, Project Costs And Contractors",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaXp5REFTZ3ZjUVR5aGJ0OWY4bUE0M0pYSGptaGFfY2RDVkIzdGdRQkctYnVkb2lQdUhvcTJCUGxZWHNMeFpYaHM1VVV2bGVqX2tReU9pcWR1Z29tSll0VVFPTHpSd0NEdDFFSWw1U0pnTmFjaXR6WjVEenRVWGhGcnAyWmVPMnVNRk00ZThiSXhYdlN0Skp6bWZNSksxT0FYWXlxVGtacTNiNzVKS2ZLX05UZFNOWGR2TkFYbkxublNhWG1TUndjRlI5SURtbzFwV3ZWTHRKMA?oc=5",
-        "zone": "City-wide"
-      },
-      {
-        "published_at": "2026-12-16T12:55:17+05:30",
-        "publishers": [
-          "Urban Acres"
-        ],
-        "title": "Bengaluru’s housing expansion faces an infrastructure test",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92Ri1HdndqWWVheU5lbU1zRXFjb0FzaEV4X1d0NVRlWHZOVUVvUzI1ODduRUVnem45RHU4VEd2U3ZBT0JrUmZFeWU1SmgyYi1YTl9MWi1EME0yT3YtdWNoMVhyNFNNX0tZNlJEazl3LTctQVFxNndqZ1p3?oc=5",
-        "zone": "City-wide"
-      },
-      {
-        "published_at": "2026-12-16T12:30:09+05:30",
-        "publishers": [
-          "The Economic Times"
-        ],
-        "title": "GCC boom and disciplined supply power Bengaluru's next real estate wave, say industry leaders",
-        "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQQW9qOWJ1TjMyd2s3VzJwWlF3NzlucGMwYWhDRFRvSXdrS0VDc1BOdXBScWZyZ2hwSzlQSDZWT1I0U1VMTDJyQTFKWmF1eUpPdnV2Tk9qa2tSVWNsV0gwZ2VKcnBpeXh6WHd1V3RvWUdWRTRaUWFMamZSTEF6a0UzYmwxM18wVXpTMG41WnBQV0lVZTVvZW1aejhNUlBmeFhDUzhibkZLWm42SVJVU3JXTkpabkxlREszNkJ1YjNFeVYzOWRtSkFkY1k1WlhKS2tmLXZiQ1VNb2JwM3BPbmhTVGFjTUYxQ1dmd1h3SjdoQS1lS05NajFhOURZYmpXRzY0SloxZ1BrYjl3ZG11dnRhaWRTd9IBmAJBVV95cUxQVGdSRk5zRUpTV1o2VE1uZUNPcTR6MnowOGFvalh1WEM5dDJTeXB5bzAxT0ZSVWtMYWM2MEdZVjZRVWxoZm9NWlBIdGViTEdacGVNWjZfczlKQWVlZVdrUjQ5c3NDN2ZQQ3VvVVVCbWZ3LXIxUHpBbmk4Y1p3NFBMMV9yRU5zSUlYM2VDT2xjM29Vd0tYMm5JYnBsT25ubkk3YzllbTUyTmlaMDlTVkFQa3VncW96OHZYbnZxUVk4M1A3Mjd3UDA2RFUyNVQ4VE5oZ21MbFl0OFRsamZCQUVNTWdWR2c1ZkkwVXdrM0ZNdEVfQnRnSzh6aVpCbTI1aXhTaHZOZUQyaF9wRENwYVlFRV9hTEx1SzdH?oc=5",
-        "zone": "City-wide"
-      },
-      {
-        "published_at": "2026-12-16T11:49:50+05:30",
-        "publishers": [
-          "JournalArta"
-        ],
-        "title": "Bengaluru Airport Begins Terminal 2 Expansion",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeG8wZDlSN1hyRTFMRkJCWVFldjF1dWMzZGhrZ1dIeWxaSUp5WF8yS0lpMzZLZjNySFJwckU1OXE4Q0M5Wng5RGUyUEpmVkVMWTFfM0FGU2M5a092LUVKdUxUVG5IVHpORjdVS1daUWxwbzY4aGtLQmlRYmNvOUpYdV9PajI2bHR5MjRaNVJ1MA?oc=5",
-        "zone": "North"
-      },
-      {
-        "published_at": "2026-12-16T11:11:16+05:30",
-        "publishers": [
-          "Dailyhunt",
-          "Swarajya"
-        ],
-        "title": "Bengaluru Airport Begins Rs 6,000-Crore Terminal 2 Expansion To Handle 45 Million Passengers Annually",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTFZsWFVFRnVYMFV6czBHaGswN3JzUlY5bzdub1BjbE9IQ0thZFpkWnUyRmUyZWQ1emhqMF94TFpseFNDaW85YUNSQktjQ1RhVDhWRXFDRWsxRGxadXNCZGZvYjRBdV9jZENtVVc3NEFPUm8tREdGTXdjalNCZ3N3cmVRelRpTjBqbEF0LUNZeWx0Zk9ZNHozbWxOSHBIeDllMTZQTWg4cGVpcU83THp3ckg3ZHRWdjcxenIzZkhzNktzVHlYQW9YMkVSSG9DMzBZ0gHgAUFVX3lxTFBvdnN2Q1VWdDRCX09nZWpFUUNURTJEcGUtNEs3ZEQ1RFpWelhvSTlwNE80N0tOS2pMdFh3T0VxMVlzSUxvUWIxbWs5Ti1fLThqWXRwLTR0SlNBSVZnNTBKRzk5WjhKc1dVejkwWVI4TDh6cFNBVjA4YTl6Vkl4UEl0Skx4bE9YSHpFekVzeDZTOUlFNk1DMGxDd0RLMVNTMmNqTjNaejZUb3lUSExLZWIxVkE2MG9Ocll3YndVa0xNYVI3a1JjV2FGaGJTUjk4V0lfREg2R1lFT21BVkFNaXN6?oc=5",
-        "zone": "North"
-      },
-      {
-        "published_at": "2026-12-16T11:03:41+05:30",
-        "publishers": [
-          "The Financial Express"
-        ],
-        "title": "Bengaluru Airport expansion: How will T2 terminal handle 4.5 crore passengers annually",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbWozU09hY0JReFV6ZWNFZ2FfWFhSQ1ZCR0pmV2lKWFdWR3JpTzlsZ0s5Z2dGQXFZb1hBYWIyOTNNLVA0NXJnclB6THhnTmRyMkc2YjVHZHJDYjRTN19vX1FtckdmY0d4ZHRRRXJIOEZ2eHF6dm9EbzF1bDBXcHBQcmlGUnpJSEJtNXozQ2l3eE9ZTTExOTNkaGdNR3FhUEFOZWxJUEVGc3FkNjltdWxHZGdTUE9vMFJCNzZqeDdnVFVPVWt2ZDN0NGZVNU9aZERqS0NtMHctcWxfdUlqbnRoR1U4VUpjaVhXaFHSAfABQVVfeXFMTV9UWU9kSkNpS1NZU2M2bW1Dd0NwQ19CTF9lcXRpeFo1ckVNYWdKSWxMWU5nQ05XS184SkNiMnlNNU9SV1JWRzBRc1RfbGpjMktLbmhuRFVqZURJbXgwVmdCZ3J5U2VUOFdvTm5TR1NtNkNOZ1EwZ0laNUk3em5PbmtzNzV4TDRKRGRXbnBULXdmc21rWGxUYWVpZ1I3dkxvS3RnZ0FabDZqZTRPYnBYRGZHdVYzbFBkMnpJZVYtcTBvZ2x3Z096WHEyN2cxeGQyWU52OUFHMnhCUjUtQnRfQktrYk0xVXJINExjLXZ0MFhi?oc=5",
-        "zone": "North"
-      },
-      {
-        "published_at": "2026-12-16T10:43:26+05:30",
-        "publishers": [
-          "urbanacres.in"
-        ],
-        "title": "Bengaluru Second Airport Proposal to Reach Centre in Two Days",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9CZzlSX2k0bWYzdFhlMUFyQTlFMUhCeHFuLXNEa1lKVTFqZF9acjU5MFZOLXpqc0FSSUR4WkFJazg5TnZLR3Y4cWVTVWswMXZIUU15M25UYVZ1QldTZFJlZkZ6bm5fYmlWZlViRjJzQW91Sndzdjc0SA?oc=5",
-        "zone": "City-wide"
-      },
-      {
-        "published_at": "2026-12-16T09:41:38+05:30",
-        "publishers": [
-          "Urban Acres"
-        ],
-        "title": "Bengaluru Launches GBA Naksha for Road Work Tracking",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9XSEZzQU9YSEExU29NbUNUVHZ5TzRoVmpEdUtNTHlYMXJhTWh3b2JDanNOdUtJYkZ4QzJvbnlZeDFrYWd1M2JXMEttTEFhTW12NkFoY1UweWdtTUhQaFJDNUw5cnVsUkFvMENaOGExSlExd3FGMWU0a0V3?oc=5",
-        "zone": "City-wide"
-      },
-      {
-        "published_at": "2026-12-16T09:19:05+05:30",
-        "publishers": [
-          "The New Indian Express"
-        ],
-        "title": "Karnataka Election Commission to submit GBA poll schedule to SC today",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOGlRS3dXd1BjTWVEYVVrRE9RSUhzMjF2TUxPc1gyVUJ1NDhQNDhfdmV5cHFOMXRhYkNSYnBIdnN2VGotVlhudmJmVEhkV0p0aE5tZVpiYlYxQk1wa0tlaGpQQkdGM3JXak1aU1B4eHJfdmlzN2drbF94eHZ1aS1kMEk3MXp0bG1WR3A1SVJDeVRwWXBXeE1oY0xpaW1TM3FKNHRoWnNJbVpNamRaNEhobGhrMUlmeFVxbGIwMDdfc0twZmRmS2xQWEwxWdIB2AFBVV95cUxNZTlrYXFtRUdpazlCQ0o4UXRjNFI5dDJHWXlwRjY5bkhIUW1qQVBselUxWUxYbXNxUDZ2Szh0QW1uclkyd2dSeXdkQi1GenBoY3FoU3JnSmo5bjJFRE8yMWZ5ejlOazN2LWRkOTc1bEdZWThqT1FnVW9pUFJobHV1YXItNG0zQ0hsMXU0YVZvMW11dHM5OGNaMUFZSlUzY0tVSEg4YzBXZjRXZlBucWpxUG53RjhVNEs4amlJaUI2UTQwSlRTRmpWVERlUDRDS2Rud1A0a1lSSmY?oc=5",
-        "zone": "City-wide"
-      },
-      {
-        "published_at": "2026-12-16T09:17:20+05:30",
-        "publishers": [
-          "The New Indian Express"
-        ],
-        "title": "Second airport for Bengaluru could be new runway to growth",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTmpBWDcxMlljR3hCclk0dWx0SE9IOExtWmVpY2ZXVHdNb19xOHJYZkFuenVoRGVVSVFXWXpMZkpjVWZMU0NITEstbGdSbW9Hd0ZjMUlYd3lwejUzZXZnWG4wLVFFTFNwVk5yWEhQYmlITVJzU19jRl9lYjdEc1ZwM2F4V2VYa2Y5MVZXZ0NmWUxwQVZmMEVsaml0ZXhLRlhuV0ZmR0ViN3pOZl9td1NoMkRISFFsa3F2SC1WedIBygFBVV95cUxQRVlOVWpzWHJBVWZ6VkJnTVRoQ0QzM0NDQ0o4eVV0ZndxQXY0dngzT0lhTGk5cWp1a1ZVTDR4eng5ekZCMGxrdUhFYjMzalV3VkdQWlZuVURIMWFjSGlyNlBBNUZkdDBJYkNzNUQ4aDVGSWYtRUZGaXZpYUs2NkdQYjFvT1BhWkx2TDF6Z01OZzNiRzc3RGdEdS05cm1MYmtMX3NaUWs3dGdBcEZJRjN1TFV1QTc3YVZteGE1cGlrVVVVcHZIb3dST0Nn?oc=5",
-        "zone": "City-wide"
-      },
-      {
-        "published_at": "2026-12-16T09:13:13+05:30",
-        "publishers": [
-          "The New Indian Express"
-        ],
-        "title": "GBA Naksha: Bengaluru maps its road to accountability",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdC1hVTVHeFFMd1QtMkc0RFVhMXBwNjVRbGVNdGp6LTJCcm5FZFkzTE1BM19TZUtSNUU3SnZ5UEVFaHVOb2R1YW1RVHlpc2h3MENnSnI3QjZKanF5Yk5fYm5XZDhvTHpBMk5NLU83cWtHYmxZay1UeDhIMDhvT1JKeVFCM2l2X0NleTNhRFVVdHZnZjNNakRKQVVBZEtObHJKYnR6OTVuaTE2U0tGeG5IRldUd2_SAcIBQVVfeXFMTTgxYzJEZ2plWFZ2V2xEdzlrSklCYlZaZ3VibFN0bGJIWFh6VmVETzFqLWV2S2FzVTBWc28wSTNFLXFMX3djVEhfQTluczRmdE1vUlVSbDRjMFZaUTF4d2tvdnZBTTh4ZFhRem9zd0F6czg1UTk1b05CeWU0ZUI3UVFrdVJyRWs1SzdtTllLNHcyZUc2Nk5DSFdma2c0ZllISzM0NkhkZ2ktYTdhQTJWQW9TOG1sVFAwdEh5WDBRc3BXRGc?oc=5",
-        "zone": "City-wide"
-      },
-      {
-        "published_at": "2026-12-16T07:15:00+05:30",
-        "publishers": [
-          "Bangalore Mirror"
-        ],
-        "title": "Pink Line reshapes South Bengaluru’s property prospects",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOa1VHLUNCQmxkbXRFMFdVVEc3ZTdqNDZ3OElCYmFwZzVVUWEtME1oSVRhTDNhTFZXalIzVlZjbVgyWE9pcXEybmh3T1YwYVNpMXAwdnlBOVNrV1BJMjU0ZlQzeWNuWFIyUDI3bzhPYl96U05PMGd3U3dhV0pNZEtFSmVBdHpPLVRBa0thaE4ybHMxOW9CaDJIUFBZS2RzbFM2TVpQUk1MM1h3WXhRQ2M2bEs1M2pIX1FfUUVIVGxuVW4tS3RKRzFLWHdLRkx5bVFiN0HSAdcBQVVfeXFMUGhMMlJQbExTU2tGNG9qeWI5bWNNQlVmNUswYUZwZUc2UWd4NGxwZzZ3dm1tdFlaWFJCU2MwbHI3VHlTb1k5YTlDTFZqZW8ydHBkSlNxVndyYWxWbVFmMkhoRTNBNFAyd01NeTlneHlYVGpuSmViQjR6WXg0MmE2bUZOQTQxTjZDZlFzUzVOS1h3ZHAzTzN5MWFqR0ZYNGRtOUtLSDIyRU5MbnN0T3IyRUNoN0J4Zi1jM3hTOTZjVU41ejNxOU5zMDB4eldRdnBmV1ptdHlmY1U?oc=5",
-        "zone": "City-wide"
-      },
-      {
-        "published_at": "2026-12-16T05:58:00+05:30",
-        "publishers": [
-          "The Times of India"
-        ],
-        "title": "K’taka govt gears up for GBA polls, flags voter list concern",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMWNWY3pzQU1NUnBCZG85UFVIcnZHSXdyczJaX29JTkJSYUQyWVd5aUl6RFNmaXNac0ZqUEJ5dXBzYzJNeGFqYzlxeWROQURXNVNBSWgtUGtYV01IbkdhU3lCNnYwMHdJaE1NUVNCSE5odWdMZXJ6M0dTODkwb2V2Sk13UXJta1Z6eDF1cjcycGJpYU5iVHc2LUZyWGxqdTdFV1JCZUlNU25xODRNdzd1dDlLSmVLWnhvdUs5anZXcDIxc3VBcU5ZUWRQVmkwazVt0gHWAUFVX3lxTFB3Sk5VWXFsYmNBd0t5UEFOV2tyX3dFM3BGeVBsN25ndjF4ZzcyVnBLdnRmLVpiQ0xPZTRocTlwMjlObkFKcWpReUVFck9Eby00alpRYVpidnA2ajJQb0JqUmhtR2x1OHMxT05namE1NndCOXU5cWFpbF9Rb3Z6dmxDVngwVEVPR2t6b2JLN093a3ZJdlh3Mkh6V3pCMllXOWhXU0lGaWIxSXdicnd2eU9MTEp3VkJ5d3ljb3FicFlCNmRnQnkwNzdjc3EzLWtaUmFVdzhnTFE?oc=5",
-        "zone": "City-wide"
-      },
-      {
-        "published_at": "2026-12-16T05:55:00+05:30",
-        "publishers": [
-          "The Times of India"
-        ],
-        "title": "No more passing the buck: Greater Bengaluru Authority launches digital platform to track road digging and",
-        "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQVWtnMDdVSmU0Mmg4VXJ6OWxMM3pkdmZDd190enBBTDRfV2pxMEc1ZG9jcHN5LWZFWkxYY2lDVWphZnQ0Y0FpZlFaYXJ3SGl4M2wwOHg4azBPSXVMNGZ3REdVUEpaWS1hc3hWTE9uRmF2bXFkRTFNUVJQS1lmUFVma1YyM0V3TTM1SlFhREc3ZlZUcm51UkgzdGkyaXhoZWh4QUU2d0lZT3kxdlRCUGdQekJUS3lJbGtGTVBERl9yLUI3QnhpWDVITElfVHh0bnR0eDVkTkc4WHhyckdwUHMydXpKMUZGaDVMMDAxMjBkVS1EN1A2Q3RCVXNXQjR2LU5zLTBQekw2MVhXVm9tY0VhMy1lZGoydU9EV0h6SkpR0gGjAkFVX3lxTFBjMkZuSzlYTXFUYzdQRmNoZUQ0R0U5TkVkYlF1STBHdndXczdQM0d0cUo1SnYtc201ZFllSUhvWWFqOFpHTnJFZVV0RnJvOFF1Sk8zNTllZWRxcVR1WEZTaWdjTDJfMXlmak5iTmZ1QU96N2pzcVpNNUx3VDVUNWhqZmU3dmtqdGVkcU5VejBvMlVFX2RkVE9vak5zaXFaeGJpby00YVhaZVJUMWFUTmpIeG9JSHhuX3RRcm9sZTdVNUFwbXB2aWhVR28zcWxuNHIyTkF3WGpGQ3VPZWJtV2dfZmdxLU4xZ1VIa28zR3VHQWVzZFJTdmMtV1czM05lODVGX2t0aS0wVWJaUGNPajhETnhpa1RpeUtrbUFsLTI5UDZLUQ?oc=5",
-        "zone": "City-wide"
-      },
-      {
-        "published_at": "2026-12-16T05:49:00+05:30",
-        "publishers": [
-          "The Times of India"
-        ],
-        "title": "Bengaluru Metro’s Yellow Line yet to hit its ridership stride, draws less than half its projected commute",
-        "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNby1MQTZ0V0poQlFlZ2VybC1CM2U1Wjc3QkhNTG1QcVN4YldwbTZrS3ExQnV1M2NyT3dkR1VMeDN1ZzFkOUdKRURQTGt5YjA2ckVrVVBIckt3Tk5Fa0dNeHhwQnNwNTczcHdlY0hLSG9hdk1lc1VCUmMtVVFLeUU4cFdHRFdPOG9LQ2Nwd2gwNUJZLWpMc3hfQWdTUGdoTVhsa3dLTXBacmJZamt4QnBCMnY5WkJxQXR0WUNEcm1kdURZNEJLelZyZkQ4Qi15N0hldkIyWURYTVVfVUpSUTlpV1RUZ0psT29YT1ljb3RTV25fSXJTOHFZa1BOZkhIa1dlQV9vdGRtMXRhS0RxZ1dj0gGUAkFVX3lxTFBSb0NGNG9qZlpXdkJMakJDR1haOXpfcEF3VktRRXNMNTJqcy1hTHpUdV9xRWxsV05oMEcwSVU4UW1HdUZtbmhoVWdaNlMzMndZeUp6VHhOTWNGX2VuNlQ0ZXE2MVVwblo5R3FZdEg1U28xcG5MSGtDNC1KWlluMkl3cXVHa1pudVRYMzFTU3Y1d3B1YWZ3WC1wWEhDMFZ1ZTRvcldzbTd5M25aVnJUdWE5VGo0ZHhTaGNjeDV4MW1DdDRocXBQZVlBTFNodU9MczZUd2ZWVElNYmlpM3BIWFFwekREZERKUUtmVWRBWUh4UDlnVVFtcDhXRGh3RzVsa2xIMFRaUDhULVdCLTRqRTRHQ21vTw?oc=5",
-        "zone": "City-wide"
-      },
-      {
-        "published_at": "2026-12-16T04:48:59+05:30",
-        "publishers": [
-          "Urban Acres"
-        ],
-        "title": "Bengaluru Second Airport Proposal Heads to Centre",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBxNlgwR2VWRFRBbWdGZXNQejl3SGZUd2RURzBiVkVRcjBMamRqNjFwdUh0NExnVmczRk5jVDB6cFE3bXd5Q0daWVRXVFo3SVZ2dUZ4ZUNPT3dQY0M4cUZWNTgwM0oyWmROQXpFd21fT1lXVzM2dy1VRw?oc=5",
-        "zone": "City-wide"
-      },
-      {
-        "published_at": "2026-12-16T04:39:02+05:30",
+        "published_at": "2026-12-17T21:57:53+05:30",
         "publishers": [
           "Deccan Herald"
         ],
-        "title": "Bengaluru’s second airport proposal to be sent to Centre in next few days, says CM DK Shivakumar",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNb1JrMlNNb2JJRlJidWpYNm9CWE5SVi1WWGZCZ1RRN21TcTRNc2hULTRNWWxQdldicVlxREdpaFIwMXhDUThMT29RVmZPeXoyMk9yeEJUZmRyZzYzRXJwRjZxNGxRb3hmaFdEWlJSS0hiWUlnWlR0N3dtRjZ5MnJXcndHTGZCX2lrclBodUs1MnpiQ1lMS1hDaWxWWGllamNselJpek5FTnE4cWhWaDFlMmduZE1QZFB5dnZmX0lHMEhfMGRUb0syWW5RRHBWWXRSeHk0eGQ0SzhneGRoakdqMHpod3UxZEkzeUhlWjFn?oc=5",
+        "title": "Passengers can stay in Bengaluru metro network for 230 mins: BMRCL",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ0w0QW1GWDh1SGlIS0N0eUtOMW9Hc1l0NTRNVFlKd1VwS3AwSmpkSTZfYUpVSm5xRnkyWmt3ckRYcWFhT251ZjA5aWZLT1J5SXNpd2FjSG1TYkRURjdTdWRJRjhjOHJtYVlLTnJCN1Q2eE1ueWdjT3JUWnFOOHQ2aGZ3QXJZbW1vZnBlelpRSGtnNFlrWlpiQlV6d3V0SE13bnBxZHpzNjR3Wl9uR0NkMGY4RTl2ckNhM1RqZUpUTm5sc3JwdXJB?oc=5",
         "zone": "City-wide"
       },
       {
-        "published_at": "2026-12-16T02:21:03+05:30",
+        "published_at": "2026-12-17T20:52:00+05:30",
+        "publishers": [
+          "The Times of India"
+        ],
+        "title": "Greater Bengaluru Authority’s online system to OK building plans within 30 mins",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQd1RMcU5GbWJMdkZLUUp0ZnNaTXE2RDRRVkFBZmJKcjRGZjFDeC1PM09ua2pFdmZ4UXVKdUcyWUJNQ2pJaGZtLW1pZmFRUFZ5blJaQlVFRkFjMk96SzV6dEQ1VjFaajByU2VFZi16dE1yemtCajI3ZFlaVnVPYS1MMFpkV2ZWdXRua0RIZFNPX3N3WkpNNG91WHB2QUFWaXlZY2xHQmVTaWNIYllNRTVKa3B5YnFFMmFlbmVoNHZPX2Vqd01ETE45Y1BvdmdjeW9QV0dVS1ZSV2R4dGlYTlcydTlRaDFMczF4bDhv0gHwAUFVX3lxTE9BNThSOEpHSlBxSm9xS3BISkxjSzJBZkhCUjBUVE0xV3FIRUpvQ0stdlZmLUZ4WU1PQUhqY09hU1NZQUZaYm1VTlJBdU1kem9GQmlvdjNvOExySHJkSXJubHh5bTVqMXFEQ243VmV2LW9RRGtQX0hMQzFnQnl6NFUtYUtmTkhlM01ULWw4aElzRVRMb1NyNTh1RENwRFhQS004VlNadU1JZWJvVzFsbmlfekRuRUQ3SzVZRk5BemNiR19Ga3NwemkyU04taURfV2V6VkM2S2l4Nm4xeENyWnBhbm1XbWh6VmEtajRjYURwYQ?oc=5",
+        "zone": "City-wide"
+      },
+      {
+        "published_at": "2026-12-17T20:27:33+05:30",
+        "publishers": [
+          "BusinessLine"
+        ],
+        "title": "Not possible to complete GBA polls by February 15, 2027, Karnataka SEC tells SC",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTjctYnpKRFQweEFJSlZCZ0NkdmxGcG50UVpneHh4MW15Tk1pZi1LZW1UV1BGQmNoMHNmeUlmb21DWlZGdHlxejFjSUowWk1aQ3JDMUp0WmZlRjlJd1EyYVFZSHJMVkIyWVlZZmNUdTFkMEZEcVBHajhldEllanJNSl91b3lBb2R5S0NFbHRtTFlzTEFYV0lxNW1iMjBQaXZCMGhmeFBIVW9kb1JiSVpoZnAtV004LUo4VVpFdjVrcFh3NGpKbE14ZTlCNDhIbDdYbHFPMHFB0gHcAUFVX3lxTE5OQ1lCLWl0TkdvZHJaWDF0SkVyZlFoS0ZDeURlU0ZOaDQ4a1lNWHZKa19JMXJ3Z2Utd01VLWdqMDU1YjhDeDNQeWRmalJYZ2pCUm9hSGJ4X0V0YWo4T2NnRHlEdTRGTWJua3NZd0cyRkdDbE5YRU9tbGVzVHp5TlNsS1AzOHpYSGs5TEw0czhUMEhNV2NPOV9EekN3SHB0MnBqcW4tTkpnS0J5NnB5a002Qm5CdTY5MnRBalZjMUFaeDJoRTE1OW40RnpkYUJpY0N1QnpMWjZtcVczYjY?oc=5",
+        "zone": "City-wide"
+      },
+      {
+        "published_at": "2026-12-17T20:06:05+05:30",
+        "publishers": [
+          "Asianet Newsable"
+        ],
+        "title": "Bengaluru Metro Pink Line: Trial Runs Extended To Pottery Town, Underground Section Targeted For Mid-2027",
+        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQb3FDZmtwTmtsbnB4T056YWMzXzQzaWJSaUtfRlR3RDh3dkJIY0JwVXY5SVJVVmtWajl4T2Q4RWNhOTRyUzhUOUU0SEE5RlJubWxWelNRWUh3bUM0Tm5tYUpLT0J2MzIzVnJ1SlFRekQ1X1lWdnJzaXpCREx3Q0RhdFREVm1hRUJWbjhGenFadE13aU1rS3RubVpuSFBkYnZPcWV2TDdGWFZiSWNQOThDQm5vX3F6U3VDQzdMS1d4Mk1acmN6XzEzMHNELVhGQWIzZ0RMZzZnQThXcTAwY2d0a0xjbmNidmZSVGFGX1k0b0JhMUNEZnpZ0gH8AUFVX3lxTE43Vk4xc1A2NHJqMldtdEZBbDR2djhpVzNOREZTNlhOQ3dvQkl1cnlMSERwaTRkSl85TEpCV3c3b3VwYWFPQ3J3TDRYUm15SzFzMVFob0JhT0tIbk5pLTkzcnZaeXZ5SWdsejhfR0lCN0hZVDQ5Y1hGYUxuRmpPbVd0YzUxTXBwRGkzXzItVEpSdVRwYWVNZTNrOWtkMENXQmNzU01GbFpBenNZUlhCQWUyY1BxaHJtOG1tTFRudVdyY3lmWlBDNHN0eFRCQVpYOGFHTC12anRxXzJKWE1OdXFOV3c3RnV3QlhiN3R3UXdiSXZxR1JkTEZqWFJSRw?oc=5",
+        "zone": "City-wide"
+      },
+      {
+        "published_at": "2026-12-17T20:02:21+05:30",
+        "publishers": [
+          "Asianet Newsable"
+        ],
+        "title": "Namma Metro Travel Limit Extended To 230 Minutes, BMRCL Clarifies After Tejasvi Surya Seeks Longer Journey Time",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNY2Y3cktsLUNIZVhGZjJEMWt0V0tJUHk4Y3FreEVjZGZNUzZDbjY5QUo5N28yVTFCSk42THFweFEwa05CRldSU2N4ZlY0YmFJeEVqd3JobjAwZ2RJcFZSWGFuVDNxcWhVUXZWZFZOX0NLY29sMERCZFpsYTBOMjlPS2hlMWZobnIyZ2tnbkRrLXR0b1dQeEluM2RiWGw0RkRSaTlKODliMDgyZlJnNWtONjE2akcyMGJZd1dTRkVSbk1xcXFGMXMxUWpjYXg3Z3J4elZZOFJCOUU0bXY3S01qZmdHc0pIU2FjS0Fj0gHwAUFVX3lxTFBsWnRnLVpFeW9mdE1xZWY0T2JISTluUXhYNWRLdFZjbTNHYTJLOVN3QW51c01rUnFNOUVGMi10c3pJaHJwSzRjZW5NaWtUY1Y3c1pvQ2dRQUNjSlhqaXM4VjZtRWhET1ZzYnhnYVY3QlZnbmhOTTRZSXRVMWpvQXBJWDBKRGhHZWJlZ3Jya0Rka0MwTFpPcC1lOTg1SmZrUEJBRzI3TjF0M0JXdG56NjZUbEx4SFlLR2NveEdsNERLTnpHZS1SVzJ5OVgzNFZJZXNmNEZPZ0FNeFJyZGoyLWNfMkxHUmdxNGZTZFd2Y2VxZQ?oc=5",
+        "zone": "City-wide"
+      },
+      {
+        "published_at": "2026-12-17T19:53:07+05:30",
+        "publishers": [
+          "Deccan Herald"
+        ],
+        "title": "Karnataka High court upholds acquisition of 3 acres land acquired by BDA to form Visvesvaraya Layout",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTXQzOUxFTTRFV0stUWdlbUN3U09wcll4U2ZsemFJZUV2YzFkZFNQRDZaUV8wYWtCdUNPNlhUU1JQSURGaU1FZVJRVldmWHZzd0Zqenh6azhRWlREUk9BQy1hS0FpS085RDRrWDkyVWtDeWhlb0RJWDdRQW9DNTZlMlVhUkVQY1RSZk1LZzk5YmFGNXY2RnlFXzdyeUdiVXRQWmRNWXEtM3B2a0c0T0dNNkFDRE4zTTgxUkprdUpGdUtBUDZxeXlMZ2ZmVG5NQ2RKWXlSaGV5Z2NraXRnbHZRMW9rNFd4bjFw?oc=5",
+        "zone": "City-wide"
+      },
+      {
+        "published_at": "2026-12-17T19:44:13+05:30",
+        "publishers": [
+          "thehindu.com"
+        ],
+        "title": "Global realty players explore $2 billion investments for 200-acre real estate push in Bengaluru, other parts of India",
+        "url": "https://www.thehindu.com/news/national/karnataka/global-realty-players-explore-2-billion-investments-for-200-acre-real-estate-push-in-bengaluru-other-parts-of-india/article71805100.ece",
+        "zone": "City-wide"
+      },
+      {
+        "published_at": "2026-12-17T19:19:42+05:30",
+        "publishers": [
+          "Public TV English"
+        ],
+        "title": "BWSSB takes steps to conserve water ahead of summer, to impose hefty fines for misuse",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMk9takVkUXpHNTZLWDE5djBEZS1XMHNFM3B1d3lId2lsS2QzZG8tajUwM0RwZnpTLXV1NV96NW1KVllkTmpKSWNHV081Y3JvTkR2aEdlbE1rRGlSS2IzbTY3czhUN2RJeDVXVWEyT05WR0xRak1lYU5sUnRod0V3Y1NZY1ZxNUNmWEFrRGtocllfbzVGcFBvU21palp3cUIwanNJN3BiLXV3S0VSSS1vTjFOaw?oc=5",
+        "zone": "City-wide"
+      },
+      {
+        "published_at": "2026-12-17T18:48:26+05:30",
+        "publishers": [
+          "The Bengaluru Live"
+        ],
+        "title": "BMRCL: Namma Metro Journey Limit Is 230 Minutes, Not 120",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNczNxcTAtY0lhVDN2RWxLdmhJMVRodUhLYno1QmlyMHZ4U0pMTVJHbUJWVUR3VDkxa2c0MkVqcW1qOHdiY21EZWhEaDUxbjZDcjJ4RjIxYnhwYjZUcmJRbjBjTUg2b2dhLVdPUloxdnpvY3lFVnNZaTJ1UWRVTjI4MFBQOV9qeWZSMEkzWTQ2cmdYV1dyaXhVWEVSeGVMR1g2OEU1SWcyUDBBOTY4ZWx1YzBZZUxTaWpNVHhBZE8wXzQ?oc=5",
+        "zone": "City-wide"
+      },
+      {
+        "published_at": "2026-12-17T18:30:33+05:30",
+        "publishers": [
+          "The Siasat Daily"
+        ],
+        "title": "KPCC chief reaches out to Ramalinga Reddy ahead of GBA polls",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSThZd21xeUs5cTZiZVV2YWpkUWpSLTZlYzhzcFBiSm1DSEVRZTdnTmx0NU1XX0ZudlN0aUJTd0E5LWQySGo2bXdCRWN5OG1iUDZXai05Ym1ndHdTcjE4ckVwS2pjSFMybkdPOTkxejN0SDlpdG81MDZEZXdKZlJqMXNQX0RyM09pU3JVV2EzdDRXcFdOOVlN0gGcAUFVX3lxTE1qZzZrV09kc0RCcWdTZlZUSzJRdjhYX0xsMTZRWHBRWUZhNFZOU0VQRTJiRlFtU0kxYkg3ZVd3cVFCaUNHM1R5c3hiX2ozN2owbFNGcHZiQUxubXljZ01LZHU5TlZXSnVteEdYeFVKcjhwU1FrOGxWOTNkWTJtVDdkdTZ2dlBJNUUwTFFUWUxlODl2WUpJUXdVampvLQ?oc=5",
+        "zone": "City-wide"
+      },
+      {
+        "published_at": "2026-12-17T18:26:00+05:30",
+        "publishers": [
+          "The Bengaluru Live"
+        ],
+        "title": "Wind Tunnel Junction Underpass: Bengaluru Central Corporation Orders Quick, Safe Completion",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV05JMzJ1cS1Ld3pfbWhiTy04QzJ4OUdlYTNXTnJaWmdhMFdYZlM1NUJXa3Y3SEg5RUxDMzN5TmZMU0JIT1ZmZ21Uc3ByYTRSLUhDZFlLNXBXenVGZ3VhdUtYckJfQy1UUHdOM1FPQjRLejJPOUdzTWpISUtDZXdfN0pCVi1lMUhYajR4Z1hjNzJ5VFhUQ0tWa1dGSDZITng4eDI1MThRQkJBS1ppV2V6R1JpVC1pOG9VZWhRVXg4c0R3QQ?oc=5",
+        "zone": "City-wide"
+      },
+      {
+        "published_at": "2026-12-17T18:23:00+05:30",
+        "publishers": [
+          "The Bengaluru Live"
+        ],
+        "title": "BWSSB Publishes Provisional Selection and Waiting Lists for Assistant Engineer Recruitment",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTG1hTnA4VjUyQVlDR21mSEE4a2xPbExsbkJfZnB1QVBGVTBPVEdnNTJsZUxEcW9zSk1VWTg0aWtWZ0xUVnNzMW5BRFN2VUs0S1RpcmlVbFdfbWFqTE9LaEFuZFdpTDlHV3NqTFJPUlpmRENDS0xGd3Z5OWxPNUlQRmdGbHR6b2F6NmQyQWl4SGtYSjFZVVJId1NwVXZ1MDA4QXptX3JrclFMUQ?oc=5",
+        "zone": "City-wide"
+      },
+      {
+        "published_at": "2026-12-17T18:18:22+05:30",
+        "publishers": [
+          "India Today"
+        ],
+        "title": "Bengaluru cab drivers attack green SM electric taxi near airport - India Today",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV2dESGEyUlNXTnltTjVpNlV3VWJuc20zZkdSU2x3c2VLNUhhRnh1Snc3ODREN2VzcnMwUW5UdDUxdEVlU0VGbF9ic1RoOGptXzd4Tm1aNWwyT1RMd3c2T25DaFBCXzJ2dkdDeS1wZjQwaDFidUs1a1N2MndhdHZfX2NRMUxONE53NkoxOFNBMEc4Z25hbzFyT3NpQnA4VXpXUV92aldtc1ZxM3NveXJGMkdnQXA2RWl2X2hRYlptaDd6dDdfVlQ1VtIBzgFBVV95cUxQSGw1ejBiWUUzM1hRQXRVbDBQZHhMcjV2ZXNKNDZ4YVNSM04tdGRSeEpfSHM2Z0pVSTBuZUl1OHlwLXhoY3BSVHJoYjBhX3FwbExYbW9TZmItbUJWU1psZTU5S1BMdWh4MW1VOFB6ZGNmOWlHVl9XWXpIS3haYXA3ZjNQa21jRzVZQVljcF9qZUJ3Z3FZZTRrbEtPdWZRNUV1MVBTNEpJczVOeFRoVFhqSUNNa2IzSnFHcldXM0dUV3FGY2VLZEQxQkhCV2xmZw?oc=5",
+        "zone": "City-wide"
+      },
+      {
+        "published_at": "2026-12-17T17:45:45+05:30",
         "publishers": [
           "Urban Acres"
         ],
-        "title": "Second International Airport Proposed for Bengaluru",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PdzgxVGg5ejV5WGQ0RWxnNVdmWE5PNzBWNk4yTXlFMEJQX1BEa0VPM3FVWFFNaVFhVmRVWllZM0t5QkF3YTZLdW4tcndnXzdxa2JHMFdvVXc2bkhwbXRaTmhsZTNwZnRvdU42bnBjWU9JU0xMV0pnRllB?oc=5",
+        "title": "GBA Naksha portal lets Bengaluru track road works",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBZWkpIR3B1M3hLaGJ2ZkpuaDYyck9MbzcxamEwMTRoTmI1bnh5R3V1RVBtLUZGQTBGM1dZUkdyUVlmQi1rclZsUU5YZ0V0SEZESTZaSExpMGh2MlZVbmxOTEJyOWxtNUpGeXZpUmFCR3Vya01wZmJhWGJn?oc=5",
         "zone": "City-wide"
       },
       {
-        "published_at": "2026-12-16T02:16:05+05:30",
+        "published_at": "2026-12-17T17:42:37+05:30",
         "publishers": [
-          "Dailyhunt"
+          "Asianet Newsable"
         ],
-        "title": "Office rental growth: Bengaluru falls behind Delhi, Mumbai and Hyderabad",
-        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPY2lQN3RpZmlvaXNnT0ZmOUtOMnhoVnI1WWl3MkdSY3ZuTWV0M3VHOG5fN19DU1hUUlZheEg1ZGRoRE1IOUdyNE56bHdqUk9xTjFfRnNyYnpxVVJHdk5zc1VjRGpOa29lMThwQkhfUE13VnVmT3I2dWlRLVRBamZOdFFMS3NIUVpqU3NncmMzUjRnTFN1Z3UtLWVwMHpqdkZWX19BcF9HbnJzWmZGQzlEemV0MXVlSGRuR3NWaGxIamZsZktKZW1XRVNVUmxNQWxZd1ozQ0lBa2V5MEtra3N4OFVJVE5YajdnUUxHNVBOQUo?oc=5",
+        "title": "GBA Plans Jet Sprayer Cleaning For Bengaluru Flyovers To Cut Repainting Costs",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSmNjZ3hmR0VSTVo4Mk4zNVZyV1hGRU1hS3ZSM3FoUTN0Zk5Gd0t0X1JVVDlUWE40aU9SMWNHLWRYcWVVQ0pRY2puOTRhNGN3RFBlUE04Z3VCamJYSzEzZ0VMRGRaTjBCdWxMY2drSWM5SW5VRkxSZjBIVzV4b1NBZ3RLY0R3ZHhDUFB5bUZFU1p0Z082YW1TWEVBN0dFc1plVTlxMTc2ai10S0ZFamVlUVNmSUZpQnVtZ2hOdnZFbzVkVl9FQjZFOFVYS0xRT3k0VzRR0gHYAUFVX3lxTFBHQ2dUMjhLeUhveUJubDVsN1hTOXp6UGtLNTBQcGlRdERGOHAyZ1M3QjM2cjJ5TEtvb0syUnduZHE5ejB4N3ZDS1ppMzBLNlBIbkdENnpTLVlFYXR6Sy1FT2dyaG5iZWh2WmYxS0Jaek5FM0lmVVU4TmV1WXNHNURSV0hycFpQVVlwc2xmbDdRczg3RjQ3TTZVTEtXNUN2WVk2aEJka2pIQjdENTY2TFFRUlpUay1UTzRhdGxjQVdvZVd5bWlRZnp6Z3U5OGRVdGE5VjZjcXgzbg?oc=5",
         "zone": "City-wide"
       },
       {
-        "published_at": "2026-12-16T01:37:08+05:30",
+        "published_at": "2026-12-17T17:27:41+05:30",
         "publishers": [
-          "Deccan Chronicle",
-          "The News Minute"
+          "The Statesman"
         ],
-        "title": "Karnataka To Submit Proposal For Bengaluru's Second Airport In Two Days",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbExiN0lQU1pVM3NabWFoNFNGNmtlTWZoaDhQNlJaQkZxV0tzYU1qcEtRTTBBQnFuTzBuRTFwLWJ6NWVrUEhPRmlHeVU3MDloY1pNWVNyZi04Ui1LazRlS21odGpTN3VfNm1RTDVDeGlDeUpFVTVXMUVZbkoySng5eEZaTkdEaUQ1NU1COWRycVdZeVV2NnhZb0tuM0dUQ2hfaVBVbE9STmdRWXpJdGRoMUk1bExMNEE2dHFJaFFXbk9aUktJU2Q2WnBtSHRHcVpydEHSAdcBQVVfeXFMT0gyXzkzdlRiT2NEUkFySXpfYjlKcTlFT09pVXA1NlBxSHQ4VlZpMllIVGZJLU9oOFFXRnctTy0wT0tmTDROWnJqekNMQVdPYnV0dzlBOXlJYWRfNC0wY1VzNDJMTUxlVVBVc2lpcVcxZ3ZSdXJLOFdUTExPekZsakk5aTBPdDlhQm02VzVxemxfT2otbmtoLUxTMWxUcmRIWWZUVG0wY3ROX0FjTmZQNENuTFdtUzZTRDFkbXFTdnZQeGNWNnpvRm0wX09HS0lKUmRCX2tzY0k?oc=5",
+        "title": "bengaluru metro blue line trial run",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qQmROUmt0OUdGWUYwSUNOS3hFNjVBVElXTG5IYjdMb3FSZ29BSWNmT1paR01XdUlwT05JenF5eGZDUHJLRUJ4S3owaVozalFBMERNLXpDNy1ZWG9zR21TeWtzTy1fMTkzcE5vTEdEMkpRSnlDRDNn?oc=5",
         "zone": "City-wide"
       },
       {
-        "published_at": "2026-12-16T01:18:59+05:30",
+        "published_at": "2026-12-17T17:01:50+05:30",
         "publishers": [
-          "Urban Acres"
+          "Deccan Herald"
         ],
-        "title": "Bengaluru’s office market is shifting towards peripheral corridors",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4ya1dnTjU2SFhfVGFqRnN5V0lOT1BjTG9SLU5Xd3RGazR4LUpMQlQ2clVHaHhQN0Z2NldYZmY3X25Ya0NQYUotUVFrM3VxM0ttWFAwa0pqV0stVXBUcE9VRUN5WUNnN0NXczAzQ3VQYkJOLVJ6ZUNkYQ?oc=5",
+        "title": "After RR Nagar trial, GBA takes automated building approvals to all five corporations",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSzQ2aW9ybDhHRmRnWWQxQ1hpeGpadXl3Rkd0R3FWNUJ2M1gzeFpsZF91VjMtaDBRWm1QaXlMeTVDR2wtRzlMX0NmQzZFSjdRZy1pWDJWTFoyVWRxTWNRWHZNa3dHSmNOVGJvMzl2YVd1VEJQbGRTXzY4ejBLOUNvNUFueF9KUERWdE01WXRlY0M0NDJIY3pLSmxPTHdFTWVjWDFUT0R6QXlnWldmbDg2eVlGTldRbDVEcDkwRGZBcWo5cGNvbE1ZcU5GVHhoUVdvMVhN?oc=5",
+        "zone": "West"
+      },
+      {
+        "published_at": "2026-12-17T16:58:06+05:30",
+        "publishers": [
+          "Asianet Newsable"
+        ],
+        "title": "GBA Naksha: How Bengaluru Plans To Prevent Repeated Road Digging And Track Public Spending",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQkU2Qm9WSWZDVzZhbER6SjZfYnl4MTZsTHl5N1kxQ2lWSWhpZVF0WXZvdW9Gcno3VHFyVHJHSUZyOWxwMklPQmhXV3dOS201QjhnUFUxSktiMUtwN0FJbkZWYmdpZUU4N0tlQTRpMFNsR1I0d0hRSkJ0bnc1OGNBYUU2V1FWdTBabDItYTRCZVYwWTBIaHpTNjVaVGl0UVRKek9pLS1LdDVJVGx2X2ZPSEdLRmxsNUtmV000NmRyU3FzOXJEUzh6R2djLVBUYmRwZFFLQm85WdIB3AFBVV95cUxPNmVaOVltT05aREh2MlkxajFjLUd3Tnc1dnVaWVhELXBpdlNWSzJiVzh6eUhucFBtS0M2ZzE0SEZFWWxEN3JScGZvRUZOOHIxQ2hfVEpPNUFzYXJTc2xMZEk3MXZfLVpSQ0dpVHVhZWIwbndZRzZ5ZkRLMV9qT0dkbEZsT01mdl9sSWloSzdVc1FEWW1TNXA1ZDNRNVJMYVMtcjgweHpxTGh4ZW9Ecm5XZTFzZnI0Q3RjeGYtaHNfMS10aXBBZHdsRzF2V2pVQjFYU1c1VXNJanAzcmE1?oc=5",
         "zone": "City-wide"
       },
       {
-        "published_at": "2026-12-16T00:24:49+05:30",
+        "published_at": "2026-12-17T16:55:00+05:30",
         "publishers": [
-          "The Hans India"
+          "The Bengaluru Live"
         ],
-        "title": "Proposal for Bengaluru’s second airport to be submitted soon",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWjNSeTFaVDRTRmEwZHpvNElvQmNVdFJfTVpxSjIyQ2VEVERuM3U2cHlXeGRGUDlDcEY1bHlreTJkUmpac1RzbWJwc196SzFmU01zX1FpQlpjenByTk44Tm9vWGp0YTBuc0Z4YUtQVE01djRqa0RqSEdER0g5QWk0eURwczVDUlN6MVhjeTlrTDRYYkZ0UDJkZDZOeHJIYXhVZXlSWmxrajQyeXpwM3FDV2pVY1JIS3RsTVHSAb8BQVVfeXFMTWlUTWE2OEtSQ3BwdS16eVRKWDBNTGFpMEN1b3hiVXR0ZFEwX1d0WjZkZGJ3WnBDa241S1c2dWlIOTAzeEpENkI2WjI0LTRqQ2cxY1daTWxBUEYzWUswVE5HUnBWUURLZGR2UFUwMkRCT3VYbmRCN1VpWkctRzNyR3IwbzhJNk5zREFlbkdjU1RWRXFTd05QX01DMGNsbFp6UkdwQy1jcTVQWWFSZ2JzSE9QcFRHaEdxTjJ3alpiRm8?oc=5",
+        "title": "K-100 Drain: GBA Orders Sewage Stop, ETP For J.C. Road Slaughterhouse",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMVZMNG1HRm1Xb3BpY3U5VTc5SVZoU0JWbzdpNFhHbHFOaVFWTXAzZmJWR1lKdGpsaGFiYjhnTWhHaXF2WnU1ZEF5T0V5YS1UbHlSQ1BySTNYbXF5YjdoNTNnTUtGaHNCQzkxMldKbElaX3IzWHdzRjlJemh4QUtRNVVyR24zNEh3cHZSaC0tTV9hUEZXNVlpNXRSR09DR3Y3MzFIQVZ4LTl1M3ZVWV92b2JiV012UQ?oc=5",
+        "zone": "City-wide"
+      },
+      {
+        "published_at": "2026-12-17T16:40:09+05:30",
+        "publishers": [
+          "NYOOOZ"
+        ],
+        "title": "Tejasvi Surya asks BMRCL to ease Namma Metro’s journey limit and overstay charge",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYmVJZWQtdm9pRG9zM3JrVVZDUDg2TFFxM2UzRzVheVFJRWdSc2VGZGptSGVGWHhtUnBGNTF1NmlSUVRTVnZkckY3ZzAyUTI3eFhNdzdaMFFLRGNEZTJ1MEFBZWFlRnYtZXJBRjdVTkY4NVhkSE1nTGItZXhoaHY0U2xRZW5VVXFxX0x3S3ZzemFfMWRqV2FSOENILWRrUEQyUmxUMDZR?oc=5",
+        "zone": "City-wide"
+      },
+      {
+        "published_at": "2026-12-17T16:34:40+05:30",
+        "publishers": [
+          "Deccan Herald"
+        ],
+        "title": "In an affidavit to Supreme Court, SEC proposes two schedules for GBA polls, says 68 days needed",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZVVfY2dhd1lCZTU5X04zQ3h4blhXTUszRV9seERxSFNfWTBPb1V1TXNNRWhadm1wMjlpWGVPQ1BNZUR5b1JLTGlaak84MmNyem9EYmVtYmVyQ2FEX3BWZThxSzhPQ2FvT0dQal9HUWJnZnRMNDJYXzhmNFlNYzgwWFNzVE1yWF9PUU45a0JUWjNmYWRlWEE0akIyOHFVRTlwWWFHU1p6MmlOTDBjellzSU9QSFRhNFVIbWpaWmFJZmQzNFNXVUVKYk9aZkdIc2pPNVVTZmpSU3RrZ25rX3l1WVFzNUJ0UUxvLWlrRQ?oc=5",
+        "zone": "City-wide"
+      },
+      {
+        "published_at": "2026-12-17T16:20:30+05:30",
+        "publishers": [
+          "thehindu.com"
+        ],
+        "title": "BWSSB reiterates restrictions on use of Cauvery water for non-potable purposes in Bengaluru",
+        "url": "https://www.thehindu.com/news/cities/bangalore/bwssb-reiterates-restrictions-on-use-of-cauvery-water-for-non-potable-purposes/article71823460.ece",
+        "zone": "City-wide"
+      },
+      {
+        "published_at": "2026-12-17T16:14:22+05:30",
+        "publishers": [
+          "Udayavani"
+        ],
+        "title": "Bengaluru: Rs 5,000 fine for washing vehicles with Cauvery water",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZUt2aEZvVWhmSXpRdmRVbVNyWkdQLUJiSTlpWjVSWmd2ak1Ka1poMjk5ODVaNWR3Y3lCeGZyWVp1S3oxQXU1dElhbC03TjhaRFNBYWpEbEtRZ3IwYlFZbE5mSVhtemtlN2Z4TTdFVm16YXNDWEZtWUVJVnhxcEhreExIeC1WbEJrYjFuOXZqOUtQM3A3Y2U2RUh2NVJmTENQUXVQeHhndlhYMHVkbUE?oc=5",
+        "zone": "City-wide"
+      },
+      {
+        "published_at": "2026-12-17T15:19:36+05:30",
+        "publishers": [
+          "The South First"
+        ],
+        "title": "Greater Bengaluru Authority rolls out 30-minute automated building plan approvals across five city corporations",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMjlwaTJfMmNlZFUwNEI4THlwNnNuUElReW0yeDRlWHl0WGhpR0ZlTTVwTi0wd19NVlMyLWFBTkh4THdFUkk3ampjci1rQVphZExTLThEdzY1OTVGYmg3WHFaNG5oaldvZzhjdmk0MG1UelUydmZWVnZNSGl3MGhpMTJNQnpPY1pHY1JPdS1xWEJHMm9kRnpvQVBoUC15eGNQbTdSWGlfSGttVnQ0NzE0TEQydnpBamxhYzB2ZEVMV095WUUwY0xhTk01RUNHbmRDeVNOaTVDenFDSlN2RDJHdmpn?oc=5",
+        "zone": "City-wide"
+      },
+      {
+        "published_at": "2026-12-17T15:04:43+05:30",
+        "publishers": [
+          "News Karnataka"
+        ],
+        "title": "Bengaluru bans Cauvery water for pools, car washes; Rs 5,000 fine for violators",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYlExZG9WWDRhbXktUFRFZUFnVFRDSE1CQmU1QjVJN2ZYMlpfRzJQQTR1ak5Pc1J3OE4yVnVOalpwQlY3aHE4bVR5REtaUzlWanpoNGRwSDlMOC1jc3JXYzZvbURQVkZqeFhJVjF5UHc5ZElHalFienZmazN3dXRqMFlleldSYUpDVkJaa0pWdEVLeWFkT29pemxITEdGSDFBV01LQk9fSGhUdkNjeXp3ZlcxTkNncXpiemt5SjN1dw?oc=5",
+        "zone": "City-wide"
+      },
+      {
+        "published_at": "2026-12-17T14:07:36+05:30",
+        "publishers": [
+          "Construction World"
+        ],
+        "title": "KSRTC Federation Seeks Funds for BMTC Minibuses in GBA Villages",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQamlIZnVvZFJBTmx4M0dDWG94VlZaUDJXTTlwZkJVOEliREJrakpPSHUydFlDd2d2WHhuZHo1THdsbWhXcDZfbjZsOHNBREgzOGRITTBaUEFYeV9WeXdpMXRWU3J6b3dINVVtRExEejdTLXpSNlZKbk9PenI4SmxWZWI0ZGJ2c29hUEZfYi0xc1pvQ0ZkdnRPaW1QeGYyOTZ2VS02aG9zWXE1V0FuTGN5a3l1UFQyUnJhZmM3Q3U4WFUyWU52WTJHM0ViV3hrd2h6ZEE?oc=5",
+        "zone": "City-wide"
+      },
+      {
+        "published_at": "2026-12-17T13:24:05+05:30",
+        "publishers": [
+          "urbanacres.in"
+        ],
+        "title": "GBA Naksha portal targets Bengaluru road-work chaos",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1wRFVEam42WHZaWmVOM0tWa0ZMZ3lHX2NfMEljTkd6LUJKallRM0J5SHBLdUR6R0hwT2sxaHdtcGFTWjlORVFZNW9YUkJWaXB3aDE4Q3o2eEZsVGUzb01aUEYxbWctdkI0MGNnaEZfT0VhWE5BaHpiSWNR?oc=5",
+        "zone": "City-wide"
+      },
+      {
+        "published_at": "2026-12-17T13:06:25+05:30",
+        "publishers": [
+          "Howl.Link"
+        ],
+        "title": "Daily News at a Glance – Bengaluru, Karnataka, India & World | 17 December 2026 – Metro Mirror",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5zblNFYWF4X1M4QmJQWlN6YWhBNjgzQ1JwMHl3WEhQYmU0U1FKMlZRWGh2VE1aaHZSUVEw?oc=5",
+        "zone": "City-wide"
+      },
+      {
+        "published_at": "2026-12-17T12:09:00+05:30",
+        "publishers": [
+          "The Times of India"
+        ],
+        "title": "Delhi, Chennai Metro allow 170 minutes for a journey and charge Rs 10 extra for overstaying, Bengaluru Me",
+        "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxNSm1VclN1WHFNZG1jbXJLZkxUcW1zVnhDV05JQzB1eXI4RTZtbHMxUVh6eHZ1U19HSHpkZXF3dkxhRkVEcDB1cEJESFJQczREVEJ5a0h6NHZlSUs3Wl9paWZScFdDZkhzZ19rcXNJckpQYVlYWlBUbUR0TUdKUGo1cmt5Q1dKdDNYMG5NVnZrcjEwR3VvbVRCTnplMFZQeGxUZHNadFdMNWRkbHo3ZHA3dlZsSGowbXZHQXNQNWZNVms0ZFNhNDNMTnNzQzB4a0pRM0VyanRBeWlPUHNBZ1ZuNFRoMFZadDd0eEVTenhhOVJ5Z21DSlBxNG5QUF8zeWJPX1ZwR2toOURKaHR4RkRxR2E5WXFPcU9sRUtoUnpHMVpXR21UWkp2VUNSbGs5ZUdXRXRtc1A4TnpZWWxUVU9YN0l0LXBTRnd0WDUtNl9qVUtra2FyclpwWXg1NlVxTmVQY1BsRkdWTExrbmF4bTU2anR5NzFpZUZhcXNkc0RoODc1dk95d2NmZVpoek12UFJP0gGWA0FVX3lxTFBpdEhKS3VrRmRSOHU4MHVHXzhBeF9fQndVbzBfS2V5WWVVNTd5OXFZUHV6Z3ZnbnBjUklidWJER2FETUxiNGZiNi16NFJ1WWJSME9qX05fa0JGUUlSYTExNVdjeG5JUnptUlZibmlLcWtZTFktMENYMm9CTmRRa0JYMmlfWnlVcDFvUHd6bHhvVmpDLTNPODh1Mzc1b1lVUC0tMnBYM0h5UDRnZ0lKdXFOUksyQWJHRWxaTW5LdkQ2dlZtTWVnUVVPdzZoMG54SGQ4TU4wb0pqLXl2ZU1hWEdFTEhpcDI5MWs1R000alN2UHUyNVhFQTVwaEtOV18xUTRCYUI1SEE2eHNXNzhfTzFBdnVEajhra0RKX3YzbDhPNjFlQUE0c19SM0NxWnk3UFlSZjRfaVBKTG5qeEwxeGlsQVR5NTYtREdzMm5tbDBGLVNzYjlkN0E5YVN1dGFCOHo2WGhWdUxITnRlRUxURWJVb015ZmloNkRCdGVvbVJSZndocmtkZGxzb19MOXBJeHlCZVNjdkE?oc=5",
+        "zone": "City-wide"
+      },
+      {
+        "published_at": "2026-12-17T11:58:42+05:30",
+        "publishers": [
+          "Construction World"
+        ],
+        "title": "Century Real Estate begins early handover of Century Novus in Bengaluru",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaHYxSmJEYmE4aG9wa3Z4alZKdE0tZWhuMENrRWt6UTJFa2d2OC1pUlJ5WDRhU1ROUHg5TVNUQ05reTlab1ZvZEoyeE5LVk80YnV3LU5TT3o5ZlhOWjFoZlp2RlhobVpDZGtGc1R5STNhN2k0UG5Xb3lsNkhIcnVBR1MxMDVhY2FqcnpUZUtyeFZIZFUzQTMtU1pDMDhGa050eGFpa0JhNXJ6VGxjbWc4MGM3enJ3amdjMDFFQWU4V0hLMHh4Yzh0QzNPWFBfSlhmRFlERVE3cmlUQ09UbnpjcE5rZVI1VmMy?oc=5",
+        "zone": "City-wide"
+      },
+      {
+        "published_at": "2026-12-17T11:31:01+05:30",
+        "publishers": [
+          "Asianet Newsable"
+        ],
+        "title": "Bengaluru Bans Cauvery Water For Car Washing, Gardening, Pools; Rs 5,000 Fine For Violators",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZWJVRGJ0c1FXdnVLNE8tSi1BZlNjOXZad1NhOHhQQWZoQ0pMTmNaQnJrRHZydFlLZFhLalJ2dkFMQjlldzlMTWNaT2lkYngwSkg2M2lzZ3J3eVA4UmZHRUdPYkVNbHA2QUoxd3ZoeG1tT09ITmZob2JhY3ZJb3lJeUgyMnQ3Y2p4X1JkSkVUempGSWZMYmNsYjdsOEtJYVhIcTdNTDdOR21UdTc3czZVUjMzNnNBOVlMTHhVNmktVE1OWkF2Z00zU2g3QVkyMjU3WVphVmRqOEJTLV9UamVsOdIB5gFBVV95cUxOZkhRbF9TSVNTR2QxVFVuS21DRkg1MERXRlh4Y2w1SmdyZ1ZVaUZGdGNtcFh5NjRFVG4zc0h0ZnVIb25lRTdfYjl3b0JlVVU1NHBrSEhYWVV5SkNuTFdQRlFaTmhBanAwdS1fam8xZE96UFl3LUxFcjBQZjJTWlZSdkNtYzhhM09zRF9FQ0xhazk5eVNodXdFd2sycGNZY2t5bDU1YW8yMnltSXlKNUh2cGlxOFlLeFU5WTNyaGtId3lWRnpram9wNFFrM21lLU00ZWdVSGpzSnBmQ2NFcmdHTm5IREFGdw?oc=5",
+        "zone": "City-wide"
+      },
+      {
+        "published_at": "2026-12-17T11:12:00+05:30",
+        "publishers": [
+          "The Bengaluru Live"
+        ],
+        "title": "Tejasvi Surya Seeks Longer Namma Metro Journey Limit, Lower Penalty",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZWtDdURLLU1HUHJmM2s2WFBJUHktWTJHT3VmZlcxdFhnQjNnUVZBY2kzNmpqRWEzNW1zLUh4OFBZX3Q5b0ttTUR3bnNIelVBN21lYWlZeTlKSUVuVUswWXk4bnU4TDk3ZWhVc3Q1Q2ZkTEFyOUF3LXZPei03X2VnczRScTA5dDFMeGlLZWxQNTBONWxWWHhRX3RxZTJoUjBoWl9mZHlMckRYSWI3bXFFcFctV2xmenhpNXlwdkd2OWdVQ01LNWY4NnE3dUpXNUtZ?oc=5",
+        "zone": "City-wide"
+      },
+      {
+        "published_at": "2026-12-17T11:01:31+05:30",
+        "publishers": [
+          "The South First"
+        ],
+        "title": "Beyond GBA elections: The urgent need to reform local democracy in Karnataka",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUlU1NUpZV2dleHcza1hsczVNeTFrSV9KdUY1VlBhdHFmYzlPT1g4SjRqNmZaTmx5MC1RNHdMWC1qTHozQ056ZlBGSnBJRVM3cUhUYWx3Ri0tQS1TMUppOGpycWVQQm1EeFNZNVJTb21NTXJnSi1HRkZIQV9wdk9Vck85MW1TOVJReFlzQkppa2x3amp2b1FIRk5lV2VtZVFudHdmNzFDZDJsVjd2M1Jz?oc=5",
+        "zone": "City-wide"
+      },
+      {
+        "published_at": "2026-12-17T10:57:23+05:30",
+        "publishers": [
+          "Hotelier India"
+        ],
+        "title": "Juniper Hotels opens The Westin Bengaluru Airport, marking its first partnership with Marriott International",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUEpmdThOSi1TM0kzdWJzcGliT0k1dzhZZEZ3Y0pWbnNYWTN6NGZkcU5jOThlbndvLXdIMU9vWmNRMUd4OUdKNlZCdzhTVjBxRVVBWFRZaGZJVXJqaXRCeFRQQVFUcllQWU5kV2ZGVENfYzI2MUxrWUhidWFCUWZqQllXLU9CVHhibTFlZWI1dWZrazJVakYzRDNncWZOOWdPWS1NZkVhX01IbkZJYWRuWmJXM1o0WHpUQm4zcV9rM3o1VHM2Ym1QMnhtVGdZc19uUm80eGY2SG9oUl9kZURaQ3Bn?oc=5",
+        "zone": "North"
+      },
+      {
+        "published_at": "2026-12-17T10:07:05+05:30",
+        "publishers": [
+          "NDTV Profit"
+        ],
+        "title": "Bengaluru Real Estate May See 5-8 Years Of Price Stagnation, Reddit User Explains Why",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeFBWZm5qOFc2Z1FMdXJkeFFTT3FkTVRTdm5FUmlEMjVsN2FqNHlFdk13cnpnMGtyRHcyZ3h0R294M0g4bURmUFVtY2RORW1MZUFrRWVXa3RjenVHV1B2dDdlNlYxeVhGcXFEcDAtSElWeFdsYVZqQ1BBU3lBdEQtU2NKLWE2M21zNDF0VVg2a3BIZl9CdWhLMzh2bFkyZl9fTWtCOEltemlyVXJiWE56NEJWanVseUgtbVVfY0NYV2hhdmRHUm1INg?oc=5",
         "zone": "City-wide"
       }
     ],
