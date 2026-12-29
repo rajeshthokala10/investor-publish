@@ -1,0 +1,4136 @@
+{
+  "brief_claim_ids": [],
+  "claims": [],
+  "contradictions": [],
+  "coverage": {
+    "east_catalysts_risks": {
+      "cost_usd": 0.0,
+      "error": "success",
+      "ok": false
+    },
+    "east_launches_prices": {
+      "cost_usd": 0.0,
+      "error": "success",
+      "ok": false
+    },
+    "government_watch": {
+      "cost_usd": 0.0,
+      "error": "success",
+      "ok": false
+    },
+    "market_baseline": {
+      "cost_usd": 0.0,
+      "error": "success",
+      "ok": false
+    },
+    "metro_watch": {
+      "cost_usd": 0.0,
+      "error": "success",
+      "ok": false
+    },
+    "north_south_west": {
+      "cost_usd": 0.0,
+      "error": "success",
+      "ok": false
+    },
+    "social_signals": {
+      "cost_usd": 0.0,
+      "error": "success",
+      "ok": false
+    }
+  },
+  "feeds": {
+    "failed": [],
+    "ok": [
+      "thehindu_bengaluru",
+      "toi_bengaluru",
+      "etrealty_top",
+      "ht_realestate",
+      "businessline_economy",
+      "mint_money",
+      "gnews:Whitefield Bengaluru property",
+      "gnews:Sarjapur Road Bengaluru",
+      "gnews:Varthur Bengaluru",
+      "gnews:Gunjur Bengaluru",
+      "gnews:Panathur Bengaluru",
+      "gnews:Budigere Bengaluru",
+      "gnews:Hoskote real estate",
+      "gnews:KR Puram Bengaluru metro",
+      "gnews:Old Madras Road Bengaluru",
+      "gnews:Marathahalli Bellandur Outer Ring Road",
+      "gnews:Namma Metro BMRCL",
+      "gnews:Bengaluru suburban rail K-RIDE",
+      "gnews:Peripheral Ring Road Bengaluru Business Corridor",
+      "gnews:Satellite Town Ring Road Bengaluru",
+      "gnews:BWSSB Cauvery water Bengaluru",
+      "gnews:Greater Bengaluru Authority",
+      "gnews:Karnataka RERA",
+      "gnews:BDA Bengaluru layout",
+      "gnews:Bengaluru tunnel road",
+      "gnews:Bengaluru second airport",
+      "gnews:KIADB Bengaluru",
+      "gnews:Bengaluru master plan zoning",
+      "gnews:Bengaluru housing sales",
+      "gnews:Bengaluru residential launch",
+      "gnews:Bengaluru plotted development",
+      "gnews:Bengaluru villa project launch",
+      "gnews:Bengaluru property prices",
+      "gnews:Bengaluru rental housing",
+      "gnews:Devanahalli real estate",
+      "gnews:Hebbal Yelahanka property",
+      "gnews:Hennur Thanisandra",
+      "gnews:Electronic City Bengaluru property",
+      "gnews:Kanakapura Road Bengaluru",
+      "gnews:Bannerghatta Road Bengaluru",
+      "gnews:Mysore Road Bengaluru property",
+      "gnews:Tumkur Road Nelamangala"
+    ]
+  },
+  "illustrations": [],
+  "meta": {
+    "changes": [
+      "Compared with edition 2026-12-27:",
+      "- 0 new claim(s), 0 usable.",
+      "- 0 infrastructure stage change(s)."
+    ],
+    "edition": "2026-12-29",
+    "gates": {
+      "hard_failures": [],
+      "passed": true,
+      "warnings": [
+        "research tasks failed or skipped: east_launches_prices, east_catalysts_risks, north_south_west, government_watch, metro_watch, social_signals, market_baseline"
+      ]
+    },
+    "generated_at": "2026-12-29T12:23:20+05:30",
+    "status": "partial",
+    "status_text": "Completed with partial coverage (see Sources and Coverage Gaps).",
+    "window": {
+      "end": "2026-12-29T06:00:00+05:30",
+      "start": "2026-12-26T06:00:00+05:30"
+    }
+  },
+  "model": {
+    "cells": [
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "whitefield",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-67c107e830",
+              "C-7f37f0b82e",
+              "C-9e421472b8"
+            ],
+            "score": 2,
+            "value": 0.5
+          },
+          "risk": {
+            "claim_ids": [
+              "C-63e022af4e"
+            ],
+            "score": 4,
+            "value": 0.5
+          }
+        },
+        "property_type": "plot",
+        "rank_status": "Unranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "whitefield",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-67c107e830",
+              "C-7f37f0b82e",
+              "C-9e421472b8"
+            ],
+            "score": 2,
+            "value": 0.5
+          },
+          "risk": {
+            "claim_ids": [
+              "C-63e022af4e"
+            ],
+            "score": 4,
+            "value": 0.5
+          }
+        },
+        "property_type": "villa",
+        "rank_status": "Unranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "whitefield",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-67c107e830",
+              "C-7f37f0b82e",
+              "C-9e421472b8"
+            ],
+            "score": 2,
+            "value": 0.5
+          },
+          "risk": {
+            "claim_ids": [
+              "C-63e022af4e"
+            ],
+            "score": 4,
+            "value": 0.5
+          }
+        },
+        "property_type": "apartment",
+        "rank_status": "Unranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "orr_east",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-265e562d8b",
+              "C-3fc3628df2",
+              "C-450f9e7f3e",
+              "C-67c107e830",
+              "C-6eb9b59f59",
+              "C-7f37f0b82e"
+            ],
+            "score": 4,
+            "value": 1.6
+          }
+        },
+        "property_type": "plot",
+        "rank_status": "Unranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "orr_east",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-265e562d8b",
+              "C-3fc3628df2",
+              "C-450f9e7f3e",
+              "C-67c107e830",
+              "C-6eb9b59f59",
+              "C-7f37f0b82e"
+            ],
+            "score": 4,
+            "value": 1.6
+          }
+        },
+        "property_type": "villa",
+        "rank_status": "Unranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "orr_east",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-265e562d8b",
+              "C-3fc3628df2",
+              "C-450f9e7f3e",
+              "C-67c107e830",
+              "C-6eb9b59f59",
+              "C-7f37f0b82e"
+            ],
+            "score": 4,
+            "value": 1.6
+          }
+        },
+        "property_type": "apartment",
+        "rank_status": "Unranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "varthur_gunjur",
+        "factors": {
+          "risk": {
+            "claim_ids": [
+              "C-35080ac748",
+              "C-8188fbb063"
+            ],
+            "score": 3,
+            "value": 1.0
+          }
+        },
+        "property_type": "plot",
+        "rank_status": "Unranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "varthur_gunjur",
+        "factors": {
+          "risk": {
+            "claim_ids": [
+              "C-35080ac748",
+              "C-8188fbb063"
+            ],
+            "score": 3,
+            "value": 1.0
+          }
+        },
+        "property_type": "villa",
+        "rank_status": "Unranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "varthur_gunjur",
+        "factors": {
+          "risk": {
+            "claim_ids": [
+              "C-35080ac748",
+              "C-8188fbb063"
+            ],
+            "score": 3,
+            "value": 1.0
+          }
+        },
+        "property_type": "apartment",
+        "rank_status": "Unranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "panathur_balagere",
+        "factors": {
+          "risk": {
+            "claim_ids": [
+              "C-5ffb1c115b"
+            ],
+            "score": 4,
+            "value": 0.5
+          }
+        },
+        "property_type": "plot",
+        "rank_status": "Unranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "panathur_balagere",
+        "factors": {
+          "risk": {
+            "claim_ids": [
+              "C-5ffb1c115b"
+            ],
+            "score": 4,
+            "value": 0.5
+          }
+        },
+        "property_type": "villa",
+        "rank_status": "Unranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": 3.64,
+        "confidence": "Low",
+        "corridor": "panathur_balagere",
+        "factors": {
+          "affordability": {
+            "claim_ids": [
+              "C-5cd668ed74"
+            ],
+            "score": 1,
+            "value": 1.54
+          },
+          "momentum": {
+            "claim_ids": [
+              "C-7c8db9c532"
+            ],
+            "score": 5,
+            "value": 17.08
+          },
+          "risk": {
+            "claim_ids": [
+              "C-5ffb1c115b"
+            ],
+            "score": 4,
+            "value": 0.5
+          }
+        },
+        "property_type": "apartment",
+        "rank": 4,
+        "rank_status": "Ranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [
+            "C-7c8db9c532"
+          ],
+          "reason": "1 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": null
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "sarjapur_road",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-265e562d8b",
+              "C-3fc3628df2",
+              "C-450f9e7f3e"
+            ],
+            "score": 2,
+            "value": 0.4
+          }
+        },
+        "property_type": "plot",
+        "rank_status": "Unranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "sarjapur_road",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-265e562d8b",
+              "C-3fc3628df2",
+              "C-450f9e7f3e"
+            ],
+            "score": 2,
+            "value": 0.4
+          }
+        },
+        "property_type": "villa",
+        "rank_status": "Unranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": 3.5,
+        "confidence": "Low",
+        "corridor": "sarjapur_road",
+        "factors": {
+          "affordability": {
+            "claim_ids": [
+              "C-529e991d12"
+            ],
+            "score": 3,
+            "value": 1.09
+          },
+          "connectivity": {
+            "claim_ids": [
+              "C-265e562d8b",
+              "C-3fc3628df2",
+              "C-450f9e7f3e"
+            ],
+            "score": 2,
+            "value": 0.4
+          },
+          "momentum": {
+            "claim_ids": [
+              "C-2e2f581f04",
+              "C-b98c18d7ae"
+            ],
+            "score": 5,
+            "value": 17.89
+          }
+        },
+        "property_type": "apartment",
+        "rank": 5,
+        "rank_status": "Ranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [
+            "C-2e2f581f04",
+            "C-b98c18d7ae"
+          ],
+          "reason": "1 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": null
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "budigere_cross",
+        "factors": {},
+        "property_type": "plot",
+        "rank_status": "Unranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 0 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "budigere_cross",
+        "factors": {},
+        "property_type": "villa",
+        "rank_status": "Unranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 0 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "budigere_cross",
+        "factors": {},
+        "property_type": "apartment",
+        "rank_status": "Unranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 0 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "kr_puram_hoskote",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-017bad3171",
+              "C-07d1a56918",
+              "C-370fd4384e",
+              "C-67c107e830",
+              "C-6eb9b59f59",
+              "C-7f37f0b82e"
+            ],
+            "score": 4,
+            "value": 2.4
+          },
+          "risk": {
+            "claim_ids": [
+              "C-b2199cd841"
+            ],
+            "score": 4,
+            "value": 0.5
+          }
+        },
+        "property_type": "plot",
+        "rank_status": "Unranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "kr_puram_hoskote",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-017bad3171",
+              "C-07d1a56918",
+              "C-370fd4384e",
+              "C-67c107e830",
+              "C-6eb9b59f59",
+              "C-7f37f0b82e"
+            ],
+            "score": 4,
+            "value": 2.4
+          },
+          "risk": {
+            "claim_ids": [
+              "C-b2199cd841"
+            ],
+            "score": 4,
+            "value": 0.5
+          }
+        },
+        "property_type": "villa",
+        "rank_status": "Unranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "kr_puram_hoskote",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-017bad3171",
+              "C-07d1a56918",
+              "C-370fd4384e",
+              "C-67c107e830",
+              "C-6eb9b59f59",
+              "C-7f37f0b82e"
+            ],
+            "score": 4,
+            "value": 2.4
+          },
+          "risk": {
+            "claim_ids": [
+              "C-b2199cd841"
+            ],
+            "score": 4,
+            "value": 0.5
+          }
+        },
+        "property_type": "apartment",
+        "rank_status": "Unranked",
+        "region": "east",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "hennur_bagalur",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-67c107e830",
+              "C-6eb9b59f59",
+              "C-7f37f0b82e",
+              "C-9e421472b8",
+              "C-b8d7fc339a",
+              "C-c3a64cac00"
+            ],
+            "score": 3,
+            "value": 1.2
+          }
+        },
+        "property_type": "plot",
+        "rank_status": "Unranked",
+        "region": "north",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "hennur_bagalur",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-67c107e830",
+              "C-6eb9b59f59",
+              "C-7f37f0b82e",
+              "C-9e421472b8",
+              "C-b8d7fc339a",
+              "C-c3a64cac00"
+            ],
+            "score": 3,
+            "value": 1.2
+          }
+        },
+        "property_type": "villa",
+        "rank_status": "Unranked",
+        "region": "north",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "hennur_bagalur",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-67c107e830",
+              "C-6eb9b59f59",
+              "C-7f37f0b82e",
+              "C-9e421472b8",
+              "C-b8d7fc339a",
+              "C-c3a64cac00"
+            ],
+            "score": 3,
+            "value": 1.2
+          },
+          "momentum": {
+            "claim_ids": [
+              "C-1cb6d89872",
+              "C-d72298949f"
+            ],
+            "score": 5,
+            "value": 18.56
+          }
+        },
+        "property_type": "apartment",
+        "rank_status": "Unranked",
+        "region": "north",
+        "scenarios": {
+          "evidence_claim_ids": [
+            "C-1cb6d89872",
+            "C-d72298949f"
+          ],
+          "reason": "1 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "hebbal_yelahanka",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-0e60934995",
+              "C-265e562d8b",
+              "C-3fc3628df2",
+              "C-450f9e7f3e",
+              "C-67c107e830",
+              "C-6b46d4e6cc"
+            ],
+            "score": 4,
+            "value": 2.3
+          },
+          "risk": {
+            "claim_ids": [
+              "C-42f972ad29",
+              "C-baac0723bf",
+              "C-c0204778c6"
+            ],
+            "score": 2,
+            "value": 1.5
+          }
+        },
+        "property_type": "plot",
+        "rank_status": "Unranked",
+        "region": "north",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "hebbal_yelahanka",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-0e60934995",
+              "C-265e562d8b",
+              "C-3fc3628df2",
+              "C-450f9e7f3e",
+              "C-67c107e830",
+              "C-6b46d4e6cc"
+            ],
+            "score": 4,
+            "value": 2.3
+          },
+          "risk": {
+            "claim_ids": [
+              "C-42f972ad29",
+              "C-baac0723bf",
+              "C-c0204778c6"
+            ],
+            "score": 2,
+            "value": 1.5
+          }
+        },
+        "property_type": "villa",
+        "rank_status": "Unranked",
+        "region": "north",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "hebbal_yelahanka",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-0e60934995",
+              "C-265e562d8b",
+              "C-3fc3628df2",
+              "C-450f9e7f3e",
+              "C-67c107e830",
+              "C-6b46d4e6cc"
+            ],
+            "score": 4,
+            "value": 2.3
+          },
+          "risk": {
+            "claim_ids": [
+              "C-42f972ad29",
+              "C-baac0723bf",
+              "C-c0204778c6"
+            ],
+            "score": 2,
+            "value": 1.5
+          }
+        },
+        "property_type": "apartment",
+        "rank_status": "Unranked",
+        "region": "north",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": 4.11,
+        "confidence": "Low",
+        "corridor": "devanahalli_airport",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-411c3a5eb7",
+              "C-41deada7da",
+              "C-5c4f32c303",
+              "C-67c107e830",
+              "C-6eb9b59f59",
+              "C-7f37f0b82e"
+            ],
+            "score": 5,
+            "value": 3.0
+          },
+          "employment": {
+            "claim_ids": [
+              "C-338ab10046",
+              "C-6bb5d4338d",
+              "C-a8d96a2c50"
+            ],
+            "score": 4,
+            "value": 1.5
+          },
+          "risk": {
+            "claim_ids": [
+              "C-0ffd04d79c",
+              "C-d44b0425ef"
+            ],
+            "score": 3,
+            "value": 1.0
+          }
+        },
+        "property_type": "plot",
+        "rank": 2,
+        "rank_status": "Ranked",
+        "region": "north",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": null
+      },
+      {
+        "attractiveness": 4.11,
+        "confidence": "Low",
+        "corridor": "devanahalli_airport",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-411c3a5eb7",
+              "C-41deada7da",
+              "C-5c4f32c303",
+              "C-67c107e830",
+              "C-6eb9b59f59",
+              "C-7f37f0b82e"
+            ],
+            "score": 5,
+            "value": 3.0
+          },
+          "employment": {
+            "claim_ids": [
+              "C-338ab10046",
+              "C-6bb5d4338d",
+              "C-a8d96a2c50"
+            ],
+            "score": 4,
+            "value": 1.5
+          },
+          "risk": {
+            "claim_ids": [
+              "C-0ffd04d79c",
+              "C-d44b0425ef"
+            ],
+            "score": 3,
+            "value": 1.0
+          }
+        },
+        "property_type": "villa",
+        "rank": 3,
+        "rank_status": "Ranked",
+        "region": "north",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": null
+      },
+      {
+        "attractiveness": 4.11,
+        "confidence": "Low",
+        "corridor": "devanahalli_airport",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-411c3a5eb7",
+              "C-41deada7da",
+              "C-5c4f32c303",
+              "C-67c107e830",
+              "C-6eb9b59f59",
+              "C-7f37f0b82e"
+            ],
+            "score": 5,
+            "value": 3.0
+          },
+          "employment": {
+            "claim_ids": [
+              "C-338ab10046",
+              "C-6bb5d4338d",
+              "C-a8d96a2c50"
+            ],
+            "score": 4,
+            "value": 1.5
+          },
+          "risk": {
+            "claim_ids": [
+              "C-0ffd04d79c",
+              "C-d44b0425ef"
+            ],
+            "score": 3,
+            "value": 1.0
+          }
+        },
+        "property_type": "apartment",
+        "rank": 1,
+        "rank_status": "Ranked",
+        "region": "north",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": null
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "electronic_city",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-240547e005",
+              "C-74b65fbcb2",
+              "C-960c385f69",
+              "C-a742864100",
+              "C-bb6cf07b90",
+              "C-e6682a2b50"
+            ],
+            "score": 3,
+            "value": 1.1
+          }
+        },
+        "property_type": "plot",
+        "rank_status": "Unranked",
+        "region": "south",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "electronic_city",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-240547e005",
+              "C-74b65fbcb2",
+              "C-960c385f69",
+              "C-a742864100",
+              "C-bb6cf07b90",
+              "C-e6682a2b50"
+            ],
+            "score": 3,
+            "value": 1.1
+          }
+        },
+        "property_type": "villa",
+        "rank_status": "Unranked",
+        "region": "south",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "electronic_city",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-240547e005",
+              "C-74b65fbcb2",
+              "C-960c385f69",
+              "C-a742864100",
+              "C-bb6cf07b90",
+              "C-e6682a2b50"
+            ],
+            "score": 3,
+            "value": 1.1
+          }
+        },
+        "property_type": "apartment",
+        "rank_status": "Unranked",
+        "region": "south",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "bannerghatta_road",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-2c2b18377d",
+              "C-6eb9b59f59",
+              "C-960c385f69",
+              "C-a742864100",
+              "C-b8d7fc339a",
+              "C-bb6cf07b90"
+            ],
+            "score": 4,
+            "value": 1.75
+          },
+          "risk": {
+            "claim_ids": [
+              "C-88ab1efd9e"
+            ],
+            "score": 4,
+            "value": 0.5
+          }
+        },
+        "property_type": "plot",
+        "rank_status": "Unranked",
+        "region": "south",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "bannerghatta_road",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-2c2b18377d",
+              "C-6eb9b59f59",
+              "C-960c385f69",
+              "C-a742864100",
+              "C-b8d7fc339a",
+              "C-bb6cf07b90"
+            ],
+            "score": 4,
+            "value": 1.75
+          },
+          "risk": {
+            "claim_ids": [
+              "C-88ab1efd9e"
+            ],
+            "score": 4,
+            "value": 0.5
+          }
+        },
+        "property_type": "villa",
+        "rank_status": "Unranked",
+        "region": "south",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "bannerghatta_road",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-2c2b18377d",
+              "C-6eb9b59f59",
+              "C-960c385f69",
+              "C-a742864100",
+              "C-b8d7fc339a",
+              "C-bb6cf07b90"
+            ],
+            "score": 4,
+            "value": 1.75
+          },
+          "risk": {
+            "claim_ids": [
+              "C-88ab1efd9e"
+            ],
+            "score": 4,
+            "value": 0.5
+          }
+        },
+        "property_type": "apartment",
+        "rank_status": "Unranked",
+        "region": "south",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "kanakapura_road",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-411c3a5eb7",
+              "C-906f62e9af",
+              "C-e0502b1800",
+              "C-e3657ddd6b"
+            ],
+            "score": 1,
+            "value": 0.1
+          },
+          "risk": {
+            "claim_ids": [
+              "C-f7439d0555"
+            ],
+            "score": 4,
+            "value": 0.5
+          }
+        },
+        "property_type": "plot",
+        "rank_status": "Unranked",
+        "region": "south",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "kanakapura_road",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-411c3a5eb7",
+              "C-906f62e9af",
+              "C-e0502b1800",
+              "C-e3657ddd6b"
+            ],
+            "score": 1,
+            "value": 0.1
+          },
+          "risk": {
+            "claim_ids": [
+              "C-f7439d0555"
+            ],
+            "score": 4,
+            "value": 0.5
+          }
+        },
+        "property_type": "villa",
+        "rank_status": "Unranked",
+        "region": "south",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "kanakapura_road",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-411c3a5eb7",
+              "C-906f62e9af",
+              "C-e0502b1800",
+              "C-e3657ddd6b"
+            ],
+            "score": 1,
+            "value": 0.1
+          },
+          "risk": {
+            "claim_ids": [
+              "C-f7439d0555"
+            ],
+            "score": 4,
+            "value": 0.5
+          }
+        },
+        "property_type": "apartment",
+        "rank_status": "Unranked",
+        "region": "south",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "south_core",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-0e60934995",
+              "C-265e562d8b",
+              "C-3fc3628df2",
+              "C-41deada7da",
+              "C-450f9e7f3e",
+              "C-6b46d4e6cc"
+            ],
+            "score": 4,
+            "value": 2.35
+          },
+          "risk": {
+            "claim_ids": [
+              "C-3182777830",
+              "C-55ac794229",
+              "C-d483037bf9"
+            ],
+            "score": 2,
+            "value": 1.5
+          }
+        },
+        "property_type": "plot",
+        "rank_status": "Unranked",
+        "region": "south",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "south_core",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-0e60934995",
+              "C-265e562d8b",
+              "C-3fc3628df2",
+              "C-41deada7da",
+              "C-450f9e7f3e",
+              "C-6b46d4e6cc"
+            ],
+            "score": 4,
+            "value": 2.35
+          },
+          "risk": {
+            "claim_ids": [
+              "C-3182777830",
+              "C-55ac794229",
+              "C-d483037bf9"
+            ],
+            "score": 2,
+            "value": 1.5
+          }
+        },
+        "property_type": "villa",
+        "rank_status": "Unranked",
+        "region": "south",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "south_core",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-0e60934995",
+              "C-265e562d8b",
+              "C-3fc3628df2",
+              "C-41deada7da",
+              "C-450f9e7f3e",
+              "C-6b46d4e6cc"
+            ],
+            "score": 4,
+            "value": 2.35
+          },
+          "risk": {
+            "claim_ids": [
+              "C-3182777830",
+              "C-55ac794229",
+              "C-d483037bf9"
+            ],
+            "score": 2,
+            "value": 1.5
+          }
+        },
+        "property_type": "apartment",
+        "rank_status": "Unranked",
+        "region": "south",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "mysore_road",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-67c107e830",
+              "C-7f37f0b82e",
+              "C-960c385f69",
+              "C-9e421472b8",
+              "C-a742864100",
+              "C-bb6cf07b90"
+            ],
+            "score": 4,
+            "value": 1.5
+          },
+          "risk": {
+            "claim_ids": [
+              "C-43c5c656b4",
+              "C-49064aaa62",
+              "C-4c7bc849ee",
+              "C-cd0cacc4d9",
+              "C-ed5c42a42c"
+            ],
+            "score": 1,
+            "value": 2.5
+          }
+        },
+        "property_type": "plot",
+        "rank_status": "Unranked",
+        "region": "west",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "mysore_road",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-67c107e830",
+              "C-7f37f0b82e",
+              "C-960c385f69",
+              "C-9e421472b8",
+              "C-a742864100",
+              "C-bb6cf07b90"
+            ],
+            "score": 4,
+            "value": 1.5
+          },
+          "risk": {
+            "claim_ids": [
+              "C-43c5c656b4",
+              "C-49064aaa62",
+              "C-4c7bc849ee",
+              "C-cd0cacc4d9",
+              "C-ed5c42a42c"
+            ],
+            "score": 1,
+            "value": 2.5
+          }
+        },
+        "property_type": "villa",
+        "rank_status": "Unranked",
+        "region": "west",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "mysore_road",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-67c107e830",
+              "C-7f37f0b82e",
+              "C-960c385f69",
+              "C-9e421472b8",
+              "C-a742864100",
+              "C-bb6cf07b90"
+            ],
+            "score": 4,
+            "value": 1.5
+          },
+          "risk": {
+            "claim_ids": [
+              "C-43c5c656b4",
+              "C-49064aaa62",
+              "C-4c7bc849ee",
+              "C-cd0cacc4d9",
+              "C-ed5c42a42c"
+            ],
+            "score": 1,
+            "value": 2.5
+          }
+        },
+        "property_type": "apartment",
+        "rank_status": "Unranked",
+        "region": "west",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 2 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "tumkur_road",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-411c3a5eb7",
+              "C-67c107e830",
+              "C-7f37f0b82e",
+              "C-906f62e9af",
+              "C-960c385f69",
+              "C-9e421472b8"
+            ],
+            "score": 4,
+            "value": 1.6
+          }
+        },
+        "property_type": "plot",
+        "rank_status": "Unranked",
+        "region": "west",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "tumkur_road",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-411c3a5eb7",
+              "C-67c107e830",
+              "C-7f37f0b82e",
+              "C-906f62e9af",
+              "C-960c385f69",
+              "C-9e421472b8"
+            ],
+            "score": 4,
+            "value": 1.6
+          }
+        },
+        "property_type": "villa",
+        "rank_status": "Unranked",
+        "region": "west",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "tumkur_road",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-411c3a5eb7",
+              "C-67c107e830",
+              "C-7f37f0b82e",
+              "C-906f62e9af",
+              "C-960c385f69",
+              "C-9e421472b8"
+            ],
+            "score": 4,
+            "value": 1.6
+          }
+        },
+        "property_type": "apartment",
+        "rank_status": "Unranked",
+        "region": "west",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "magadi_road",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-41deada7da",
+              "C-bf7e756acb",
+              "C-c937c10493"
+            ],
+            "score": 2,
+            "value": 0.5
+          }
+        },
+        "property_type": "plot",
+        "rank_status": "Unranked",
+        "region": "west",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "magadi_road",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-41deada7da",
+              "C-bf7e756acb",
+              "C-c937c10493"
+            ],
+            "score": 2,
+            "value": 0.5
+          }
+        },
+        "property_type": "villa",
+        "rank_status": "Unranked",
+        "region": "west",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "magadi_road",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-41deada7da",
+              "C-bf7e756acb",
+              "C-c937c10493"
+            ],
+            "score": 2,
+            "value": 0.5
+          }
+        },
+        "property_type": "apartment",
+        "rank_status": "Unranked",
+        "region": "west",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "west_core",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-41deada7da",
+              "C-bf7e756acb",
+              "C-c937c10493"
+            ],
+            "score": 2,
+            "value": 0.5
+          }
+        },
+        "property_type": "plot",
+        "rank_status": "Unranked",
+        "region": "west",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "west_core",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-41deada7da",
+              "C-bf7e756acb",
+              "C-c937c10493"
+            ],
+            "score": 2,
+            "value": 0.5
+          }
+        },
+        "property_type": "villa",
+        "rank_status": "Unranked",
+        "region": "west",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "west_core",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-41deada7da",
+              "C-bf7e756acb",
+              "C-c937c10493"
+            ],
+            "score": 2,
+            "value": 0.5
+          }
+        },
+        "property_type": "apartment",
+        "rank_status": "Unranked",
+        "region": "west",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "strr",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-960c385f69",
+              "C-a742864100",
+              "C-bb6cf07b90"
+            ],
+            "score": 3,
+            "value": 1.0
+          }
+        },
+        "property_type": "plot",
+        "rank_status": "Unranked",
+        "region": "peripheral",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "strr",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-960c385f69",
+              "C-a742864100",
+              "C-bb6cf07b90"
+            ],
+            "score": 3,
+            "value": 1.0
+          }
+        },
+        "property_type": "villa",
+        "rank_status": "Unranked",
+        "region": "peripheral",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "strr",
+        "factors": {
+          "connectivity": {
+            "claim_ids": [
+              "C-960c385f69",
+              "C-a742864100",
+              "C-bb6cf07b90"
+            ],
+            "score": 3,
+            "value": 1.0
+          }
+        },
+        "property_type": "apartment",
+        "rank_status": "Unranked",
+        "region": "peripheral",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 1 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "prr_bbc",
+        "factors": {},
+        "property_type": "plot",
+        "rank_status": "Unranked",
+        "region": "peripheral",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 0 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "prr_bbc",
+        "factors": {},
+        "property_type": "villa",
+        "rank_status": "Unranked",
+        "region": "peripheral",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 0 of 6 factors evidenced (need 3)"
+      },
+      {
+        "attractiveness": null,
+        "confidence": "Low",
+        "corridor": "prr_bbc",
+        "factors": {},
+        "property_type": "apartment",
+        "rank_status": "Unranked",
+        "region": "peripheral",
+        "scenarios": {
+          "evidence_claim_ids": [],
+          "reason": "0 independent appreciation source group(s); need 2",
+          "status": "Insufficient evidence to estimate"
+        },
+        "strong_evidence_share": 0.0,
+        "unranked_reason": "only 0 of 6 factors evidenced (need 3)"
+      }
+    ],
+    "price_medians": {
+      "unknown_basis|analyst_estimate": 9931
+    }
+  },
+  "projects": [],
+  "recheck": {
+    "agent_error": null,
+    "calc_errors": [],
+    "downgraded": [],
+    "links_checked": 0,
+    "links_unreachable": [],
+    "reviewed": 0,
+    "targets": 0
+  },
+  "stage_changes": [],
+  "stories": [
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T20:42:09+05:30",
+      "publishers": [
+        "The Hindu",
+        "thehindu.com"
+      ],
+      "regions": [
+        "peripheral"
+      ],
+      "stale_flags": [],
+      "story_id": "S-f13afebbb3",
+      "title": "Bengaluru Business Corridor: Tenders for 78% of project invited; land acquisition remains a hurdle",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQcmg0M2k1dmtnUzl6Ulc2TWlaMERSbTdDdUdWQjgtN1dOZ3JicjgxNnN0dzFPX3ZtaVNzMUtIUURXUk1TUC1qVjdOVmh5aDRLN09OYVJyZzg4bUlrX1JBUWVjdEFadmwySlhlaU1LZndhQ0ZKVDl2NXFaVFJZaHhncFBhSWRnRktIaHA1b0VwZTZIZF9tNzZ6V21EV0FGaERjTG1FQXZJdkU1cnpSSzY3VkNHTkMyOGFKbEU3amxyTm5HZUN2VGJZRGNsRVlCQjJfMTN1TExZNHBjcHk3bXF6T3pJd0Z2RzNrOWI2NjNSQzNfNG5EaDNF0gH-AUFVX3lxTE1WOEhPdHliazRDZDk4TVlqODRpY3otQkpTd0xZcDJ1bGlaN0pYUDVqYUtBNFF2aDVUbHdxS21pbVp4dFEtYVZpcHQyNGg3M3YyeDZOVFE3cDlDcEJwMzNqMUN0bk9UcVVaTlVXZzNJODlJaFVGOFYyeldtUlhTdGIyUy1FU25US3dsQTQ5M0JhNUE4X2FHamFzUG1mRUo5RVBnUzZWZUlFdEx2d0p6OVFVRGlNRDA0TE15VXYzdmgwSlRCU2R4Wm1TY1Z6N3lHc2I3TlVPM3VtWnpfX3VGRy1KcUk2MmNKeUF5ZmQwaF9SdU1hZzRvUFFaYlpiODNB?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T20:34:44+05:30",
+      "publishers": [
+        "thehindu.com"
+      ],
+      "regions": [
+        "east"
+      ],
+      "stale_flags": [],
+      "story_id": "S-20c83e2dce",
+      "title": "Migrant labourer abducted, assaulted and robbed of ₹9,000 in Gunjur",
+      "url": "https://www.thehindu.com/news/national/karnataka/migrant-labourer-abducted-assaulted-and-robbed-of-9000-in-gunjur/article71865621.ece"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T19:32:46+05:30",
+      "publishers": [
+        "thehindu.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-03b9e7458a",
+      "title": "Two killed and seven others injured in road accident near Rupena Agrahara Metro station in Bengaluru",
+      "url": "https://www.thehindu.com/news/national/karnataka/two-killed-and-seven-others-injured-in-road-accident-near-rupena-agrahara-metro-station-in-bengaluru/article71865476.ece"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T18:53:24+05:30",
+      "publishers": [
+        "thehindu.com"
+      ],
+      "regions": [
+        "west"
+      ],
+      "stale_flags": [],
+      "story_id": "S-172e266f58",
+      "title": "Are casualties rising again on Bengaluru-Mysuru Highway?",
+      "url": "https://www.thehindu.com/news/national/karnataka/are-casualties-rising-again-on-bengaluru-mysuru-highway/article71861934.ece"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T18:44:21+05:30",
+      "publishers": [
+        "thehindu.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-d3520d017f",
+      "title": "10 killed after Tirupati pilgrims’ SUV crashes into divider on Bengaluru–Mysuru highway",
+      "url": "https://www.thehindu.com/news/national/karnataka/nine-killed-as-car-with-two-families-returning-from-tirupati-crashes-on-bengalurumysuru-highway/article71861260.ece"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-28T12:24:32+05:30",
+      "publishers": [
+        "thehindu.com"
+      ],
+      "regions": [
+        "east",
+        "north",
+        "peripheral"
+      ],
+      "stale_flags": [],
+      "story_id": "S-4ef59b0f70",
+      "title": "Tunnel roads, Peripheral Ring Road make headway despite criticism",
+      "url": "https://www.thehindu.com/news/cities/bangalore/tunnel-roads-peripheral-ring-road-make-headway-despite-criticism/article71823827.ece"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-27T19:36:44+05:30",
+      "publishers": [
+        "The Hindu",
+        "thehindu.com"
+      ],
+      "regions": [
+        "north"
+      ],
+      "stale_flags": [],
+      "story_id": "S-5a3683457e",
+      "title": "BDA plants over 11,200 saplings amid objections over Hebbal short tunnel project’s impact on green cover",
+      "url": "https://www.thehindu.com/news/national/karnataka/bda-plants-over-11200-saplings-amid-objections-over-hebbal-short-tunnel-projects-impact-on-green-cover/article71861769.ece"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-26T20:10:56+05:30",
+      "publishers": [
+        "thehindu.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-5c6ba4b079",
+      "title": "SSR: Duplicate, garbled entries persist in Karnataka electoral rolls; CEO’s office rules out suo motu changes",
+      "url": "https://www.thehindu.com/news/national/karnataka/ssr-duplicate-and-garbled-entries-persist-in-karnataka-rolls-ceos-office-says-no-suo-motu-changes/article71859277.ece"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-25T18:45:04+05:30",
+      "publishers": [
+        "thehindu.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [
+        "outside_window"
+      ],
+      "story_id": "S-8ab8a74f72",
+      "title": "Global realty players explore $2 billion investments for 200-acre real estate push in Bengaluru, other parts of India (",
+      "url": "https://www.thehindu.com/news/national/karnataka/global-realty-players-explore-2-billion-investments-for-200-acre-real-estate-push-in-bengaluru-other-parts-of-india/article71805100.ece"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-25T12:32:18+05:30",
+      "publishers": [
+        "thehindu.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [
+        "outside_window"
+      ],
+      "story_id": "S-d9bc5b891a",
+      "title": "20,300 police personnel, 2,201 CCTV cameras for Bengaluru New Year; Metro services extended till 3 a.m.",
+      "url": "https://www.thehindu.com/news/national/karnataka/20300-police-personnel-2201-cctv-cameras-for-bengaluru-new-year-metro-services-extended-till-3-am/article71855727.ece"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-24T21:10:06+05:30",
+      "publishers": [
+        "thehindu.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [
+        "outside_window"
+      ],
+      "story_id": "S-0f6b370a22",
+      "title": "ANTF seizes 1 kg MDMA worth ₹1.2 crore in Bengaluru, arrests 26-year-old man",
+      "url": "https://www.thehindu.com/news/cities/bangalore/antf-seizes-1-kg-mdma-worth-12-crore-in-bengaluru-arrests-26-year-old-man/article71853833.ece"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-24T11:47:03+05:30",
+      "publishers": [
+        "thehindu.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [
+        "outside_window"
+      ],
+      "story_id": "S-10babeba64",
+      "title": "Bharat Taxi launch in Karnataka: No consultations held with State government, BMTC or BMRCL, says Centre",
+      "url": "https://www.thehindu.com/news/national/karnataka/bharat-taxi-launch-in-karnataka-no-consultations-held-with-state-government-bmtc-or-bmrcl-says-centre/article71849109.ece"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-23T21:01:25+05:30",
+      "publishers": [
+        "thehindu.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [
+        "outside_window"
+      ],
+      "story_id": "S-d99b490d5f",
+      "title": "NHAI to fix nine accident blackspots along NH-75 in Karnataka at a cost of ₹742 crore",
+      "url": "https://www.thehindu.com/news/national/karnataka/nhai-to-fix-nine-accident-blackspots-along-nh-75-in-karnataka-at-a-cost-of-742-crore/article71849144.ece"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-23T20:22:00+05:30",
+      "publishers": [
+        "thehindu.com"
+      ],
+      "regions": [
+        "north"
+      ],
+      "stale_flags": [
+        "outside_window"
+      ],
+      "story_id": "S-1d2deeb0a8",
+      "title": "Greater Bengaluru Development Minister Krishna Byre Gowda inspects junctions along Airport Road, directs traffic improvements ahead of Aero India",
+      "url": "https://www.thehindu.com/news/cities/bangalore/greater-bengaluru-development-minister-krishna-byre-gowda-inspects-junctions-along-airport-road-directs-traffic-improvements-ahead-of-aero-india/article71849517.ece"
+    },
+    {
+      "novelty": "new",
+      "published_at": null,
+      "publishers": [
+        "timesofindia.indiatimes.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [
+        "undated"
+      ],
+      "story_id": "S-bdcd2d462c",
+      "title": "RL Jalappa’s daughter-in-law arrested in Bengaluru after months on the run following conviction in Rs 45-lakh MBBS seat fraud involving promise of management-quota admission",
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/rl-jalappas-daughter-in-law-arrested-in-bengaluru-after-months-on-the-run-following-conviction-in-rs-45-lakh-mbbs-seat-fraud-involving-promise-of-management-quota-admission/articleshow/137128417.cms"
+    },
+    {
+      "novelty": "new",
+      "published_at": null,
+      "publishers": [
+        "timesofindia.indiatimes.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [
+        "undated"
+      ],
+      "story_id": "S-38aeea99c4",
+      "title": "They paid extra for premium economy seats on Emirates, were downgraded to economy after flight cancellation; Bengaluru couple moves consumer commission, which orders Rs 1.1 lakh for mental agony",
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/they-paid-extra-for-premium-economy-seats-on-emirates-were-downgraded-to-economy-after-flight-cancellation-bengaluru-couple-moves-consumer-commission-which-orders-rs-1-1-lakh-for-mental-agony/articleshow/137126735.cms"
+    },
+    {
+      "novelty": "new",
+      "published_at": null,
+      "publishers": [
+        "timesofindia.indiatimes.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [
+        "undated"
+      ],
+      "story_id": "S-7adedcaf75",
+      "title": "Bengaluru restaurant waiters spotted wearing 5 cameras while serving customers; viral video sparks debate over AI, robots, job losses and whether human workers are training their replacements",
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-restaurant-waiters-spotted-wearing-5-cameras-while-serving-customers-viral-video-sparks-debate-over-ai-robots-job-losses-and-whether-human-workers-are-training-their-replacements/articleshow/137126362.cms"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-29T05:47:00+05:30",
+      "publishers": [
+        "The Times of India",
+        "timesofindia.indiatimes.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-312f569470",
+      "title": "Will new year bring good news for Bengaluru’s Ejipura flyover users?",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNb2d5dGJVUWRwR3dSUVFKM3dvaVhmVG9mZm9ZRnhjckd1WXljS0Y0VllSQ2E2WENDNmZ6c1RWZTdlbExPUlZpdlZyTDROX2RtXzkwM3pHQTNhWjRVWWdtRVoyMV9sNlZvamdXOTBVWlZmVFRtaUxuR29VR3ExZ1AtNV8weU5nYVJhNjJ0RXZUOFAzU3BJc2c4R3AxOGFyREhiU3Q5V3hNNGM4cEwydXBvaUlWV1EwWVRqbTZhZ2xUV2k5ajZXdXhLQ0NVU1hhRkdMUHI2UXFiWUt1Q1HSAeABQVVfeXFMUFBvLXhIY0dwaGtWcFBobkNvdFk3V1dFaFIxVG1IMVhPbjg0TXN4bFVLd1QzTXJNSkt4WXVQcWRGRTM1T3YxeVd3ZjNiTDQybWI5R3ozTkJJZlVXdUVTcE5JNDdubi1vVzBFZ3k4OHNKcXMyYkJsMTJoY1pGYmJIYzJtbExiWHludEpxVzlCd3FreTZicW9sdlprMGpiRFpUd25pQmt2OXBOdDBZUktLNXdLSzhIRlBRSFhFa2MzN21EZUtUWkJNckxubl9TbktGTVZOdHlNam1UaXFSMEx5a00?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": null,
+      "publishers": [
+        "timesofindia.indiatimes.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [
+        "undated"
+      ],
+      "story_id": "S-2728f7be98",
+      "title": "Bengaluru’s redeveloped Malleswaram market complex ready, but vendor relocation holds up final works",
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/bengalurus-redeveloped-malleswaram-market-complex-ready-but-vendor-relocation-holds-up-final-works/articleshow/137120031.cms"
+    },
+    {
+      "novelty": "new",
+      "published_at": null,
+      "publishers": [
+        "timesofindia.indiatimes.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [
+        "undated"
+      ],
+      "story_id": "S-6ccf4b69a2",
+      "title": "National Highways Authrity of India to tackle 9 accident blackspots on Bengaluru-Kolar highway",
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/national-highways-authrity-of-india-to-tackle-9-accident-blackspots-on-bengaluru-kolar-highway/articleshow/137119395.cms"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-26T08:59:12+05:30",
+      "publishers": [
+        "realty.economictimes.indiatimes.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-3b5a822d80",
+      "title": "WeWork India inks ₹464 crore deal with Amgen Technology for 3.13 lakh sq ft in Hyderabad",
+      "url": "https://realty.economictimes.indiatimes.com/news/commercial/wework-india-inks-464-crore-deal-with-amgen-technology-for-3-13-lakh-sq-ft-in-hyderabad/137052588"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T11:22:54+05:30",
+      "publishers": [
+        "Hindustan Times",
+        "hindustantimes.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-69d1a77acb",
+      "title": "GCCs take the largest share of India’s biggest office leases in 2026; Bengaluru and Hyderabad dominate",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQY1luR1RlXzhPWXRabHAta0lxMHZPSmpzZDc1ZFkxOURJQVBFYlMtMG54QU9oenRJdUpfT19uQ3VQVTNoMmVjaFM1T2NLWC1NSllCQ2o4YmJHZkNGazFwb2k3Ym4tREdEOXBkN21ETXRUbWNxa21EdmhHMUhVZmlPTnctaUtrUVlOYlFVS1JPN0JobzhUeVRpVVczTE1zSUh3Tmsyb1hyV2xPaVcwbEFwR3NCUUJ6ejRnRDFOVHRXQUlrMWQ5c3h5ZkxHVXdYSldONWlRYkdDV2ZEZ2hLOVk0dFZRSXpZS3hXdm0xRzdkRTlab25GQ01QOQ?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T19:39:07+05:30",
+      "publishers": [
+        "thehindubusinessline.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-16204cc666",
+      "title": "Centre approves semicon SEZ proposed by Lam Research subsidiary in Karnataka",
+      "url": "https://www.thehindubusinessline.com/economy/centre-approves-semicon-sez-proposed-by-lam-research-subsidiary-in-karnataka/article71865451.ece"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-29T10:45:00+05:30",
+      "publishers": [
+        "PropNewsTime"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-f30dff5ca5",
+      "title": "Bengaluru e-khata errors inflate plot dimensions in revised digital property records",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbjVVU2NTSllTdlVKZGlaTms1Q2FMWXhXSmo1R3RUSVVwZFJXMzJJa0RWRXlhVEd3R2JMNkVTNTFGYzU0VDEzSV9PSmZ3VmJWUVFtaG9WM3d6LTFoOG1GZWtoT1RDekszNDRKal9EZWNmblBGU2ZOZEFJaGV4dFozcThNMW5GMl8ycGNGLUlFaV9qNUVzQUNVSHhodFJwY1REdjhINnJFRk40Vld5RUs0M00yMjdIdDF2NzhMUzZDTkE5MHNRb3p3TXZBRGJ4YnBfMGc?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T11:38:04+05:30",
+      "publishers": [
+        "Construction World",
+        "https://megaproject.com/"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-eaa1207072",
+      "title": "Edelweiss Alternatives Buys Bengaluru Office Asset for Rs. 7 bn",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONkFKVGM3TF92cjdwZjd4eF84M0RDODVzeGtaQ09iRzFCNFBkUm1TYmdFVmlsSU1VOTRSVDJFeHQ5eXBCVnpGajNmUlozT1h5NjJHdFpoSkF5NlBMVnVCUTc4N1dnWU8zdS16bkxLOFoxdXUyTzVXcGlOOVF2N2RfZ0JiaHUwakw5cDJnNVczc3dVOEFXNXpuZklxdl92ckVOTmJJbm5TYTBJSnQ4d0hQMDJ6bkJmMFJYWlduS2Y1X3hweWJ3UmJqajVFQ0JVd1NuMHZwQWtXZkdHbGE4YkE?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T00:00:00+05:30",
+      "publishers": [
+        "PropNewsTime"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-e37885fbfa",
+      "title": "Edelweiss Alternatives acquires Bengaluru’s Tablespace Towers for over INR 700 crore",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSTZmTlBqb01QOF9RSVBrdEpvOW5jMXRHeHh6cThUMVZYTUY5akluOUFmR2dGNDFqajJfMWRfb294R0dCaDVHY3RnNGh6VmFUN25FOVNLX2lrLU1ISjYzb1JLeU01c29Fb1BXX3RQVHF4eFZEQ0xVdEZvX0UxWGVvSzluc0VoNUo3MFVxcXUyS0thMFJ0V2tSU2tpVjF4N0FZMHY0UlhQS3E2QVhqTi1XQnJ2UTlvMnQxNVBZekEtdGJOR09XTExnX2pQUzBVRVdlWFE?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T10:17:09+05:30",
+      "publishers": [
+        "Inventiva"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-a14d0a9b4e",
+      "title": "Top 10 Best Real Estate Developers In Bangalore In 2027",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLVVrNHM2WUFkTVdEX0QxNF9LeFd5c0wwTDFhdGlfdWZBNzlRMUNuSWlsTEkzUjEtdEtUdjY5ZE52TG12TF9paXdvYXhUWlU4LWR6U2dWUFJaaEt0M0hYeUxXRm9tVXFvc2JNMG5PTGxOejQ1Nl9qX1JSZWdwQXIwZVYwRU9DejJYS1M4NmlHUnh3eHBGZHc?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T23:06:26+05:30",
+      "publishers": [
+        "GreatAndhra"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-c63c8dfd3d",
+      "title": "Hyderabad Housing Sales Dip, Bengaluru Bucks the Trend",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbzJIc1QyUFdJZno2VGh3aFBDMW9OVnpld0tmZ0FXRGxBcXBCZmVaUnBIM0tCNTFNWnhBWUdhMnRCalp6ZjJORmQxc1NLb1RaTGM4bTRIRzAzOF8wQUdJejZNc3l5S1hwRTF6RlZ1b0xYRU9aTXRYdTdtR0dsekluVEVpNGNZdjRMQWh0b3Zlb2FqSEY0MnloRU41WEZCcnBCLXhmWGQ3Zk9mTjI3?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-29T06:00:00+05:30",
+      "publishers": [
+        "Bangalore Mirror"
+      ],
+      "regions": [
+        "east"
+      ],
+      "stale_flags": [],
+      "story_id": "S-447f48423b",
+      "title": "Traffic trouble puts Sarjapur suburbs in a jam",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaWZlbUpORElUaFdORjUtR2hSV3dUM1A4b09BOFJXUUpvdlBOaUpEbmZPWC10d25iVEZ2UmZhR3BKWE5yaE9qa2sxN0haYzljMHBPd3prZEVIMVROM2Q0ZU4yZzBjWkV2dWozTVVrSUFRdmx3a1JkS3JXajdsTWJLWHNuZVozdnoyLTBQSTFfTHQtLWNIa1ozMHFnQmVCNlI4SDhGNF9DUjVTX3UydWh0SWkyTjdqa1hBR19mWWJTc19BeVlHdlHSAcsBQVVfeXFMUGFYSXJvczNIYzYtTmFCT0RidkZCZHVnQWdTQ2FvSXJSVkItZzhDdGdVSWtvOG5JUHE5Ums0YXh0NUhyREpYOW9DZ3JibHJuNW9HVVRPOUJrcENxbUZTWHZlTUNDY1FZVnVXbFl1ZzVVR2haWUZ0TEUyckhfMVRRb2liNkIwV3J6VjhBYjhEdmtMYUFiMWd2YUpDVWtIakZrWE1fMHFKM3pua3JsTGFqM3laUldIb01QSVc5a3ZibWVJQVBoZzNDdjVoeDg?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-29T11:16:55+05:30",
+      "publishers": [
+        "Swarajya"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-54f2efa50b",
+      "title": "Bengaluru's Long-Delayed Ring Road Gathers Pace As BDA Seeks Bids For Rs 4,302 Crore Works",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVUZ0SGRjVEhxZW5vN2xqdEZfRkQ3S3RxQmhZRnFlc0ZpZ2Z2RzlNb0Qya3NpTUkyYklLV2hDN3YxZEZBRDB5d2lRblYxZVRNaW5XYS1acVZvWGd2LXRTdGxhY2NkOHlTajA5eFBsSFFrSXBxMnltV2kxNFdWenh6NmFGRm44ck5KdW43X2ZTRF9kZnVta1JFNXcxOF8zcjNaUVJ2c3hMY3hLUzkyZms1cUNocWNRVF9xVXZnaWI3UE3SAdABQVVfeXFMT21ueHVDcWkzaUg2NlhQZW5OdEJVOXMtbHV4UDF5V3hWRENEejFtemU5SDlUdWo5d3VqOGo4cUh0cHIxeDhia0ZtUGgtT094VU0wMzc2Yl81S0N6elAyOHRCa2U4N0FQeEVkYURwQXVvYWF0NzZ6Mm9oaWtKckJRSmpkcDdFMnlyZF9JbGV1ZHZRNHpYYkhlWTV6a2VnT0JsZi1ZMFhoVUNyemh1bmYzaVBtemNFeC1CRE92VER3MFNiMnZJbGQ1angzaEJOdnJzbg?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T22:30:32+05:30",
+      "publishers": [
+        "Moneycontrol.com"
+      ],
+      "regions": [
+        "peripheral"
+      ],
+      "stale_flags": [],
+      "story_id": "S-4755be0489",
+      "title": "Bengaluru Business Corridor: BDA invites tenders worth Rs 4,302 crore for Packages 2 and 3",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcTVNLVh6N3dEazV3dXU5bDJvN0s4OGp6VnBGZHlONkhuNS1BUUtSTC1pM3RTRXMtdnJsZFVZR1AtMU9vR19RRTBQS3FBNjlaS2VqMmpPa0tQOW1iWG1FQnRPQ0ZLRS00cFFBZDVka21wNTJ1NUZRM1VBQmxPVXdBUVlEUVdKRTdDQ1RNNThPdkdIMlZYV2Z5MzROcTA0ek81WjJZNHFkU1Y2NnJ3ckJ1aEpzYkw3eWlZZUtDeWFpdlh0N3lJbllQS3I4d2ZFeWZWeW4zeWlpdS05azDSAeABQVVfeXFMT2hyZU9HN1Q0ZmtvVXA5TVJzWUM2UHltYVVnQWtqcHpfUmFGclR3bWpGYnNsRFdpdTRjN3ZzS3ZlTXZ6b3NrTnI2Qm80eVZIYV9JR3YzdWc1a0txOC1VdFlfVjIyTFhLeks5NWJ3UWlvbS1IZ0M0N1pYT1QwRHpwellPbnZnc2loMlhyZDB3YnUwUzR1SFg3dk5WckZtNUh3bThOcXc0cjBBNlpSZUQyd1VnbExDQ1RzaW1iWUJXN2RtaXc0cFBZN3VEbHVDNnNEM0hndFJzeC1ySVNwTWJSdXY?oc=5"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-26T14:23:10+05:30",
+      "publishers": [
+        "ET HospitalityWorld"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-e7d4dd8524",
+      "title": "Bengaluru’s Outer Ring Road gets a new 37,000 square feet convention centre ahead of Hilton Bengaluru Emba..",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQdHJoNldRQkhNMHVod2pJRURJSXpuTk9Xb3luekFsbUI0eDJBMXd4Ty1Ca09IcmRTcU55M1dfdUN3MmY3YXNkNVBBMU0xOTRQWHhqWGZjQlZWNnlrTTZXMjc2YnBDUlVDckJxNlNQb3VXUVVYLTFPOTNqRHZ6TU02Z2pYbkotLVdDbDZiUEc5OUxZeXdFYUZwRG9NUHR4eEstdWx1dUFna3hnVFVZSjYtSFdTYlJDZ3A4djVxeUdESmpZbG4zQU9NZGsxVFNKVjliWDVfYm03M3g3VjhqaWNKZS02VFUyUmtvQ1MzcHVuRVhNZktMOWJ4RkgwZ2hJTWhTU3JxYi1FUUxhandVT2lJOXhDS0tmRTM0aW44eGpJLVdmajDSAagCQVVfeXFMTzVwQUpuQVd4UDRZQ1JLTDBhaTRvekQzaS1GN05vdUt2ZnNxdHlIMzhubVNTSWpVQ1RBaVhUZXVndk9xVjVfaURfdmpOVmY2b2NubkV1U0lBOC1WLWZBVzhFMWlkcGVnVU12WTBaNy1NWTdjUWV3MTloUlNzTTNQd2E2ZThtVTg4X1ZmQkNjLUJwN0lfeDFMRU1aUDlYUXM1aXBYUktnX2c2amhWQUVVbDRITmV3ZzRqVjl3ZHJtX25KRmhXVEdDNlhQRWt0TVBMNmZ3Y3ZaNXlwRTJFYktrdFN4SnNnOHRUd2ZYRmhudlNMSXI5cW9QUU5BcXA1RXJKYngzNTJZVllPcU9TVEhGWmp5R084ZTFFREZTNnpLY0NEY3ZMOWtMMVg?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-29T06:53:48+05:30",
+      "publishers": [
+        "Urban Acres"
+      ],
+      "regions": [
+        "east"
+      ],
+      "stale_flags": [],
+      "story_id": "S-1e1b1a0f8d",
+      "title": "Sarjapur Road traffic review ordered in Bengaluru",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5HVjNZRHJQNHJOblFMNWpVaDdqMDI2dTE1LXhUeF8yNDROeVJnaW9CdDdjM0k4WFJKTDlkVlNkRnF1djRRU3JtaXNINFJkeC1wWm9nV3lEOWVmSzE4SWs1eXFEVzhNRkRqemxnQVdZY3BpLUdGRTZMOFRn?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T15:33:32+05:30",
+      "publishers": [
+        "NDTV Profit"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-32d9fae19e",
+      "title": "Bengaluru Tenant Faces 25% Rent Hike Amid Layoff Fears; Reddit Post Sparks Debate, Users Say Vacate And Move On",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSENGc2Zhck1nNlBpRkxwSE8ycGx5SVdyb2E2ak1OMndXa1FpMl9vaUlIc3d4dGwyWDFmam0tWXJ2bEpWLWJuTXNWaGZTODFjaG1MNHAtb3Y2NlNHTVA1WEg3Nm4tUHlQV3QyVGJmeDBFOWVRRGdJYm9XZi1ET2p4T3g3Mmlhd1ZYM1FpbWlsdHJWbjBUUGN5ZE1iWlo5RVRLRmVNTEl6X3E3cHRYYnk4UkNGZzdVWjJ3ajZ1eWF0ZnptUWxKVVpBSWk5V0R2T1ZxVXFKc3VjTjFWNkEzNzFFUHhISkctaHl4?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-27T17:53:16+05:30",
+      "publishers": [
+        "The Bengaluru Live"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-a8c9a7eb59",
+      "title": "Wadi To Get ₹22 Crore Government PU College Campus For 700 Students",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPS0R6cHFVRnpLMWw1bUJEMVppdTVEcHEwV2JhODNzRXNCNi1qUDllN2V6aFN6aHNqVVVkTXhUYnFXZDZqMzlyYXFONC1GRWhTOXRFSHJON2s0b3lzbUMzeVczSC1Sd3hFai1SQ3o1RzBXWTdick1ZaHVrMUVSSkx1RlpfQ2o0N1Bfakd6UTNMaUVJQQ?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-29T10:31:57+05:30",
+      "publishers": [
+        "YouTube"
+      ],
+      "regions": [
+        "peripheral"
+      ],
+      "stale_flags": [],
+      "story_id": "S-cdd7a260da",
+      "title": "Bengaluru PRR 1: BDA Acquired Villages & 3 Tender Packages",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9lcUNIa2RvbXpCMHl2ZFVfbGFnOFllVm1ia0VnUWtRRHFRVlpIeDVPTWNrLUFucFAxZk45V25uMDZsQQ?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-29T08:36:38+05:30",
+      "publishers": [
+        "The New Indian Express"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-a32f66ad71",
+      "title": "Rs 4,302 crore push for business corridor in Bengaluru",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbXBiN0FWb0g1TkJvR256cDlrMHNIeHlxSlhxdThBQzRfUk9zZEo2b0RUMG1OYW5TMGtBS1FiN05SQTFqU2V2OHNkY1R5YlozOE1Ib1dHNDJHcEFwcTdJMVBCQWVrV0I5blJ3alRQWERvZUhUM2NIZFlkajRjRlZ6QkJ3VWRBSVpjZXlZc25XVEZLSnNXMmQxQ0hiRlR4MUlkdWxWMVNKSnVUTmJFaUtJQWhFcEZHZ9IBwwFBVV95cUxQeXdfaWVIOE9OUXBkd0FMODl2a01iN1liVjFrdTFpczg2Qjl1T2V0UmZoZUJNMUFXTGJudktUZFBDS0IyUVFaRVdlYlR4UHgxVEl2NWlOanZxaDVtMkM3M2U5WU1xODdtUUVSd2pibHA4eWNIQnhSZ3ZhMUVXdEZGRDRUSzZlZHVrMmkzWFRHNklheW5URHNZOUFQTTZGLTVqdXZGcVk0bEk4amRSbUVrcWVfVTNXWEZOMHYtUktPM2pDYzQ?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-29T02:59:42+05:30",
+      "publishers": [
+        "Dailyhunt",
+        "Deccan Herald"
+      ],
+      "regions": [
+        "peripheral"
+      ],
+      "stale_flags": [],
+      "story_id": "S-8cf1cd6790",
+      "title": "Bengaluru PRR: Tenders floated to build another 31.7 km",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbThhWU5ldFcwY2xqVUhNQ0tENm1QOGZsc1h6LUNoSDZ4NHYtRU51M0JGZnB2WC1PWndiTHlwMmc2alNseWhNM1FGSVZlV3R4S1RtVFJQc2xReW44eGlzZ25vTU9fNHlXcGZWMVlna3lmVkZpTzZkWlJBYkdKZGg2WGVfNnRvdlE5LWIyNmxYMUpBNUNYc1BMVmRhZ1ZzNUpXVVV3SG51cEJFOGppWWNDZVZNT092RW8?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-27T18:05:06+05:30",
+      "publishers": [
+        "Swarajya"
+      ],
+      "regions": [
+        "east",
+        "north"
+      ],
+      "stale_flags": [],
+      "story_id": "S-14e6b47ad3",
+      "title": "Namma Metro Phase 3A: Sarjapur–Hebbal Corridor Raised In Rajya Sabha As Union Approval Remains Pending For Third Year",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUnNVcTdsYWZ0Zl80X19LRUFHQU90R25zYzhYRzZRTTZnME5wWENZbzJ4Z0pxT24zRS1EVEF5V1k4SlVMaEV1TzNTd0puZV9CR2k5SUMwQW5NNkMxYmFNUld0OUMxZS1TNGFVWXk3X19pR2p1bWRGSWFwMUtqWWc1eDI4WmYtLTl1ZWVDVGZkdDVyODZqOF9mNVBiZ0g3SVlBcV9DaEFBQmdjRmJpV3lDWlZGV2Z4bFlNc1RRdjlRUEJkTmU3X1Nrb0xkS3VzOENDdWNF0gHjAUFVX3lxTE9Ha2d2cjZTdDJmYnk2VlRYZzJ0U0xyMFhOT2RRcnJKblo4b1N2LS1ZcTItcUFBRGRrMDBkcGF5TmRLdXZZdXo3TXdhaFV3ZTVwLTQ4dl9OdHZKNXJick5aaXV3UXJqR0hSMlhwTmxUVVAybXI5X3llakFrQXlnSF9nQWpLRFJ6NzFsODg5OVlFNlZQX0lJYVlwbWNXV0Nvbi0zbGk4Ui13Mk5EWHc4cDEtUEF1ZzVrUWpRVGx5ZVRmWnJBb09zazNLT3hqVjBMdGVtb1lkSEdoak1RNXJmUV9TY2d3?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T21:22:26+05:30",
+      "publishers": [
+        "Asianet Newsable"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-4be1201210",
+      "title": "Bengaluru New Year 2027: Namma Metro To Step Up Security, Restrict Intoxicated Passengers",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOUDBwYm5HMlIwZHBqTXBtY2xjbXBVYnZxSXVXdEZuQ2lZdV9malN3cDY4VFI4YkNYYVZ2bnNiM1BySjlLZVVaeWE5NHpqd0JaUjN2VERXdmdaX1NLeEl0NHM0VldPUnlIcmRKdzNQbnItYmNncHJ0TkF1czE1a2pYaHRGOUxSLVVZRHNDWHlVanpac3g2TThQUUhycWx6bExxbXd6cl83bDVzOWhTNXdPZXBoc3hwSXNSQmY4YzRNX21uT014Vzh1aS1rM2JrSkFpLXRZRHlzWFh3ckFIbGNEblhQZkNzTkdFVU1R0gHwAUFVX3lxTE9qbHdyci1BZk5xNS1JTEpBQlhnQ2lJYzQweHFVM3V4TVZQSzRxX2ZzME81NUNYRUhGQ2tPMnM5dC0yXzc0VmZTSEVjMEplRkdVVzIxeHl6N2dzdmY3cWkxeDB2Q0lYc2ZTazlGYm9BMHRDRktsN1otOFJWV3U2Yl9FeW1QZkxfbE1WQmZHV05HUldBbzRGN2RmeDN6d1g0YUNkSmRGd2NYcDNTVHlXSHE0X0ItZHBodlNXNEV5d3ZETTJYX3Yza3BpUzZRQzZnV1cyWFlFYUFtYVdFekgxam9rY2ZQR0VvWUtiS2FnY1JkRQ?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T14:02:27+05:30",
+      "publishers": [
+        "Swarajya"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-19fedfa4e1",
+      "title": "Bengaluru Suburban Rail Still Needs 97 Acres Of Private Land, Railways Tells Lok Sabha",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQV9vSEc5cmlGQ01WMHRmZi1haGhPc1RvamZnVWh5c1RudngwQjBTSFdMd3RSV1lfaHVJZ0VGdjVHVWpFODFpRlJoVzhIZEZqVHJjYkZYQmVLMlJWRWp6VnRpeG54ZWdiOFloNEhyd25QeTFVS3ZFMUNVclQ2Ny1jUjg0eVlNdzY4WWw5cUEzWXFUN05BMUtPOEd1aUxFc1VFSFZyNVdaZzFTQkplUlN2UW9yZFhjWG9NYzZEMdIBzAFBVV95cUxQMS1HYkZMYWJjQnNrR243YV9GelV0MVZPTUJlVzktRTd5dXJUWVYwcldPU09iSXdIdWxMMmxPd05VMFM1X25Pb2pmal9ON2gzM2tZTTM0QjhGT29vcjZ5M1dPNW5sNmVEaWNJRVlaWkZPYkowOHpYeVdKVngtTUhWZzRCOVF5WFJMelJyQ2N2OENBTlRnU3RyR09lYnpTQVBha1dMM3FpLV9ReTZ5Z2FEMkI0UF9fME1qcHYxZVctX3hSX2ZKV0ZCYy1vYkw?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T07:25:23+05:30",
+      "publishers": [
+        "The New Indian Express"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-fd215c4cba",
+      "title": "Bengaluru Suburban Rail entangled in land mess",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZWt4Qmp2a2dkay0zTkczdmNGcVpNNXJaSXlYOUhFVFBiQzJyNk1kbThEcEtkQ2wyUk55cmZtUUJnRm5RUFY2NHl6MWhfU21JeVloTm5HeFUtd3EtRXJoVUQyd2NHN3QyOGhWTjk5WERKYU9ISXNvTVZKZ2hPbEJBRmlIMlVtRkt3MHJvSWV3XzNxUE90YnNtQjF6dDl4b3dpbi1aUEIwcFhiV0FU0gG6AUFVX3lxTE9sLWNHUndmVExlWm9GajhWbXIyZVlSQjc2VFgxX2g0a2VwWk80WUgweFZlX2dVT1dTVFk2RGRHZ2lveFhyMnU1aTNJSlF6ZkdVRGxQLUVCQlVQVmswdUR3Tkl6bURkV21qak9mekRJSnQtWTFMc1pYWm9lV3l4S1NvSHlJSEJISU9IMkt5cVp6ckxjaVUyazQ5SlhKVmdza1hzcjAybWVsczU1WU94WWNObzRrZHBseTlUdw?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T20:26:17+05:30",
+      "publishers": [
+        "Moneycontrol.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-212307799f",
+      "title": "Bengaluru suburban rail to get 3-coach AC trains with Kolkata Metro-like design; prototypes targeted by...",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPWl9CTUFOd1hCU0VpVExoQmJFeTNpOHYycFA1ekJrd0wybEpUb213dHM3WGhqR0pMUG5weExHR2Zad05fbmhiMDBKYlpwcl9aQkZXVVNJWldtOGN1WklCMG0tMTRhLXhNcUVjRFMyWW9OcTgzME5mcDAwRmdsSlY3VGlyODdYeHhWZ21JcmswUUJlWGVhNUZtOVZPVW0xWVZmdmYxVEQ2dU50MHZ1OFhacnhqZzk3eHJsYWotMEItYzZHOU5TLW0telZoVTNFSVo2cjhLNFJGMHBybFYtdzk1Z0pGUUlZYXB4RDluejY4dDFDcTVNUXljSNIB_gFBVV95cUxQbFFURVZYY0sxcmQzSkxRN0g2VXAxa09TTThHWkRrb1dTaHVFRmlOaUQ2T2FGMVBvYjBwUVVwTjB4Smdqd1B2Y0cwV3FaX25ySnVJVWFGWXdfTFVickxyNm8xbUdfS0w5R3ROVlFCOXJlRGZrV0RKUTY3cG51UHNhWmVsd0p6cVBBWUxXT0hKY0UxVW5JNWM0Rmt3MkcyQTlfU1NPRVRUWmZZbnE5RC1tbFRjT2lOY0I2VTlYZUpmWVpjUjl3YUNuZXVrRXhGaUxwZVZPV2RJVVdzbWFGWTRsVTJXQks5T2UyOGpmNEZzbjFMbmdWRjc3VVFYcjZCdw?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-27T22:18:59+05:30",
+      "publishers": [
+        "AIMA Media"
+      ],
+      "regions": [
+        "peripheral"
+      ],
+      "stale_flags": [],
+      "story_id": "S-e98e309652",
+      "title": "Bengaluru Launches Peripheral Ring Road as Business Corridor.",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ETDRwbWIwM0Jhb0pSMnYtRFo4alRtZmxTV1pxczYzbTlYeDJ2Qm5uUlpWaWhnQXd6S3lBcVBnT0E3cFBHc3pPQTVUSzN1U1h3a0tiVkpTTGJZTXUycVE?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-29T01:06:39+05:30",
+      "publishers": [
+        "Deccan Chronicle"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-e8c68f8a55",
+      "title": "TN Revives Oragadam-Cheyyar Expressway Plan",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUlZxTmVzckFHUENVamdNUUtOR21QUV9IeEd5Z1h2eFFtcjZKMnlDZURxUE5UT2FFZHEwWUlNUnhGTy00eWFHV0JsMVZFWnkteU1PczU3UnFLQ0Z1bEdVc0ZLejdBRlZhRTBDemVmcFB4NmhBQmhxNDJQb21mN1h3eGE5TXRkdTJvRnE1cGNpYVFONUM2MXNKeG41RDh6Z200RlBwWTdfRTYwV2FCdkYw0gG0AUFVX3lxTE9ZMmpISzFvb1pZcldsc3MxcXM1ZzE5bWZqWVlJaVA0OEkwREVGZ2FyN1VfUzhrTEgwQU1kWlVrNHh5S3I0eUNyeWpzS3puQkw5ZWhYcEtCS0dURlliMmZpRE1DSm5CV3M0ZEVTRV9lWFR2YWRzYzZINktNdFU4V3BOZWRVVzJKY0NZN3J0RThYbnhlckxkOXJBYjBSM1BhQzhvd3h4bVZtMElWZEpXWGtOVlQ3VQ?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T20:20:00+05:30",
+      "publishers": [
+        "The Times of India"
+      ],
+      "regions": [
+        "peripheral"
+      ],
+      "stale_flags": [],
+      "story_id": "S-607da78f0b",
+      "title": "Pressure mounts to fast-track 144km Satellite Town Ring Road link",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMEZRVzFLcUdvMWI0aDM2UmxSOUk0VVcxc0xEUG1vaU9JUzZIRkRYdHdqclgzTk1TRGJrSWhVQWtoTV9MWXcya3BUVjNHRkVNNVR5amtYQThxOVNGLVczRi1uVjVKdWl4SUNIYlEzQUtZSHFNOV90allTcDBzbVVtay05MGRFRzRzUDgtalY0TDNWaUVTUGh3ODd2ajM4OFZ6N0xNM015YXQ2MTl0dXpOZTJvOVZweFBWSlluQWZHX2duQ01yVUNiMkNDaWdSU0plalU3U1NnTVNNQdIB3wFBVV95cUxQWHVXVElBMDhTLU8zRVhHQVQ2ZmFjLUFhMXJOTHBxM0Z6R19vdlZmdmR2bG0yMjFOaV9iXzVBU1p6Sl9YeU1rQVFrVVRKbnowNk9uQWNpMUlzRF94dGNKRW5nOXFmX1VhUkxOTGdLM3JObG9KTjQwVTNVUWNSSDZYOTF3UnJkM2RnUldyLU9wc1NaWGdEYXF5RHFjUUF1QU5MQ09NbjZVTGo1QjFvUnVUbDEwSGlfN3l2d0ZDRDZJVDF5RUo3aW45Um1MT2xhY2t0WktfeUpzakdVUVRNeVJR?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T21:05:00+05:30",
+      "publishers": [
+        "The Times of India"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-a22f7fb0c3",
+      "title": "Fatal car accident: National highway officials booked over failure to repair torn highway fence",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOdGQ1WmRTNFJDLUxFeFBKR0tDTVVha1ZvOHpKX19URTBoSGR2S0JERkJfMmxaQmRMYnEtTlQ4YU9GN2VZX19qZ2lvaTYzR1RscjEwTURTM2R6RW5ORGktc3V0MUhvSURQUExzd2lPZzB2WFBtMDNTSzA2ODhsdFZnb2lOS2syN09KX0JFVHFCQ2h5WUpIdE9QTEZFVFlqTTNZQ19NeHRycGFIeFV3R0dKbks0bUw2cmtOZFg5SUhFUkdZT0tuYURUNTRqa2ZfSEVNa04yMGgwTVdsa0ZObjZxUGM1R3p5NExiSkxDWnRmRFdoWk1UZ2pRVWRyNE9sX2JH0gGGAkFVX3lxTE5pS3g5RFlmX2VSUm0zc3lUZ0h4cEhlblpPYXpPNnNsT19YRXVobERMal9PdUJuZ3ZEdVVEeFF6WmsxWjdMdkw3U0pFZTBXRVNHNGZ4c2g3dktXc3pTa1RrSUlWUmhLcnlrOGRFMHJiMS1UR3lyaVVpeGNYZnNGZmdFT3g4QklRWUE3Vmg5N3ZyQUg3S05oNVA2WGNVNjZiSmxHeUU1MkduckZnaXFpWTRqSFJCc25IYV9UbTRaeEQyb1E2aVdsUUhGNW4xeGRxWlQxeWZnNUVGeW90dnJqSFR5S0g3dUYyWmNDOC1NUnd3ZzlRUHV0RGZ5OXcwcFd6ZjZaMnF0VEE?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T15:27:56+05:30",
+      "publishers": [
+        "Deccan Herald"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-c07d73351b",
+      "title": "Bengaluru's drains are getting concrete walls. But where is the sewage going?",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaWdUSWw3dzMySGVrRmk3Rlh0QllOYWNnaHpmZ01rUnRiWWVHNUZUdEYxLUl2OERkSld6b015VzJrWTYxNlI4bmxmRDRIT1NUZHN0anlpaEZBY29XYXI3VHpkWnFzR29JMnVoN2dhN2ZiNk5POVF4cGxSWnVfR1dRek1kMVkzWmQzZXNmSExGX1U2cVNCc1ZJVkNOa013bzB2NFJCeU1VMVNaTTFGeTVPMjU1dTVhVC0wVG01aWh1X2lfWGZEVFByZEw3T3ZvMFA4WjVv?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T00:00:00+05:30",
+      "publishers": [
+        "PropNewsTime"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-8ce819dc90",
+      "title": "Greater Bengaluru authority collects INR 3,803 crore in property tax, records 7.36% growth",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOR3RUbmxjaFN5TUZfb0tuTnlwWkhrN05DXzVwNl9FSmdLZnlNemN5V1prdFJ2U2lZNHd3UF9CVEhTUlNIY245eG16b1JTSFRpVlQwMkFHVGttamllWTRfZUJncDhrTTNRdE42cDZKSmpzTGJ4cjN1RXh5dHdzZXB1RDNGZGdpMHFTalJMUnVhbzhMWmNLeDliSmRGTHAwWUx4YzBUY1ZDNV82VGpOdDlSV1pNNmFSWWlJM0FXSTJWektFRWN1d0dhVUpWZF9rVWVVVWFhQlltSQ?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T15:10:12+05:30",
+      "publishers": [
+        "Elets Technomedia"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-48b8a80830",
+      "title": "Bengaluru Property Tax: 52,742 Unassessed Properties Found",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOHpPWnJlVHNJazU1SHR2YzBEUkFQLWJjNnNpbUlPZGYxRXJZNTlOcTBlVzZ4RXdGTFRDd2l5MG9zRXkxa2trVTFiQV9jN0ZJTUpWVHBOd1VKSzl0ejdvZTZMei1GdldGc1VhTlJVdVdSRXktX1NwVTFobTU4Q1RVclpBUnRiYml2UFZoTnQyRXp4ZU5RUDM4T2J6LUk?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T07:37:16+05:30",
+      "publishers": [
+        "The New Indian Express"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-c84d393e65",
+      "title": "Karnataka becomes first in country to launch online TDR exchange",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaUxoOXZFZTREejFlY09hQXpxQmw4dkRCM2R4T083Y3dkcjJETUtBY0pzWC1mNEx4RWdQZXFRajZyNk9sNG5YMjllRG9hWWw4Q01aVEdxZFBzaFZmcTkwY2RqZWpXY3JtaFhhUzlyS1AxOEtxLXVLWEJ3aExSaEM2T0Fxdkk1UDlya0hmUkprdFdBWVVwUEM5Vy12dThtRUVWeTI5blpNUUlyOGVIcFJXTHcweFY4ZDFqX1ZxdTl0UUk2cUVJ0gHSAUFVX3lxTE1zNnhtYjU0QXlqYkdqX3lwOWc1YlZLNk80cGdtZURSOERpNl9mcVQ2NkNuUGJsaUtMZS1QeTlDS3NPYmFtRllneDhreFh2SW9yenphQXVrVUdBMVFpMHZBaUVkQjdwZ01RRnpXU3BMS2hRTFJBdWIzWEgxcDN3c09kM1U3R3BoRmhoU2Q1VmNSVk9tbWUxVFVsMVZzMjRKdE1ISXpEVU0xMlhYZEI2czZva21rNmFTc1VyLVR1dkRuMDRTOXNVcWgtaXk2aEVlV29wZw?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-27T08:02:21+05:30",
+      "publishers": [
+        "The Bengaluru Live"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-b0acd7cca2",
+      "title": "Bengaluru Gets Online EDRC, ETDR Exchange; Shivakumar To Launch It Today",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaE9EcjhUXzJmZ3I2bWotanF6SmV6TEFvT3k2SFg2OW1DTllOcTY4R3J1azdSMFBhdnh4bDh3TldCeS1UYndaMGJHTkxXOTdJWWpNLWVldFlVWW1nc2MyeHB5SjBpb1VJRm5KQ3Jfd2xZdFZXN3JQUVZkdXhWbUJ3R1JfdzVELTZzMkNfU2JzMW4?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T09:30:00+05:30",
+      "publishers": [
+        "The Economic Times"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-61d5bc946a",
+      "title": "BDA’s big Bengaluru makeover: Business corridor, 300-metre Skydeck, sports city in pipeline",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcGdyU1NZM1Fqc0dyUlJCek1GV1h2bXdnZTlsaWdCUFN1aTdxV1NIWHhZUDljZWhwUmhIY1VqTDFndzd2T05XMFRsek5TZjNTRE5GU2ZSQ3RSQ3E0ZGdJa2ZId0N5NkozUGhKQ0s3ZDlKYTUyLURFRGQxeTF2MnlUSlFzOU0taWhnYm1qRjZVdm5DZXlkaWJ4SndMWjdTSHZIeGNCdEd2Zi1hT0NhYlA0czZtUXdqaTNGWXoxRkM4Ykc3blk0T0l1dUt0bDR1Sk81enRtOXRkLW4zaUtsQjF3XzJYbEJHRUxQbTBMWdIB7AFBVV95cUxNcGdyU1NZM1Fqc0dyUlJCek1GV1h2bXdnZTlsaWdCUFN1aTdxV1NIWHhZUDljZWhwUmhIY1VqTDFndzd2T05XMFRsek5TZjNTRE5GU2ZSQ3RSQ3E0ZGdJa2ZId0N5NkozUGhKQ0s3ZDlKYTUyLURFRGQxeTF2MnlUSlFzOU0taWhnYm1qRjZVdm5DZXlkaWJ4SndMWjdTSHZIeGNCdEd2Zi1hT0NhYlA0czZtUXdqaTNGWXoxRkM4Ykc3blk0T0l1dUt0bDR1Sk81enRtOXRkLW4zaUtsQjF3XzJYbEJHRUxQbTBMWQ?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-27T17:16:06+05:30",
+      "publishers": [
+        "Vartha Bharati"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-eca08fc1ac",
+      "title": "CM Shivakumar launches online exchange platform for DRC, TDR certificates under GBA limits",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTmFKSGNUV01NT1ptaFVkU3p2SUgyeW4tMFhjeWxiTlB2TlVuMmxoRVhFRWNuVzczSmF4S2hfdUl5aFFIOEJUMVgxYjZRSHV5ZkFUWlpOaW9INnRRelhiSGdlVGJZZzBqZkZEYWNKRXhwX3YwbGQ3cHhNUHRZWHlHZTVMQjVhdkVWMHFmVGROMlVsZFNkSXJDdjU2T2h4SEhEYlN0OHNYQW44a0RBTzJLanVtTHpxT2JJTGNnOExudVZQQnZsR0hHTHMxM29qdEE2c2JOb19zUdIB3AFBVV95cUxQWGgwSWVZMDRPeUQ5SW1LU0Y0T3pmSS1kd05vaHBkYTdrc3pXMVNod0o0dlJZUDh5MHhwNk1zazVzUGpaazlQTHoyLUdfckVPUXdEUG1xRW9HV1pyUVdfTjJFUlRicTVaajJfUV9jRFlIRzdHa1Roa1c1MXctWDh3UUp1NHFNcGhhMUVtVzYza0plaTJDVWo4RW5OU0k4T0FrN2RFR2czWGJ3cGdiOWJMX2QtaFBlclpSbS1HZ0g2Z3dUbXNLUkZOTXBPaC1CZy1uWTQ0aUZiVG1JNDl5?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T06:00:00+05:30",
+      "publishers": [
+        "Bangalore Mirror"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-74fd833799",
+      "title": "BM Simply Put: Land rights go digital",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMlJTUlFjZHNtMmxDaFA2LXZDbUxrdkhmWmI3RC1VbG9jUTZVZWVDalRpSnNsWEQwc2NoT2x2TFhadms2SzZiR0c2NFVxNC1rcUwzWkdyN1pZN3FlZENsLWxCdW9hVTV2eXlraUZfZEprT0doLVdWenI4NjRteWZ0TXNDRzJVaGFJMVNuWkZtVHNfcHF3MHh1TWRTX2ctbTdIV0c3MVhCdERldXk1d1BKSzVsanBOa0R1Q1HSAb8BQVVfeXFMUFRZaVNlcmhjS0Y0ZjgzMTE5ancyYVd5QlhMU0pJeV9kLVdudHNnSE93UEhGRXltUUI0eGhUMmhoM3JZUEUtSG5vS28xc0gwdVhvRVlLUE1aTUhSZGhFdUE3N0VzSEQ2LU5mX3hiRE1ldXJPQno0WGtHM1lEWWpWd2prSnV4N05rNHNZMlFBTWtkQ2xkeWVoRjhtVERYUEN6QzhSQ0RNbXFOYkFEWjRuSWRSMWZOR0NudXBDa0pUWlU?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T00:00:00+05:30",
+      "publishers": [
+        "PropNewsTime"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-24f1691b07",
+      "title": "Bengaluru e-Khata holders can now correct most property details online without official approval",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPX0ZhX0pocnItdUZqbTg4bC1sY3pxR2R0dG9YZHc3SmVWb1VURkFCR1ZabU01amxMSWItTXdINUNOdHF6MC1JVWJMUDlnTlUxbXFyYU9qaXA4QlEzT1JSck4xZzVpVmxxbjIxY1ZYZWJSelcxUWVIMUs3UXFxUVBvQnA1UzhNTm5iTlVOSm4zdjNRWnhOZ3ZhbG5QZVpaTTNzRlFOWkF5azlQdFNQVXVLZ1RZM0V6UE01bUwybEVyRUtSRG9KTFNIcXB4cTBhUVY0bVBFYlNidUVqZFNzcC1YazJ3?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T15:43:21+05:30",
+      "publishers": [
+        "The Bengaluru Live"
+      ],
+      "regions": [
+        "north"
+      ],
+      "stale_flags": [],
+      "story_id": "S-ddafe5ed76",
+      "title": "Jakkur Double Road To Be Developed To 30 Metres Width; GBA Chief Commissioner Orders Junction Works",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY2p1aHJLSGNBckcwVWFsUjJKczBBQnh6dHZpTFAyOXoyNVJnNjA1c2ZEZGJhaDdhUG9sMjZkd1hWbnN3V1lsOHVFRy0weHo1SFdEUzUtN0I3b3BGZk1qVkd0RkVzZWwtbnFYekI3c0gwZTZHbHUyUy1NVVExUF9xcFVZblJBMVFuVDJBazZ5Z3BvQQ?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T19:52:40+05:30",
+      "publishers": [
+        "The Bengaluru Live"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-ce6469cf3f",
+      "title": "KPCC Appoints Block Congress Presidents In 25 Districts; Bengaluru City Heads Retained Ahead Of GBA Polls",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR3VNWWVGWWZkUVJuSWJhQzlZYmgyU2ZrS01kbGJMZHJwZmxJamNKdTdHQjlvMkl4WVBwR0lranh5azVGYU8teWo5LWdxWVhzaUJvdjlzSVFIQVVyYXZEYkJlMXRxYmR5aXEyQkUxMkFJN3h0S2ROS243LVR2LUIyYTBaODhCNFdIZk9hczBIdXRDOEZRSEJ3bGg4cE5vVVc1b3RMcg?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-27T13:29:41+05:30",
+      "publishers": [
+        "The Economic Times"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-ff71a9f084",
+      "title": "Bengaluru Property Market: CM Shivakumar opens online exchange to buy/sell development rights",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPY1RaMkZ4S2pCTUJNTDN3THJWUDcyeE1tbzV5ekZ2T1MtTjlZWXIwbjJyTVdwbVpyQ0FEM0txM0dnbXhpNG1XRjMyZGJTa1Q4dnFybURRUjl1OTFsT2JkV1R0Y0VCckR6cnlrQzlKMldtSEQ2dF9TTnJfUmkzaVU0dExVNWdqVkxiRVc0QlVFM1hVY3ZVRDduM1pEZ214QUlJVGt1WGJudndtMkx2NlJEVVo5Wk9Nb2tHNzZyQlJjbTd2NlZ3RzNQS3R5WTQzTGszTldVVmY5cWp5V3RjUHFj0gHkAUFVX3lxTFBNZjdvT3VnSTB4YnA5M3MzN2dVWE1FZ1ZQUE1hY0RUdVRmWTJEN0UzVEhxZnpmRFhIa0Y3Z2huV1RXVnZEcnpmb3Jxa09tSS1mSXJ1RENnM2gxaTdmaHF6cktyQzk1WFdWUzAzOFNfYy1DNXFSeEFkY0hINXFBbmNLc2dZbGlrUXJ0djVwZ2NUUXpCazBhSGEza3I2TVAycXlNcW4yOUNCdzJNQ2xCak5YZDdSenJic2xtSWFycEhRcjVabFZMNlM3SGtVYXNkTVBNYXhkV1pDR3NlWUMwblZxdVJOeQ?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-27T21:02:18+05:30",
+      "publishers": [
+        "India Today"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-68fac53488",
+      "title": "Karnataka launches India's first online TDR exchange for transparent land deals",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOVVZc3laNEN3eHNHdHhHckVVVWFWQ3QyMzd0aWZ3eWEta2NubGpxUE1BelhIX3MxdXJhNHp1MlhtaFlGTEp5WGJ0a29aZ0lzUnBYRzZHc2p0akNMazN6dDUtUlRwY2VtSEs0OTZPWEJwend4d2hFR1dHYWxvbktXWHo3dEJ2cGttYWxqQnBKaEdCWGh2UmxNdGdQdFNsR1lja0E5bjlhSHdpZ0EzbUIwbmtKLXg0SmlHN01OYlFWS1J1dlMxbnEtWjJCbFk0S2plV1HSAdIBQVVfeXFMUDlVWXN5WjRDd3hzR3R4R3JFVVVhVkN0MjM3dGlmd3lhLWtjbmxqcVBNQXpYSF9zMXVyYTR6dTJYbWhZRkxKeVhidGtvWmdJc1JwWEc2R3NqdGpDTGszenQ1LVJUcGNlbUhLNDk2T1hCcHp3eHdoRUdXR2Fsb25LV1h6N3RCdnBrbWFsakJwSmhHQlhodlJsTXRnUHRTbEdZY2tBOW45YUh3aWdBM21CMG5rSi14NEppRzdNTmJRVktSdXZTMW5xLVoyQmxZNEtqZVdR?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T15:25:42+05:30",
+      "publishers": [
+        "LiveLawBiz"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-c8745b4cf0",
+      "title": "LiveLawBiz RERA Weekly Digest: December 21 - December 27, 2026",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONWVPRFpDZEtia3dCejhwUHJUQnIyQlQ5ZDdDUnI2bjBnR0w5MF9Pdm9NSDYtdElEY1JsNXNhU2w5TXlKcWwxd2R5bmw3ZTlOU3Z1dVRhZHRJWnM2Q0JLNkRvQTVtenFWT1lJajUteUk0aERxNUxMWUZvNlJXbS1yR1cyOTVESWI0WThOYWhrajlUaG13UUg1MlgtS2lkUdIBowFBVV95cUxNU1hZUWV3emZfTEVPdmVPZW5xTFBINzZjOEtYZUF0ZW5lVGhuc1hTR2x2YkI0LWV5Ymw4QjNxcG1MM3BmYkZTNC14VzNBRjV6WU9vdy10ZDVoM1Y2bkZ5Y0NxX3EzQlA4bnBlM2tyZTBxOFJ4TENPd1A2aHVHQllCeHBQVG9ieVM3c0RoQTQ3OXdpTm5GSURPMjZrSGQ3WmJVY01n?oc=5"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-27T00:40:00+05:30",
+      "publishers": [
+        "The Times of India"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-47adcca774",
+      "title": "Karanth Layout STPs miss deadline, Bangalore Development Authority extends it to Aug 2027",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQeG5RYVI4aUlDQWsxYWJXbkZ6ZHh1dzl5dm1PWXRNQkFLOHRybXZ4QWF1SnVoeDU3dG9nQTdCcnZHSXhJaWJPLU5JWk5OTmV1TGo4ZE55M1g5ejAxbXE2YlJKek1ZaU1WelRVM1BQQmJEVmVXUGlDVlJnN0R3bXlXUUtsLVpHbFM4Tlp3MENpLUNBUE5UdWNyM1gxVmRpaW1pbjVSYWdlU2tlSlo3VEIySjZ5c2h5VVhNQXUxMkNQT3IwbkMzcUhVYTBJZ0F5Sk5RSGV0a0pJTkxsUnVHRnpvSC14bFBUaVlrSlczMVBBcnU0dVJQdTVWTNIB_gFBVV95cUxORFRJMzhEZzBVQnpmOENRVDNJVjZjRk9lRmNYZVVMNThhV0YwRGVpYVdJNmlVMi1qY1JXbFRIOE15dFBNQ2hBWXcyb0trcVRXYzk1dl9GOEdvMXBzOTFXek1wZnlPZUpfVmtwS3l3MnNuTHZMZXdFOGthcTcyMklISzBGYzBlS3VYSG5xdF9pQW9XMVNXNlktUU5ZLVpYU2VzTkJVc0V3TkI5N3M2VkJpQWI2N2V5QXJvenh0ZXdlM2k0X1JEVzZYWFNoVG9Hd2V1QlNJU2FZTFc2UlhUQmJHeEh4dTRjc3hWdzY4akxFTkVlTnp6VVllQzI0dWZaQQ?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T07:46:14+05:30",
+      "publishers": [
+        "NYOOOZ"
+      ],
+      "regions": [
+        "north"
+      ],
+      "stale_flags": [],
+      "story_id": "S-1e054bf378",
+      "title": "BDA plants 11,280 saplings as Hebbal tunnel tree decision remains pending",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWjBfN3p4Tm5xUERXV3NpVWdWX3FIb1prczJGdWwzRFJkMHFDZGc5elhDdWppMnF4Zk9tMGUwM3VHMXotZGphX19ZQ2NDQ3BxY09RQUVscDhLV2gwamNyR2F0TXU5V09fVUFJdU9qUWdxODVYM0c0UVFINjN3czJVYlhEV3FTZnpoSUVEc1o1NE5zb1FxWm1GWWo4RFdmcTZIUUE?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T08:51:20+05:30",
+      "publishers": [
+        "ET Realty"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-b03944c6b8",
+      "title": "Karnataka CM launches online transferable development rights' exchange platform",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxON0huREFmemlLeEFuYTlIZjZMeFRWbDQxSjE4N0dBZzZtZkVEMmJSQlZiLWJJX0tyLXptTzZmcHJ6VzhvU01hTFp4UHkyX1pCWk9wRXVMd3J2YzhJQ0JuemEyRHFLTlhWVEJXMzV3UXMwdy1TSGNHNW5zendmOWNtUnkwRThmWUxIeGtyOGFBUUtBencwLVNhOUo4ZFZaRUtNTEtDX0dNN0Y1ekZ3SmVhUDdGeGdfUzNCN2pPVXJ5R2hUWkJ3X3REbDc2RFJpbkJhWUpBNkZ6aTBHNFRvMUk5MVFHTzREYWvSAecBQVVfeXFMTjdIbkRBZnppS3hBbmE5SGY2THhUVmw0MUoxODdHQWc2bWZFRDJiUkJWYi1iSV9Lci16bU82ZnByelc4b1NNYUxaeFB5Ml9aQlpPcEV1THdydmM4SUNCbnphMkRxS05YVlRCVzM1d1FzMHctU0hjRzVuc3p3ZjljbVJ5MEU4ZllMSHhrcjhhQVFLQXp3MC1TYTlKOGRWWkVLTUxLQ19HTTdGNXpGd0plYVA3RnhnX1MzQjdqT1VyeUdoVFpCd190RGw3NkRSaW5CYVlKQTZGemkwRzRUbzFJOTFRR080RGFr?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-27T13:41:13+05:30",
+      "publishers": [
+        "The Bengaluru Live"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-3c945cc80c",
+      "title": "TDR Is Like a Property Certificate, Says Shivakumar; e-TDR Exchange to Be Extended to BMRDA Areas",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZWQzd0tsa2JXVTZZUndtektfOFBuYlFyckgyUjVSRjBfTDEzMHBRbVZvdjkzTjE5THV6ZlBrRDljWnQ4ZnRJM0JWZmo3MHJteklzTmNBbmduNzNtYU5CSFBmM2ZITmJHSkZLQnVnZW1NaVBTNXByMTM4YWduWTF6VGZYVHpUV3lWS3hjbjJKUkhyODJjbGVINnhzRXlMblk?oc=5"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-27T00:00:00+05:30",
+      "publishers": [
+        "PropNewsTime"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-aa3c23442d",
+      "title": "NHAI begins trial operations of second Khambatki tunnel on Pune–Satara highway",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUE5UOXozRkZaYm4xRXJjOVZhLXNzZ2Jrcjh0ankzem1xWGJsLU45RFhtdXZyZWktZGVFQzhiSXZabXYxb3A5bWxZYUJZMU81Q1pNM0xrajBSSXI2R3FfeUd6ZkZOd2UySlYyLUlmZ0VkeXJPUjFNcllOUlByTXJwaUQtb0Uzak5RZXpqU2E4V204cVg2UnFTLVRFbmJFNXlfSjBLLXBzWEdMUDd2WmJmTzVRZDN3WmJVLTQ3RmJFRmVCb0RJZ0EtOXVB?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T03:06:00+05:30",
+      "publishers": [
+        "The Times of India"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-bb9615d481",
+      "title": "SUV catches fire inside tunnel on Kiratpur-Manali highway",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNY2c0VENhY1ZzazYtODRnWkhIVWpiSE4xOXVxdmg1VTZ1NEtYOXJpcHI5Zm5tNllYRUFNMGN4c1dxd3kwZ2FuUFBfTWl4OGhOOG9IU3RBVDJYVHRkYzJoTTdxRk9oeHRuN19QTDEtWC1jbGtWeXFvZWJ5ME5GeE9sQ0xQREx2cW05ai10V1BGMVJldzBPSElFOWgxVFJTNFJJRV8zMWhnZ0d5QWRjdndWWTdya1R1eDhBdG50cEVLOFMwMVZJNllmNnhCT05iSFo10gHWAUFVX3lxTFBuWi1UTFJMVzIzUXo2cG5OMjk1ZjZMbExEME9HNDA5cHB4QmFaNVpnX2hDYkJuVF9Lc3hfTFZhR3dvQ2FSTklwRFNRWWVFbHVWUm9ZTlNfeWZMUGlqb2NkUUhHd2U4TWdPTjNSUV9KNmU2bmFDR2lXNkYyemFHZzBXT0s1UFYyVmVLVzdNcVRiWktKbFdLRjR4Yjd5bjlSbWpuQk9YNHZVaXNJUGNPa1pFTXdfMEFYRkRGd3duODhfb2VsbnppX3ltdVVyYjZKRWdNY0RxUFE?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-27T10:36:00+05:30",
+      "publishers": [
+        "The Times of India"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-066ae550b9",
+      "title": "2 dead, 63 rescued as avalanches hit vehicles in Ladakh; calls grow to open Zojila tunnel",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQT1pkSjlMRm9aTzd0a2J5SnpXNDdEUFRHVzRUX0RDRU16cXJsZEg1UE1TWWJWNXVESXJ1T2stYldaTXZPdkkzcmJMWGxVZk93YmNLckFVMFZOcnZjU1FMSTZsWDlqeWswUjBPVjl6ZWQwZEZQVUJ6Y0ZTaDNBYVpqZzFOazlITGlaY1NmelVIcXVndDRaS1paOUk3MnotM181TWxoc28tNkdLT090YmJYMk5wWmNsVkVSdWI5dnVuYXBwd3o1OEExeVR6cGFOUWdkUDVSelc4TVhaMHNNaU9aVEYwWmktSWpTaFlkNkJac2s5WFRCVHfSAfsBQVVfeXFMTU1Wa2tPcGJGNnRMczU1Q0NRcThPMzV1Z2pnWDFWVE1kdkhpdUR0ckJwNlBVb3AzbkNNbTNuZHY5OE1keEhna21EX25TNlFkcUFmUlNIYlJYZFl4Uk04enBsOERzcWZRZjhVc0U0dDFQSkJFUHR0SktwZG1MMkhCVU4wVVJCck5lT3lZOVRkTUxMdDJPaExZNUtSNmlzYjJUTS1ENmZ6UlU2WlNaRWQtUllkcjNvS3VWY1pGR2xteGh1YnBRcGNic0xzOVJiQmRrSU8wSHN6SUdYM2swVEV2NDJtSkRNNjg2bGhqcEp0V2RzekpsdzZoOTRjY0k?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T19:41:54+05:30",
+      "publishers": [
+        "IBTimes India"
+      ],
+      "regions": [
+        "north"
+      ],
+      "stale_flags": [],
+      "story_id": "S-b9775820ab",
+      "title": "Bengaluru airport is growing in two places: on the ground and in the sky",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX090Yk9ReVZfRVpacm45a3ZVRlctZFNtQy1BbGNQWXVnRFpLalRyRTY1eGh3S2xJVDZzZ1FyaFhSc2ZUemtWbE9mTFE5c0tGbnhYVjFINW1xbWVTbGl3ZWdvUHFZS1lXTEJobS13RmtOT2NkOXJrRnZaQWF1N3JUT0pBYkI2SVE?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T19:49:13+05:30",
+      "publishers": [
+        "CNBC TV18"
+      ],
+      "regions": [
+        "north"
+      ],
+      "stale_flags": [],
+      "story_id": "S-22a94c2d0d",
+      "title": "Bengaluru airport bets on ₹18,000-crore expansion as second airport plan gathers pace",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbnVjTVJ3TnE4UnUxYk1TOFBMVmVFUy1jYzF1djhVcjk5RDJ0NWdVd0tvbHBWYzJ2QVNXQzJJWU5zd2lYbFRHWkItT09HaDRFcF9yTGo3dEp0b3lZLWFyeHoyMnFleEFZMDlzV3BEVFpoRkxmb3l2aWJ6cFNhclMteUxPU1doczZCMW16SEVqRV8xYnJEVzRPUlIzQnBQMHJxOTljSFF2eVlYaC1QTGJNWWRuSlhjb2RkZHpnX0doM21PQnfSAcMBQVVfeXFMUG51Y01Sd05xOFJ1MWJNUzhQTFZlRVMtY2MxdXY4VXI5OUQydDVnVXdLb2xwVmMydkFTV0MySVlOc3dpWGxUR1pCLU9PR2g0RXBfckxqN3RKdG95WS1hcnh6MjJxZXhBWTA5c1dwRFRaaEZMZm95dmlienBTYXJTLXlMT1NXaHM2QjFtekhFakVfMWJyRFc0T1JSM0JwUDBycTk5Y0hRdnlZWGgtUExiTVlkbkpYY29kZGR6Z19HaDNtT0J3?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T14:27:12+05:30",
+      "publishers": [
+        "Moneycontrol.com"
+      ],
+      "regions": [
+        "north"
+      ],
+      "stale_flags": [],
+      "story_id": "S-1403e0355b",
+      "title": "MC Interview: Bengaluru airport bets on cargo growth amid passenger traffic slowdown, says BIAL COO",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQb3BYTFhEeWk0MkVVLURoWm1hQk92QTJIVVFSQjBDa2h5Yml6N0JLeWNrWmtqcjNaWkNJWnVFRzZjY0NNMnFBbktQT2lLVHFJb004WW9iaWtxTFJyNFZuVUJueHRwWTU3R2QzeW5lQk9oX2NMWjZSQS1DSU8xOFM0LWNRWUxqcmlZTTZTek8wek80VUUyNVhRQ2RmRmhSRTdfZjcwOU85bjFwYkdmV3FBUWVpQy0wUXBPRmZxTWtjWmh0dmRPNjRXWFdvSU5KeHo4YkJWam8xTEdlYloyUlNVaXByMEg4UlZ3Z2fSAe8BQVVfeXFMTnpKcjVUTURPWVhHMGhrX3ZZZm41NE1VRVZGal96cTkxM3hGYVVicVJldXBBcl9HNV9JaGZvb3Z5N0c1UVMxM1g3LWlnbmJRbFE4bWR4Mm9HS0JrWEh1S0JiVnhDNXowbTZmQmJUT1dtRktETjhFaWZGSXJnelZBRFJSZm5pZV9LS0ZNNGc4Yk5PVGUwcC1NUVp3ZG9ydXFJc3l0Wjl2dkxKRG1taGxUQXExczVNQmU2clNJSmhwSjg2NmhTUkx6bEoycG95LTlYUEtTT1VPc2JETkVjS2lRRHc2endJU25iVVBwOS1rZE0?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T16:42:09+05:30",
+      "publishers": [
+        "The Bengaluru Live"
+      ],
+      "regions": [
+        "north"
+      ],
+      "stale_flags": [],
+      "story_id": "S-d2ceb40bce",
+      "title": "Bengaluru Airport: Customs Seizes ₹9.27 Crore Hydroponic Ganja From Two Bangkok Arrivals",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaXR1MnhsbVROd0IwcVRxd0kxMXFCS3dzMDFCenVtSl9VcmhPSU1FbElFT1huZURHSjBnQ09LYlhRRHUzNmRXMnZvTmJfV2VKQkc1dWN5RmV5VjZRdUtOZnVKYzhQM056OUNYWTBFN2VzeTc5MWtjNnV4aGhpdmlJaW9IR0VjX0o4b3NISU9BT1JlZUVYd0pDY1ROLVJKMEhLSEhqazFwS3dwZw?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T21:11:00+05:30",
+      "publishers": [
+        "The Times of India"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-1b5d310abe",
+      "title": "Visibility drops to near zero at Bhubaneswar airport, 10 flights disrupted",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOX1hpcEJtdWkxTXhYX2xaTHBaT25tUkllVnlLUnNRb0ptNjlheDlBR1ZDcnhuVkRLcnRjLThfZjc0anZRMTI0anpCNjlmRXZ5Yk9ZdTY3bWEzTzJQSV9sQzl0YjZaZG4zS0dhSk9YTXM4Ri13UE1UMjAzcnNiUUF2UEk3ZnRBRm5ITy1pdlNwbnJIUDV5UVJ6ejFxT3JMdWQ3Z3VUeXBvenB3UjFvTGQwcnZNX2NiVGI5d3dXTkNoV1BpaF9mRnFDOUk1VkZkVXM3Q3FucExpSjlqa2I2RWlCR19mU0FHNU3SAewBQVVfeXFMT1N3QThfRkxwNTdpVC1xN0R3RWo5NDdWRzg4SkhiaW5TS3JZUTVtcVR4ZGx6cm4wekUyYnQzeHhRVzdiOVJ6RDQtelM0dHZ1RWtlV3hoLTh4SUtPQmQ1NEhYb1BxUXVGbDcxMkZMb3NlR3hUTGY3UUlxd1oxdDhlMkpicHMtT0dTcmppdk1RbHBpbVNrN1ZJbkVKMDMyRnFrU3dyb0NQNVpJanc1RGRlNHpibEZmcENlVlZnT1NheUs3WkFQUzYzVjdlQlBqcC1rTmYzaFozQ0tmWlpYVnFtZWJZT1BvZ2dWWFZlZmY?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-27T10:02:15+05:30",
+      "publishers": [
+        "Aviation Jeta"
+      ],
+      "regions": [
+        "north"
+      ],
+      "stale_flags": [],
+      "story_id": "S-b783fbc6f4",
+      "title": "Bengaluru Airport News: KIA to Add 1 Crore Capacity at T1, Targets 8 Crore Flyers by 2030",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONGRpYjBSWGgwd3FPRXVzNjZraHlUd3dPMFdMLTNiRGdDWkhZZFZmNHF0QnZPeGk4RldoZ0VURnlibGJXZ1hyLXd1M0FqdmhrTGc4Um94SFg1bVZsakVLNFlabV9od0VMVDZ0RFJRbXVVamF4dzhOblRnTldqM3A4aEM2WjZHZWN2eUk5Ti04aDNENnZXYV81QU5lMkxHbXUyT0MzNW1ja2EyTlRJREppTVZqbw?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-27T10:01:49+05:30",
+      "publishers": [
+        "Swarajya"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-4699ea9cb7",
+      "title": "Srinagar Airport Grounds 40 Flights For Second Straight Day As IMD Warns Of More Heavy Snowfall Until 27 December",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTUd4SkdOMmVPRVVpemliRzkySldyUVB5d3dCUnAwdUhXeW54V04td3I0QXRDWm1PVmN5QXF1WE9WUGtEOExQTmE3WkVyN0FUTnpMcm5VbVpRTnlnWWJjQmNpTmhCSVZlTG9rZUtDdWh6QWZyNFN2M0xSTUF0UmtJOXUzc2h5ZXlCZ2FmMDdvR1BZQVRKaDhaUVlfUlhPaUZQaGgyckhwMERrQ0NwQ1lVbVAwblgyQkpPeHJ3d0k0bVU1ZjZmNkVmbzRHaDN3cWswbmd3M1hucTVBaFlzV1BEbWhn0gHyAUFVX3lxTFBkWElidHJ4MFYxY2RCZTZIUXVxTUhXX1ZxTnlmQk5ZdTZRa0VINmpSSDRCZzlvNWJKNXY4bHNuVi1ra1dYdWlwSFdsSXdXMnZpcEpqdk1XOEtsNmNXdGdzREZvS3hmS2s3LVVXV2VjamloY0NCa1FZaGlzMC0yS1p6aFdLV2RxX0kyTkswWk9LQVZ1QmxJWE1OY1htQzlsV1ZwR1dGLTZyaHBfSzRiV3ctdlpvNDJ2ZnhKcS15N3lMdnRjYjFBZEt1d1dmWjlNWVlpOTcwRk9sREhPUXM0dnJkaVZ0NEJZbV80OU1pM0lYdWtB?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-27T01:19:56+05:30",
+      "publishers": [
+        "The Hans India"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-8933746842",
+      "title": "All flights suspended at Srinagar airport for 2nd consecutive day",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWWNzZTd3Y2RIbjVQbmZIeW53QUV6b3M1dDl3U0ZBTFFFRUdpUHBqeDBXdTI0cVJpSmtuQjZXbmR3dk9ub2MzcDBVaElIa19wcDlieThPdEM1VFBzdW9TdDhWVmpYRjQ5LWg2NFV6eTVpdjRJSk1HOE8yVWk4SklXMXZXb1pTN2l6NW5FVFh5WnYxLTBKYnF1OEQtemRZNkx6clB1NDZQa2UtbHhUUjBYcWN3akNCeEpiMF9mSEx2OUNPUdIBxwFBVV95cUxPQXlpb2Y5SF9qVXBiWjNLa3BPNF9WeVJyekR3U2h2eml5dnU2YzRXZXpTd2NlZVg1Q0lZbW85N29qTHV2RzZJZWVHZmZKdnpUREk0cVBoQ1ZucnYwT29MUGVmQVVSWHFIMDJ0NWVGQnZLTk5hb2lJbGlrR0RqZFJ3bVIwQ3VyLURITXBobms2WlZHR0t5U1phck5FSkpNbkcwYVdLTTdOeG1LR3dJNUR1eGhTRTJVUUwzNnplcC0yOVVxNEhPaHZj?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T13:39:23+05:30",
+      "publishers": [
+        "Free Press Journal"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-ed314f1e67",
+      "title": "Indore Airport Flight Cancellation: 4 IndiGo Flights Between Jaipur-Indore-Nagpur Cancelled Due To Engine",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOcGFndkE2amFOcGdGLVpRTndzRVNjZ3lVSzRhWnRHdHlHSHd2ZjdrMUhXb0dtRlg4MDdCNG5oZnlUZXA5M0sxTkd2YnhwWjNtc1JpUGRaVlFHZzJmQTgxLU9iaXRvbG41RlFPQktoWjRoVnE3bEMzVUlzazdJSDF1RlN4X1N2YnVEUUt5SEdIWGMzV1I2cEN4THlVRjhZU182bk5FaXEySEl5bk03NnRFWV85SjlEdldqNkVfVjZQSTZyNTBQX2l2dEVHSGZpWWtTQThFWjlCWVN3Smd1aE9XTW0td0hKSG9BUE9MNE0xTDJzR0JENjN2UWZ5eEF2dFhTd3E3WGwxaElNQ0VOVGZrSWxXaVFiekkta3NwcHhlMmxQRnJfdHNqN3FnZ9IBsAJBVV95cUxOLVlFYWk3b1JHcHlNaUpwRVFTR1lyU0RqTmJqSmpMbWItbEQtWXk0N2dvY1FSQXdRVnZCX0RyV25WLTYwQTE5WVRjQk96N2tTdzZYeFZFVXU4UmV5Mm03ekZpWFJwU0FsQ3puWXFOTE82bnB6WTFZekprQUxodTN2clRMUjdQdV9vUTBOeTRmWGRJZXE5UGN6LXFtNlRiNndfU3h5eUxEZi1vRVhjeWdkS1dBSkdSVVA5bUVtajVBRHFYcHp1dkFBNHdJcUhBWWd5akZwUGg3R04xYVdqZ1NDbFJFNGZsMGJxeGF5ZW1uSTVqdGF1S0dYMnBoTUdldXRJOGQwMDFZMTJVREhuNUNPTGVxNlpERTVDOTVNMmJOOFpqTHV3NE5ndXNsckh6Ykth?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-27T16:11:07+05:30",
+      "publishers": [
+        "The Hawk"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-aa8b8645e3",
+      "title": "Odisha Governor Expresses Grief Over Fatal Road Accident on Mysuru–Bengaluru Highway",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY0JHNlVfTlYxeUwtRV9ycXBFWWdBanR6VTQ1OXlwR0hVUjVfTnVSaXVxb25rQjNfd09TbFJ6c0lVYW54cV9HbHZxa0FaMW5ZWjVQOHVYV3BCNGdHVkpWMWxOUWE4TzI5SWUxaDdudkI5SkN0eUhrS1p0SUJsY0tubURmWXEwU0ZHWjk2WVVmeHhCNHMzNzFYTV92aThUR3p3SFFCWFNSdzJnd3NYX3EtbVBXUDFLU0lydXZjSnUzSE1ObTBxdlY1VTQyNGxONXFXa2c?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T00:16:05+05:30",
+      "publishers": [
+        "The Hawk"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-04064b1e70",
+      "title": "Heroin seized by CISF at Imphal airport; two apprehended",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaTJUTTRSSVJhWnA0MVdnYzZVb0pMRjJIVFhvbXhNM0hYUTdoYkRSTGpScnJwWmRHZDhuenNWemp1ZlY1WjV2RWZkc3A2WHRTMTFGSkRDZklvTWd0MFdYdXQ2QTZvaUE0ZWx1TmxYUjUxcVFRSElhOEM0bURhZFNmQ3VTRHpKT1hDd282Tll3dS1UTndmMFNXRWhWLXlpYTg4WVZrbjZYbDllZw?oc=5"
+    },
+    {
+      "novelty": "repeat",
+      "published_at": "2026-12-28T13:28:00+05:30",
+      "publishers": [
+        "CNBC TV18"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-4e0db306a3",
+      "title": "Indo-MIM Ltd. Share Price Today - Indo-MIM Ltd. Stock Price Live NSE/BSE",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBtX01udFNzUnlFTEdTenI0eXdwZXhoN1BvUmpCOTFYRGtIczVaZnkzNThjZVFIR0ZMVGxLY3ZXSEM5RndKM09WNmlqWGlCY2N4QXo4ZnFhU3JkeXJQdDlrTnFfM3dCNFRCYzZMNF9nRG9kcDMxQnRhUXJKWQ?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T14:30:00+05:30",
+      "publishers": [
+        "ET Realty"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-c64ef45095",
+      "title": "Housing sales in top seven cities rise 1% in 2026; new launches increase 12%: Anarock",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxObXh1QTNjdEx4M25hcXN0eW5SV2UwNVdQamZSTEJZQzFTemVhZ0tTQ2dBSy1WUzhZUjJ3eXZ4REVkMUZMMDNpanZwc3N3bVZNN2hPMUIzdXFJM21DTTIydk85aGt1VkJYc3FUVkhERzBDTmlJYW1TOFplVHk3OTNnNnJEQnFxRVpqazFsOERCUC1hQ2xFeTQtZUxZNnQzaUFiWjVyT25WUVNmczBCLWJnelVHYWlfQzhtU3VneTBLcGFaa0tjYmZMZGIwVG1XSG9pQ0JNWHdPd25FWFlxYU9lN3V1eVM4T2FqWW1yMdIB7AFBVV95cUxObXh1QTNjdEx4M25hcXN0eW5SV2UwNVdQamZSTEJZQzFTemVhZ0tTQ2dBSy1WUzhZUjJ3eXZ4REVkMUZMMDNpanZwc3N3bVZNN2hPMUIzdXFJM21DTTIydk85aGt1VkJYc3FUVkhERzBDTmlJYW1TOFplVHk3OTNnNnJEQnFxRVpqazFsOERCUC1hQ2xFeTQtZUxZNnQzaUFiWjVyT25WUVNmczBCLWJnelVHYWlfQzhtU3VneTBLcGFaa0tjYmZMZGIwVG1XSG9pQ0JNWHdPd25FWFlxYU9lN3V1eVM4T2FqWW1yMQ?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-27T08:54:02+05:30",
+      "publishers": [
+        "Livemint"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-33aaa1df24",
+      "title": "Housing sales fall 8% across top 9 cities as affordability pressures weigh on buyers; Delhi-NCR sees sharpest decline",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNTURpdzVXWVM0NnNCNUJmdHBoNThlaFVxNGhmWHBTU09fZEtTZnlnblB6ZUtLMFIzUThvTVU5UXphbFhyalNCWmIySjFjOEZKM3FmWDJZbXpmTm9yenRtQmdxTHREYk91aFNzWmV1WklnNEdLZkFGc2h4Nndtc2FheldwbGhwbFRURld4LWM5RHUwUGpYdHJXbWJFQWsxR3lMQldXNmozRW9aQ1Q3OHE2Szkwc1NGeU5Zczdlc0NsSFVyZUdJNUo1dGRZOGN1YUp6WXlJRGdFV2MwRFVhSTlZZXNxRmYtbXNFdFJuaWw4SVlhb0hCTzhQRUxIazVpTHZDMlpPbWZoTUJQWHZfRkHSAZMCQVVfeXFMTUpUMUFoQmUzTkxYQnNQaDNjTE95Rmw4LUJJX25jY3FsZlVQeG02MmZjYzdacFJCNENPdXllMnUzRlBiX21XTkxwamluWUZUQVY4ODRFS1FfcThFUVJNUHJUMXpkX2c5ZHR4RDVBdERDYW1yUlB2d2ZEZnpVUWxnNnlHc1ZUeG9saURnZGU0QW91aDAzNE5jdzFiRmkzRjZFSndEY0ZWb29oYTlqX0hGSkp4X0xpRWRCSXFsVlZsa1prTGdJN09XVGlRekVtUGJHRHdaYkZrSFVnaTZORUpaYUVJVmpUTVl6SExQSU9fNExLTDdXOE5QVG13MGRCTkxxVHE1VVpkMFR3Mmc0QVRyVGFQdG8?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T15:15:00+05:30",
+      "publishers": [
+        "NDTV Profit"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-8f59dd9a21",
+      "title": "Indian Housing Market Sees Rs 6.13 Lakh Crore Sales In 2026, Mumbai Metropolitan Region Leads With 1.27 Lakh Units",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZVVGSUVWZVFyd0w2N2ZVMGRHT2tjcjYxR1MtaFhqVGxQTUlKal9yMjhqVy1mZDJNRUtINVJsdVNqUjJOVEVTYll5aTd5NXYyRTdvUy1Ed1A4R2k0b0hCeVFnRlRPa3NOOW1EaHBPZ0dOeE5iQW9EQ3FtemZxNXJkZWoxLVdwMWM0aFVhbDBQdU53WS1MX2t5a3VYUUxYRzNHNU1aOEZPTUR1YUpwZFA3TXZ0YktTamRxbkJ0QUNqOTBVQ0RDcVVxUmtsYXFJVEYzVmptMnVYSV80TG1LaEg0SjU1N3VidFVPMkFKSGw5SdIB9wFBVV95cUxNOHBwLTZCQ2VabUFyWHhWNmMxYTZPWUsyNUxuSlpqbDdjenI2WUFsNk42TDlIRFRURU9TbVRoanVMejQ2a0lMY3lPZUx0WE5ST2d6aW13YTdIUC00UkhSaWdFU0RMMGVaY3lVdGItdFpiLW9DT0tkWklnSURlSXVlMHBMdGhjRkg2OFFpY1h5ZHZsaVpMb3FHbW9MR21ub1ZTX253TUxhWFBNVm0wcmhnZjVnWW1RTkl5UFBpekFUQVZPZW05UnVKSTNqWnVnb1BuYnh6RWE0TnJ2djZNN2oyaFJ3Tm4zLUlMRHU1VU12UTdsa1pzOXNR?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T12:43:42+05:30",
+      "publishers": [
+        "The Economic Times"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-223df1a261",
+      "title": "Housing sales flattens out in 2026 amid geopolitical tensions",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbFZqOFpNV3RJWklLRm5nRzBpMElSOXk3RnNuZ0VLRFJlenpmdVo1NEUwaUpRcFQ0TmE4WEtLb2N6Z21MNFl0MG51VUk5OFRxVkhzLXlRakI5a1Ayb3U2dWpXQWw5QjQxSGlnMHR3azZQdWN3STFUYkdNd0Fwamxwbjk3bTMyTFRCLV9mSmZ4aENhSDdlVGRvU0pBeXNxSldDY2pyMms1aEgxbk13dmdvMXpfdTBHU3pUcWlKSDByWXNYdW81TVBXRUJqaW43TmdpdGxCNVA0eXc4eDRvWlA2RFU1WHl5ZEZFRDd30gHwAUFVX3lxTE50NV9nZEdXVGxjckZGaDZrS0tnb3JxT3R1MlpmZXhwMHZNMGVDNWw4dmc4eGVCMklZZmhqS0toZG04QjE3S2lTYzBaSVRsTWl2UldUZEU1U2VNM2t2dzIyMnh3RzRVd1JJb0J6N2hNR3d3SV9ZTWRPQ3pucWszc2l1c0FLeUZaWXV4bDJ2Zlo5QkNzOC1rLUc4UmljWVNSOTU2SlEwT1NGM21fSVpQOUpPTG02cV9mQ1ZxMi1ld1k0MjY5TG10dmI1YTV2a3pUX2hjT2FMaXJhVHl3WVd0T1pYMmtiaE5Yd1N5T0hqNThPQw?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T15:02:08+05:30",
+      "publishers": [
+        "MediaBrief"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-025ded32be",
+      "title": "Anarock: Housing sales in top 7 cities rise 1% in 2026, new launches hit record high",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZW5wSTBqNU1TdmtKZERER2xERDVuNWZwbnl1eTFtbDIySDFyVFFLanFvV0ZxR1N5VjFIV3lMbnMwZFBWVnlVOFFib0NQb1VxaERkQzJBWGMtRHdNYXpxelcwR2ZFbDZQbjZKZXBvbE5XMTFlRlZQcGtUYVl2aDlCcWJZcko2OFJOS295U09nMHJQa1BxcExJM2Z6ZjljcVFiZllBZWtkeWo?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T12:43:15+05:30",
+      "publishers": [
+        "Hindustan Times"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-62ead18ec8",
+      "title": "Year-ender 2026: Housing sales rise 1%, prices climb 7% across top 7 cities in 2026; MMR leads sales, Delhi-NCR tops price growth: Anarock | Real Estate News",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNWGZlU1RLUGVKRWhoODZ1bFh0VWVhc3BzTHhGUTdKZTBlT2cwUW1NQUVyWHRvQUl5dWZTejBqODRxcVUtR3B2ZTlYcEJ3OHRVWWpjOC1sd2U5dExBM2FxcVpJb2xNM3B5YWllM09IRkxQR3pRZ19TWEpXMm1tU01OUzA5ZUMtekQ2WHdSQVhFQVc2bWxEUkd6VnJ6M3dyQnhuSEtHUmk2V2MzaEFNSXh2UElCYlB4eDIyTTViaGtueEJEcUhLcUxPR2xmZUhRQUh4WUlvTFRJekVMel8zalJHWG43dzBpLVRfU1ZhRmphcXo2S2kteVNDcXVzTzI0NnFDcVFyaGpSM0t0N3ZYSl9BaGh5SmVyUUtOeDVxcE9NTdIBpAJBVV95cUxQWF85MU1TVjVhSVN0VWswZDFVakpsWUJEZ2tNQzd6WmJPZENtT1hrYnd2T0JKam00WnYzWnZTaWtjcDRiVlI1Tm8zd2FIZTBFYTBLY215czFhY0k0SEY0aEh2ZXlvYzN4U3pQRnk5Qk1ycG5MYkh3dWtfcEVnZldVUGdYYjNQeTFfaUdBT2phcHVyOVBwcHBGWW5qS25HTFNUU1JKR0dmLVR5WlFkUTAzZ0ZITmVrVjdjT1NaQllmU3c3SWFrU19DaEtTT0c2amVJaFpvT0NsNGhRb2VKSElOVmhBWVNNWHBtal9TN1FaYW4xMml1bWpzc2M3bng3ZERERXJwRjdTTXFnOWlJNGlYUFFuNUJHYWVRVE5wVk9Fb3dzVXFI?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-29T02:12:55+05:30",
+      "publishers": [
+        "BW Businessworld"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-f1b204d6be",
+      "title": "Housing Sales Rise 1% In 2026, New Launches Hit Record High: Anarock",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZDRDcDJvV3paT09nQWpQRUU2RDJJbzhBZ1J6SkxxdW4wQmZxQmlVbEZzbEFYVEp6N2p0MG5UbzlHQjJaUHdVQXRvWnpOYWtDejd2RlJubWxLa0xnU1lDWDZEMzFSRUJmUXhoc2pvaUdKVVFocnlvRHZ0dDVSbHhEc2MwMGNOUTdzSkVSYnRnSl9ZNU5raWtXUkZVV3pzWFJKNkpMQ2xMbTY4WG00SXc?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T08:36:57+05:30",
+      "publishers": [
+        "Realty Plus Magazine"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-6fcffc7f11",
+      "title": "Housing Sales Decline 8% as New Supply Falls 16% Across Top 9 Cities",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZmFVU0tTXzZmX3dXMUJFTnpzU1Q0dzdIY1NzQmo0aF9jS2pEbjBTOEtXNkxDZjdBZmJ4Qm5rcEtoZmY1RGxEWW9zY3VJQ0t3aW9qcDlNbW1iWlFCcWNldldnbV96bE93dnA5TlZuZ3l3ZjlCVmhsclpmZG1CLURfNXhuaG8zRzlpa0hGeEFHZ2Y1cVlRZ1UtU2c5cXJBenVHU19BbHhBTDJ0ZHZmc19CRlZGMVM3SzZvSUE?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-26T16:18:21+05:30",
+      "publishers": [
+        "Rediff MoneyWiz"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-ea071606ed",
+      "title": "Housing Sales Drop 8% in Top 9 Cities, New Supply Falls 16%",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMmFneFN1eThFdFpMWWNMOEtTSUpEcERvelNObmwzdXY2U1RHY1A2S3JmOVFkZUJNUEJGYkRsbUM1NXVlUkE5cTJ2RW1qd3FHeFVWOUhTX25FbjM5dEZ6U1FPWlI3X21PeWFwN19pd3kyTS1RQW1TOUZtMWo0LWhTZmloY3RSNE5MUTE1RlJ5SHFXUWJ6LU9FNTc1SGpYVVpLN3hKTXpKTXhkdEt60gGyAUFVX3lxTE83ZEFIQTFlUE01ZmJ6ZG9mN3dJQjRycTRraGNxTWJPRGZMQWpsRTV2VWFsTndGS3NhLUhRVWlqejZLOU91UkY3ZHlfYm4xY2tSUmRoRFlIOWFPVzhHbW90RnNRY2ZFQm44V1lRSDZFLVV4Zm1uY2FJUU1COWJiVGNrUTRoYldIQVJmTER5R3dPSWNjb3RNMVJMLXY5OERNVFJUbXMzTUVQVmJXODY1WVN4ZUE?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-26T19:41:50+05:30",
+      "publishers": [
+        "Goa Chronicle"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-65b4cf9d45",
+      "title": "Housing sales fall 8 per cent to 1.03 lakh units across top nine cities in October-December: PropEquity",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxON0FQOHBBT0szTG9xNEdGYk1TVXhfRmY1a2ZyWGR5VGtjck5xTnVPZ3VfZHN5cHQwODdubURFbWZQQlQ0Y0dSbk9jVUxlQXdOQ0JTeTZfMTVwbUZONExxZmRrYTR6SXJVZV8xZXZnSGJ1OUY4RmtRaGN6QWFHa1RKOGpqWHdrMGdZTm9lcGlleW9GVHlBbThGdnYwVzBzR1RYX2dESE1UelVjRGpYSnk5ZG9BNHFrMVN5QjMtaDNYMC1Yb0QtanBj?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-26T16:40:03+05:30",
+      "publishers": [
+        "Business Standard"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-e0f5d1acdf",
+      "title": "Housing sales fall 8% to 103,000 units across 9 cities in Oct-Dec: Report",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSnk4MWQ4VWxmalV6bE5ycVlnbndZVjRhX2RhN01aNFpuY2hsTHVIOGFUN2d2Tkw5bV9zdzV4SndlYmF4VlpvajNlNmVVZ1hScFZxTnFWNVkzb0Y3UUhram0tZmdCY2kxMlhqbVh4TTNfM2MtNTlTSGZHblZDcDlrQl9oWk5UZ0hhN2RWVkEzWmpiOFkyN3pnRldMb1RvaXdZUzk5em9ZamFpc3VrUkJtdVZCb2RfZDVlMDg1aDBxYmg5V1d0OG01clFTLUgxNHh1elg0YlZB0gHbAUFVX3lxTE5OY19yQWtmcmNPd2lzQ3FFWGl1SWxBQ1lYcmk4SG10Z2lVTzZfc3JvOW5OM0VzRTVHS0owYkwxWmpuNDJUaldKZ0pwaUNhdnk5SWZxOGhlVUxwd1Fkc1pYbkxJMWRhQlBGQm5oUGlzaUZMTDU5UEdNY2YyeHpvMF9RNGNHSHpyZmltQVdtR255WWRXNlo5bUlzN0pORGZUcGhMbUoxMG5NNnlQSnZVV1Z2c2prSVE1eE1saFZaQ0VQdmkwMzRiNzR4VFlMcFVwZnZodjRkRnI0QkFoaw?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-26T17:43:38+05:30",
+      "publishers": [
+        "Moneycontrol.com"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-afaa7d5f15",
+      "title": "Housing sales across top 9 cities fall 8% to 1.03 lakh units in Q4 2026, new supply falls 16%: PropEquity",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOQjlQQTVqN3BEOWlIc0h6S2pTX20wYUNxYjQtYUhIb1g0X2lyNFJmRTkzM084NDRMNXhuRzJwSUhnMjdrdVAwM2Y4OG5MQzN0XzRRVTAzX3JrZ1lIV2xKRFB0X1ZpcHBqWUF1UEp4OUh2VUx2U0lOMnI3S1o4eEoxVXJLQ1lWM2otWVZEMFB1RVJTNTdtNU5NS0RwRzUtVWUwNmpxTm5QdG5MRHJfdXYySkNQMERSX0pjVjk0NnNqemJDbTFlUDdpX1ZuanFSZzdKcXcteTI5bC01TjdmX29wNUFvUkJDOGpQRUJUcUE2Z2JXb29aWjMyTnYyUVE2UmPSAYQCQVVfeXFMT3QwYjdDWl9PVWtMUHJ4SXZ4SUFSWEVDMGVwUE1QMUVWbjlMR0dId3J4OFhhVmoxallqbDYycnpQb0ZzbHpNVEdUVjBmcGRRYV9LNjc1ajE4Ti1zU2xGWm5mSkwxaWE3UEJ3V0tZMU9nWnp4YnEtVFFLNHRWT2dZWmdyUHA5WC0xY043ZmtLMk84bXdWdDhyLXVqbkdZOU9Sb1ZGU2RIbGpZdm90RkZPcHBoV0RhU0l5LUo1ZkxlUVFKbERCYi0zNG00dGJuNE95V2U4LV9fcUZ5WHlGUkZOb1dlNFd1bTNqZGJjY3ZDc0FrOUI2bkdlZW1vNk1RY2dYUmxtNGM?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T12:47:47+05:30",
+      "publishers": [
+        "News18"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-f3980af3af",
+      "title": "Housing Sales Rise 1% In 2026, New Launches Hit Record High; Delhi-NCR Property Prices Jump 12%: Anarock",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNbVd5Z2Z4TlFSTndZYVM3dEF3UFJUTERGT3ViVXRvemxMQ0JoZWpZSnplN25hSUFvNmFzbE1hQkd2NjNDX0dUZ3ZCOFhCVXdRS3hWdDA5N3BqNWpKc0s2RWNyNDRUS2NGREo1YmZtYndXNnZGMWlZQkFub2t5MWVxeGE5Q0dLLTRJamVYYnl6SnRPdlZaMmtOQnNzUmZGTENxMTNIb1dBNVBkNmRWOG9VNFhVUnp1OS1zcGVDMVFlVXBWS28zR3FKMnpscGhXdjJaa0JkYmEyVGZnZnpVSHlRa2djY252QTBLTXF6OHV0ZXJFQzE30gH6AUFVX3lxTE52X21wNndVbVBiLUt6TWN6clRUdTRWTE5QVk5aUFVybXp0LTJ5MzVqdXZNeWhuaEhSc09TeF9TX3MxdDJVaHExSVE4c1oxNzR2ZS1mQXpNcjA3RWw2cnZCMDJ6cUVaazlrb2FzdzhUMmlwUlhoNFVheXp6R0FXdzczRmlKZnNZc0MtLXZzdi1KN0FSaVk1a0FBdXNyc0RLNllQWV9Db2FnYmhtZngwbWxjMkV3dDBCSmFlNFFLcHYtRDd6cV82Ykotb2JGbFQ2RFNlcVVlNlBqc0ZYQUVrVzlLYklQd084UHlJUThUZW4wYkhfQjVqa01rVmc?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T15:42:01+05:30",
+      "publishers": [
+        "Dailyhunt",
+        "The Economic Times"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-643c2f1c14",
+      "title": "Housing sales rise 1% to 3.99 lakh units in 2026; value up 2% to Rs 6.13 lakh cr: Anarock",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbWpnZEdHUVV3dWc4b0R5Smh4Tk1QSmppRUlkTXUyVGdTTGtzTU5JbEhWOERRRE1xWE5OZ3pSbTlMRUZpOUdtWTQ5WldxQklRcmhISGoxd1dZNTZRekIxTF9YR0RReEpnX0djQW5iZDNsb3hpWU5scE1Yblh6cE5nS2JOQXp5VTZ4OXlKdmhjczNDTFhZLVdfMGZRVEtGVGJNa080RnRMRnEyMmpnbVZfd2RCX3VXLV9JMGV0M21rZHlMUlR1eVZfWmd1d200bnJJOXJ1eFFnZHJPQVYyNVJxLUNnS2JqSlJ1d2lRcHZ5dnp1Q3p0TTNBSTN5WdIBgAJBVV95cUxQRnVHM1c1b0VHVV8xZnVWcE5jMmpjbzM3OGZ4dW01MWs5dXhBd01CcnlrVGw3X2ZiUmZhMUtDRVhENnFfOUl1cTNxdTVnUG9Da3RqRVFsWFBpTldoRjdPYlpvbWwtRzRnUEhORHpVUTJMM29URnVyNk9SRjNhN2FBOUFQN21sbG9fcmh0TThKUXgtOWQ1bW1uTEhLUERQZkFYamNhTV9ucVROVzRhYlFZWWhiREt6NWtmWjI4TkVlUF9CZUMtN1U2dFN0aXE5NnoxUF92d3FnVU9HYnRMZTd3WUZieEZRcW9LYTBSUnVhRzE0cWlBbWowSThvSk1MbWRH?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-29T00:30:40+05:30",
+      "publishers": [
+        "MillenniumPost"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-919e880ef5",
+      "title": "Kolkata housing sales dip 2%, new launches fall 11% in 2026",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMkhEMlFQd1M0b0ZPR2tVWkZGaGxIakUyd0M2T0plLXNxVWNGT3dzcDVIaUwyMmc4ak12Ylc3NFJUSTl0MmEzUEtzT054eUdrcWlWM1JyYzBXTm1neE5xNlFMRndqZi1haDhIM3FXREpFUWI5ME1kOW9LbWJHX0VWRDFyU1ZUTnZHcDdmSGp4cURXak1SSWY1NHhuX2xiMDU1bUHSAacBQVVfeXFMTkpIMURlNjhHeFlrcWgwbUdjNmUzOUNkbW56SGJ3eFRNck5FS1NvbkQ5cGZtZzFrTmo4T0tEY3Z1TDNndkVYNWI0b0xoTWtGaDZ3Wmx4X3I2VXEtVEhlTVJDVmowVVJnTEdzMkdWc1BQcWhsOWIzb3o5ckpzWGRZQ2RMXzZEb3B6ZVNkSnUtMlpHVnNFRnBlcm9iaXR0TTNFRDdCbEpGaGc?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T14:19:41+05:30",
+      "publishers": [
+        "NDTV Profit"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-f364d9fc09",
+      "title": "Housing Prices Rise 7% Across India's Top 7 Cities, Delhi-NCR Records 12% Jump",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcVJlWE1HZDcwNUhYcUdCUHkxQmxhVVROZl9ReC1ZY1lTWFZLNkk0YUp3RFpYZ1Z4cGRvaWlHQU9qQmNyenA1Ujk5RHZEdkJPR1FtY2Nybll3dmNNRjlIc3VDT1hFUnlzbWp5eWdSY0UwNnVYcGsxZDFqMnJpbUotVDFwNjNFQlpKNDhZUmVjbzR4dmlJWU9lcE1nYWFSbW9kb1U1M3VqQ3NMNURJd1NoZS02UU5PMGc1U2Rn0gHDAUFVX3lxTE10d2pPRW4tUV9WbVp4NlRBR1hBN3V4NEdqRGVtX0VBXzZ6YkkxcVNreXB2c3h5VzJQMzhhdi1WQnU4dGZ5XzZnelRsLUdjWE1ib2kxczhKMDg2WEJGR1A3eE55MXk1QVEyaEV1ckw1WUR4VHhkbkZDb1p6ZmpHdmtkTm94aEwxM2syUGpPdmkyQmlTYVRXd2Z6Y2l5WnlscWRzdElhRWY4a3RxZ3lCVHlTbURXb1Z5LUlWenl2UUo2QUh3aw?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T16:32:47+05:30",
+      "publishers": [
+        "Rediff MoneyWiz",
+        "TechnoSports Media Group"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-dcb0e2d72c",
+      "title": "Housing Sales Rise 1% to 3.99 Lakh Units in 2026: Anarock",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV2U4TXdkajhyLXdNRTd5R0pwaEY2ZHJ0R2dvU0xNSlhzMmxlUlVQc2hXUlBycjQtdWFRdURoOG5mLW42QXJQRUJadElhUm9NNlFMODduT0p1UTRHUjM4RmdlMXdHMDhuN1JaT0hMamlmRGFsX29HbWxSZ3lmeGhONEpOUFBIcjFGMzZRVjBGbTQ2YXBERHhoQw?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-29T10:56:06+05:30",
+      "publishers": [
+        "The Economic Times"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-4c5cf84014",
+      "title": "Delhi-NCR housing prices jump 12% in 2026, highest among top 7 cities; new launches fall 14%: Anarock",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPMEQzcVpVMExyNjI0OWh4MGdieVpaOE9aNTZJa2NwdUtRUUdXSVA5TENhaUxkSllPOV9KeVRHcmVCeHQtQ0ZRTFp4cFdoU2lqa0k4OW9vdzRUZmI2ZThRVmlqdHY0UzFDMW9OTFVJdzE3RzZKNEJPbV9nYzNGY2dwR1pxRDc3ODM0R2JGTEVjQkF1T1p1XzJoYzhvYWJWZEhKVUV6bHJCUUJIZkFyYjEyeEt3SW1WMl9VbEV1dDl1MVNvc05YRU9ObzJ6a3ZRcUpaN1hJOHMzQ1NTc09zN3BPNW1GLVRibHJuemYtRWY2YjVwNEVVRGFNSlg3YWM2VHNDY09uNGZwa19FZ9IBjwJBVV95cUxPNEJVTFM3Zk15bHB4QWxZY3BIZ1dMTmxrMWZGcm1DS1g5RDA2SjlJUlFid0pQd1ZOcTNfbFVQdmNFc211WDZaUFl2dXJOaENJNmRJNkJMemJ3UENvcFg0aFhtUE9tQzhNa0JLbEpHcjZ1VWxUQnVZc29TM0h4QjZScmFSbXlZaUhxQU81eTdSS0Zmc3BGWlpiT1JBWFJfYXV6amxIR3Rsamc1OFJfY2l4cEZBSmUxWC1KUFlCMW5admkyUmR0c1M1U2xPbHRsXzd3T0NMbm9jdXl2blVURFRhaHkxd0kwZFFuWmJITTNfNy1MNnkwZk40NHhWbGt5WEF1aU1vVG9wQl9rOENKMXZj?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-27T16:28:26+05:30",
+      "publishers": [
+        "Outlook Money"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-2b284eba10",
+      "title": "Housing Sales Fall Eight Per Cent Across Top Nine Cities In Q4 2026; Delhi-NCR, Kolkata See Biggest Drops",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQclFON19WRHl6eHd5cklwM29nOFk2MHVQQXBPTUtUemNEYVlHVUVuN0M1dDYwNFRudHdzVjVxdkVidTkxSkp0enNMYnY1a1FyZ201dzlvS0FvcVJOV19vX1E1U28yUmk1aDZ6YU1kazNGMmp1VGF5WjF1dE1LeG5RdE5pZG1sZDBidFhNajNzT3Rxem8yTFp0eWhVU3otYVNsTmlyV3VvNm1VTDNCRDBaNFZqQ19RbndrS1QyLWdMcHkzWUVUaU9Nd1JfY3pjek1EbUFJS05B0gHjAUFVX3lxTFAtLUwyRXZsU21jYmthMlR3VmZUc2R6cFFsVXY1MGZkc0wxS2cxTmc5cThIVHpxRkFaazBxQWVhOE4tVG1TZWYtcHFfZ0VzVGFmYW9XNklMbkZnZTlqcENjeFFTQ1VnOFh4eUhkYW9wNHE1TlVEdVZ6eDNiOFdYRUpzdTNraXI5eGduc3k3U2J0SU4zMV85Tm5mOFdmeDhnUDVTVG5uZ2N4WWFwWG9vbTRvTG1RU21vLVBIeE5ZREM2Z29FWTcxWHlCU3pWRzhTZEFvYmhqMkxvTFlCMDZaRTNPUUtJ?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-27T11:16:00+05:30",
+      "publishers": [
+        "Outlook Luxe"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-d3cab37555",
+      "title": "The World’s Priciest Homes: Record-Breaking Property Sales Of 2026",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOakZMcUtCMXkweTlnOG1COEdiNmp1TEZqVFl1RGc0aUJueUd3OGpvZl83WjlEZHJKMjh4NmNKaUVQcVgwNzM2c3MzanI5anVUSUZXb3NrNkc1dEhhNm40dkxnMTk2V1hkSGJsVXN5WTVGVklsQzhjVHJNcFhETE54THEteWxVUXFHdWF6T29jTFVyb1dqamJFeTFXNU9xUlk5VHpaNC02M2tienVyOU81WHJxRGlSQ3Vr0gHGAUFVX3lxTE1xUWo0Wm05bWcwSDQyRUgzRTVnbGdfU25QS3diWFg1bEdvRGM4YmlQYTZpME9DMFJQY2J2MEtmQzhGV0NONGx5YzRNZFlnQmRHcmQ0R0VtY3FXOGVBMzVIMFhSMkVQekJKUHJGa1c4cm4zUkN5SGo4V3FKSmQ5UlFLak9IdVZqazJWbGJWVWZhSUo4R1dTOWdIVGFUYWkyY1hGMndlaG1WM2E4RTB4RWNuYXlmUFlCc29pcnE3dC1NVm9pV1FmQQ?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-29T04:36:00+05:30",
+      "publishers": [
+        "The Times of India"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-6acd4224ae",
+      "title": "At nearly 1.3 lakh units, Mumbai region leads in 2026 home sales as top cities see just 1% growth; unsold",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOR1lkTVRKcXQ1NUpubjlDb1BJZ3pxR0NiNmJNNUhja1FFYnFUT2JlX0ZkX19qSk9mWDR0S1ZnXzhsWkMtXzh5d1E2QlMxdjZMZGxtTUxUZk5pR2tvYXYzcUxFM3dJaHFxRUV4c1BocDNxUDRJMUtWZVJQT0NxZE4xeHJUMFlYa3NqZmV5b2xOc2xoY1prZ21sb2RkX3N4Y2VFMWtOM0I3akxQWG4teGh0Ti1Nc09Mblh3QjlqQXFlb29ZZUhLRGREOVNJZkNvUHlfWE5tN1pwa3VBdXR6eG1XU240UzNsV0NPakpQMkVZSDRTQ3hDajhvWldYNlRZWFBfQ3hlZFZjc3h5dUVZcnNCSThScTlJVWNvUnktQnAxalNzTTc2RUFadkt4aXlDRUhxY0lsTml4ZDZXUdIBvwJBVV95cUxOSmQtODEzSmd1S04xLU9VX09EdE1uRV8wMHNyZ3VudXFNUHhUeVZlcTlZVk1RdVZzRVVRQ1QzYzNZMTR6a2tSbHUwM0pMVGI2ZW9fZGk2VlZVc3M0OGJTbzcxQWZJT2dUektWX21aMWR3NHdqel9qdG9HQ1BVSzlpQVhPSUl5VXZVY2Mtdlo4NFo3aGVlNkU5NkU3Wkp5dnNfRUdMSjJPaDJCdWJvZlh4Uk1YR1hXU0FoZW1IVV95ekxuT29RQUktdVV0bkhNVE5oMDVvUkVmMkZqdkdELVo5OEZQYUV2cmpfU2ZFMU9kTmZldnFWdmZFZmlrSS0wV1M1bEhYNzdDa2pGUGZ6ZU9mNTM4NF9JcG9paGxfZUdEeENYZUIyZDRVeFBFTFRmVGxYOUhRTDAxS2dkdS1xZF9V?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-27T12:49:33+05:30",
+      "publishers": [
+        "Business Standard"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-ccf350a730",
+      "title": "Delhi-NCR top market for Godrej Properties, sells homes worth ₹40K cr 2020",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPckxiaGxfMmxLdVpZcXVKVGg1WTFDaE81N01sejZjOEVkeEp3Wjk3N05Nd0ZuWUVJOU94RmJzaGw2bW02bnRvVHBib1NiejNQNVlxY2xfSmV0Y2VScXVjd1RhbF9pVnlHdjJfaTlaLTg3Z0czWEl1eEd3SzZzTXRLZUVPdUJzdjNkNHJFbnZIZW12OWVldzRidjNwSUVWSmxMUXpjVlZJdXE3VTJNWTUyRUdFZ25raGlFRV9sUHU2M3R4RXBUSUF4R1JWWmNrYlkzTV9oOUN6MNIB3AFBVV95cUxOcHV1RU9JY29aVEgya0pVMFA0NGlhYnZKdHpkblBBeHpWSDNnVDB5OXBueFpKTGQxZXdPLW1GaHl2MENMM211Z1dNS2JTM0g5N3BQeGJ3N19vUkdLRUJ1d2xBcWN3YVNZdDF0Q0pxdXR4amV6eTBXZ1UzWjZKd2QzZUdlVUhNWTFVNXc1SFFiZHhjUXQ5Vk40UGNfMVRNc1liOVpWYzJtQkhEYVhPeWhqNVlzWDFyX0hPdU44ZmNDUmMxSjN5dk5iTjFNOFZBUEh5ZGlndU9jdWtEWkZ4?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T05:32:00+05:30",
+      "publishers": [
+        "The Times of India"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-8b005238b9",
+      "title": "NCR housing supply shrinks 10% as prices rise fastest among big cities",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUWdoMjI0bkkzUHlDSlN3RHZRaXNNWFJQZWRod2RDWmpLeDItMzhMTkdGa29lUXpucWxVWjBLaTVmU3BlalNfYjhvVjNEMUJEdFNLQWpHTzNxMU5icURnWExBUGNYaUs5WFVNVTMydlpLZVRMbUlkNU1HcGN4RHV6RXF2ZDdGaEFFSXhkZ0dHSUF2ZzFmYzNERkNVMmMtdkpnLU9ETjRvVTl1U0hMeTZxTFhNX3kyM1dqTGI2Z2hQWGJDRDgxN2xZQkFLRjZpUFU1cnFhVDBJczB5QlBQ0gHiAUFVX3lxTFBuWVp6RGd4RDR2czRWNW9pTjc4YVNUbXRQbG52azJrc1RRUGoyUlh1RVZvTjRpRHlkTDkxVlJ4ZDFxUUMtMlQ4ZExfbllpWGZEZU81ZXc0Q2pmbVR4VVRKWXhzeWhmekFjZEJESWVOR1lBdlYzVEEwRktpUlZVMVBaREE0NUtPZTBneGF4X052bmF4Ym1Od3JHbzY5ejBVaEhhajVEdHVDUDQzRV9id2ZLQmYtVjdraE9yQkhLVFk5bk5sSno2b1kzUHdQTUU4dEFMSUVBVkNtaXlMUC1rOEdlT3c?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T18:21:31+05:30",
+      "publishers": [
+        "The Siasat Daily"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-62263cfc67",
+      "title": "Bengaluru tightens traffic rules, Rs 1k fine for cars from New Year",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeE1scG1PMHdJNG1hMzE5dXNLaXpQTXUwV2VZTzhaNVZqRVBxNksyNnNxUVMxWEFORXR5NV9adlFTNjZNajBxb3pDTjhyaVNuWVdfcFNMNkdreUotdzB3bnhFN0lpMHprY1JZc2stRUZCSnZhbWRXejVqSjFtclFxNkdiSXprTnh0YlJnUnhYRkxlWmtacXluNElBOEgtZmvSAaQBQVVfeXFMTUUzSm9kRGdDMVNWYzlqcXNRRGtxNEx2aDg5RE5JekJrOHFYTGtHLUwyS2dvd3Rhc200X2REdUgyQkNjQ1FodU5zVnYyTTk1VkpldFlZQlJtZmtJc2FyU0VDN01VMTN5YmZDbjFpazNKVVJDYU95M0d4VjZfRjJUWGtMTnZTTlkwck1VaDR5MG8xSVhNZ2ktNk5haU5MdnJDbmVkR1A?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T13:43:20+05:30",
+      "publishers": [
+        "Social News XYZ"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-0a2636123f",
+      "title": "India’s housing sales rise marginally in 2026 despite global uncertainties: Report",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNlBMSW1FUDF0VUpwOGYxbkdOcEVWTFQtNHZvWDY2Q3drbGhCNlUxcXJLaTNITU5rVHJ1OENSMUVpMUNOMVl5RzctYnU3enJXOGdhamdBQ0JuWWd5LVducUNlNUc2dzJVY1B3S1ZqS252M1Q4d29zUUxlZ1p2dmppcmY4Nm9NaGdUWEowTnpDR2luWTZKeDVvM25RYTFZdjVLOEdLaDBuUlVlUDk4aGRxazRxNFA3bS1raGxNT3MzQmrSAcABQVVfeXFMTzZQTEltRVAxdFVKcDhmMW5HTnBFVkxULTR2b1g2NkN3a2xoQjZVMXFyS2kzSE1Oa1RydThDUjFFaTFDTjFZeUc3LWJ1N3pyVzhnYWpnQUNCbllneS1XbnFDZTVHNncyVWNQd0tWaktudjNUOHdvc1FMZWdadnZqaXJmODZvTWhnVFhKME56Q0dpblk2Sng1bzNuUWExWXY1SzhHS2gwblJVZVA5OGhkcWs0cTRQN20ta2hsTU9zM0Jq?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T13:10:08+05:30",
+      "publishers": [
+        "Urban Acres"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-8147d6ee0c",
+      "title": "Housing Sales Flatten in 2026 as Premium Demand Rises",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1tdS1sWktJM01DVFFIaTlpeU9IbXpMdW5MV2tCdU5FallpaWFTWW81aFRTUm9OSVc1MTN0MEtWS0kxbmsydS1aa0d6RWoteWdabm11bks3akJJeWduR1lLVmZjcG9ORGFWNV9GMUJZa2Q3Zzc5OWRrUXFn?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T12:54:18+05:30",
+      "publishers": [
+        "Urban Acres"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-03fe25214f",
+      "title": "MMR Housing Sales Lead India’s 2026 Property Market",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Kd2xsT3pteFVTQi1oNTFrN0hxZHJXSl9fbGRvNWR6LXNkTXJvVGI1MDRvRmtuc3NFMXBiRDBxQTFfdHNJTTJHUjVGcjlvem9RUzVONVhuTVVqX3N0N2d0R2hBWWJXa1NTajJBSWk1YkZicUFOcGl4Uk53?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T12:47:01+05:30",
+      "publishers": [
+        "Urban Acres"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-895949828a",
+      "title": "MMR housing launches lift India’s 2026 supply growth",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5MeGRGeXhpa2dTcHJBbDlqN09IdGZQVmZTb2s0Tm5WekV5dUY4ZVh4Nmw1ZTM5LVpIWVRnRzQ4dXNRbmNzb0xmVGcxRzVqVFJQWXhsUEpHdHNTUjNjZFc2OVlDMnRzclBHZDhhMGJ1aE9xNUdzNkMyMHNR?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-26T19:24:18+05:30",
+      "publishers": [
+        "Urban Acres"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-f5dfe3cd78",
+      "title": "Hyderabad housing sales fall as fresh supply drops",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lb1JUN2QzTC1iVklqTlZaNUFlclRxdGFzU1ZkM0tCc215YlM2MG9PblFfdjJvTnVBeWVfclFGWXJLSWM0N1JLbG9uMk1rUkxIWFpJRmVlR1hiWm1IcXR4V21zR05fSTdFaVNnOGJRX2ZXQXJGUFNHdmlB?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-27T01:30:27+05:30",
+      "publishers": [
+        "TechnoSports Media Group"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-99d8997313",
+      "title": "Top 9 Cities’ Housing Sales Fall 8% to 1.03 Lakh Units in Q4",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQms0VXVGdVlRdjktaWZkQk54SjVGX1pSc00zMko5M1NkVHp2YWxVRzJzLUdwUHVBUzR0V1lMWFRFNzZjc29TM0hoWHB1OTM0Z3V1cG8tTkNUT0V5NGlQcVhqTm1DWE9KU3UxWklLUFlkVGE5UUFsZGJaX1VLVmI1UkZ4TDNybTNSMjN5eFFtal9vQQ?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-26T16:22:26+05:30",
+      "publishers": [
+        "Urban Acres"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-7f4f55ca4c",
+      "title": "Housing sales fall across Mumbai, Navi Mumbai and Thane",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0yTUY0V2VMZV9QMkVoejUxeFU4STkzRFU5X3czbjZLb245V29ybEVuMzVlbEVmWHRFemR4QUdBWFBNdFVZTnd3enp5d2F2cURBbU52NVZ5MjBhT0pEUW1VZTNITTJSUDBqNDZFWTd3ZXJaOVBKQVk1QQ?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T18:36:12+05:30",
+      "publishers": [
+        "NDTV Profit"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-12695fc298",
+      "title": "From Rs 40 Lakh To Rs 4 Crore+: What India's New Housing Supply Looks Like In 2026",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObDEybDVEXy1CaDVESjJhRVVyWHlQT2t1cnk5SVRnVHdfTTJQV1VTbG5SUGpnSnlMd0RuZlUwMUQwQTF1Mmo2cUZkYjJ4cGxtT1N1SmZzRkN0OWZZVjZlVUpfTlVTVV9HbWZrdEFaOThzUjdzNlBGMFJIczkzLUZiUGpuWWtmZkVhV3JGdW81aENfLWI3TURtTl9qY3BTSlp6TzBaS2plZWNCa2l3MmlPQzY4SnNUZ1gzNWQwSGMzZElQQdIBygFBVV95cUxOUHZjdVBPVlJNUTVYalFrbDNvN0hKV0FKWEM0Z0c5eU5iWDRaV3FTaXh5STBtbk5YMXZuZG96VFpsbTFVeVJValZXcEhndURVTndTWUdlUmFnUnJJUjk2NmMzZ0UtdHRRSkZHRmlCaGM2MkotbWxMbWlxUnBFZkJpbGNHRW8xelppUDFqSGF6SHJXRzkxX2p6dGFXakM0eTNQc2hhYmRzaHVjZGVONzFtR0xtRWFWdVdDRlhqSndDbDFzY1UtM1VDS2d3?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T00:00:00+05:30",
+      "publishers": [
+        "PropNewsTime"
+      ],
+      "regions": [
+        "south"
+      ],
+      "stale_flags": [],
+      "story_id": "S-ac640948a1",
+      "title": "Puravankara launches Purva Hallmark on Kanakapura Road in South Bengaluru with INR 800 crore revenue potential; 3BHK homes start at INR 2.99 crore",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQY2VWc2RGTnBQMXo5QjBmR0M4ckJOYUpRSlJ4MDlTS0NBbEJBSTkwUzYyLUdzdHJFVnJZUDA1Y09CU1F4cWJHeW1reEZQdy1NQVplZXlsaDhWclpqOFRuWWQ2REVXbTRQRks5YmpqcUhjY0dKUGFEWjdldnBxbnAycFBzVFFkd2dKdGZ4Qmg0SHlxNU5udXJWQTUtMUtCOE5IbG84NTFHdVZmY3R2dktKUWRGaEp0REg4ZEN3X09hR2dhODJEd1hLZmk2dURPMjI2OUJ4dl84OWhNRURGb2kybXhub1Q1UW9VWU8tV1lINS04cERsbHVtUXNiUHNHQnhibzNoZWVwRTJhazZJTHlLd2w2VGtwTTdEd3BjempBeFY4REU?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T14:15:15+05:30",
+      "publishers": [
+        "BusinessLine"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-9180c10bd1",
+      "title": "Housing launches hit record high in 2026; sales edge up 1%: Report",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQV0hHakNJOUQxVzBUYkhWU2RhWlZJa2hCQ1NSeElwUXE2TXRaWkpyNVo5T2RoSmg4WnBzU3lMQ0FJYWxKTHZOUzVCLWdheHphcVdkM0pKeDZIc2gyOTI4Uk0yRDYtMHNtNmMyLWE3TFhYWk5XU1d2SVZQR2F3R1J5cWxCZVBGbHRHc0dDQ3Q0Ykk3ZXFDbmRGRGtsTDNEQUF1a2FCMEs5OXdvcjhnQ1Q5SkJlWk4zUTBaV2YyNWJSUXIwSmZSMXJlOUFzamZQSjFFaUZF0gHaAUFVX3lxTE1NTThRNFRvRVZqQzY5VVZnMWYtZURKRW9RcHJDMjNaNWdQbm5mUy1sdGJvXzlXOWNpN0htMWZzZjQ2c2NPeHhWN2dTN1RmU3pQWDV5bTdEN1gtX2N2NlFJVW42SEZDelRBVVFRanpLbzVnSXRrWnJ0bU9LaVZOWWl5VlFaeVhuUFBzblBSQ2lBUm51X1locEg3LUJqNDB2YlA4LU9KV0FWeFZ4ZDl3WXJWQ0V5U0hUaDd2MjZUM3lhUkZVWmhhOGxoRjUtaXp2MjVLV2p1UG1VRUh3?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T16:42:59+05:30",
+      "publishers": [
+        "ET Realty"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-0c7c5f1dde",
+      "title": "Hyderabad real estate market needs price correction, consolidation: G. Ram Reddy",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQX0VwbEFxYThhWTFJdThwMXJ4RDJEMkxzWXREMlFhcjFuZTRtWUtET01oSnRuVVhQMlJiVWxUMkF4NW9JTFlzY1A4TFljeVdNZEtmdHg1R0lyYzB1RlBkMmx4dDRfR3hMb0xJTnNGM1R1TmF6dDY3ME1yTjV6Y3Rac3VmTUt0YzFZNGNQUVlKNW9vQ1pwMVBMT1N0cXNPZ0VnOWk3Yi1fQ1BDQzVfYzQtOG1BWmZrajUxUWNNbzMwV0g0dERtZVVkcldvNmt0MTFzLWtQa9IB2gFBVV95cUxNQUlfa1N3bVBMUVR0VzdhVjZkUDJJUDI2Q0dHRUtjaFc3V3c2MVp3MkowMC1KX2FYQnVISlpFMTZWNmhYNHBRTnVDTjJPenNkNmhPR1BMUVhENVJHMThNOTdVRUowR2dseWg2LU9lN191X1d5c3NwX0REWmhOZUFYS29sMmRSNUhtSXN6cFJUdk1vWkNadHhMR0dTRk5xNFJET1YzQXlaSVhNNDc3S2w0SlZFTGtuSE5CR1NrLVlSNE94WElxdk5GcnFTUEJZb3Z2UmdHVHFTS3JJZw?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T22:33:00+05:30",
+      "publishers": [
+        "The Times of India"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-3523f31fbd",
+      "title": "ADA launches Greater Aligarh housing scheme with 1,015 plots",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbUdpcUxfanU0U0lrUU5jZTBTNExJRm5UUm9SSGFCVzFmZlEyc2UtRkRjS1RWdnZNaE5IUTlKb2wyYVBkQlBmay15R2lpWS13VWhEWkc1Sm5fNGVZUUE3Vl9DLVBaTVFZaDA2NHk4RGsxdnJIUnNNT0ZOY0NScGNBV1V3bE5WaHRDM3dzR2JlZ1lPYUlzTEdxZnRRUXRfU3pzaXoyXzllOThMM3FvRzJwcmszVlVGUVdrOGpBUUtnY1JCaTdqeFk5NkhjY9IB0AFBVV95cUxNWXlCdDcyejRGLS1UaXBRUjd4dXliUUQweExKcFNkbXhHS3BBVmViM1ZYZVY1Yl9LWE5ybVdUOXBLNjcyR2JYcTNVeHJRVVhiWXF6dy13Wi1iSXNzZXlvWURpZFBqY0dWTWMwRFg4aENZcllPT1BkeUQ0cjJEUTJzb0FSVzFBS09RbzdTOHgyT0ctdTBZTHdSd0laTXBGeVh3N0NiWHNFQnk2aUpYcXE5Rmx4QjI5OHpwdV9jRWF5TkRSdURENXFKbm4ydUlua2NZ?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-27T16:31:32+05:30",
+      "publishers": [
+        "The Bengaluru Live"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-b5835b50dc",
+      "title": "Bengaluru Police Launch New Year 2027 Reel Challenge on Safe Celebrations; Entries Close December 31",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaWZGb1RfbUNMS241N0J1MEFjNnVkUzZMbnpEUnhLdmxHeTlnSzlQQUdIMWVMdVJoVmxPR2d3SFpDWnJkQWxJemtKSlVIZll2cFZaWWhqMWhyWmpYYzhvQ1huS2pydEFoWG1jQ0s0R25RQ2VxYTFETkNLcUtSWjFmd2hNVXVvR0JFQ25uNE5ya0RvUWEzelBROHVUdDVCeHZlYTAtUQ?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T05:45:57+05:30",
+      "publishers": [
+        "Biginfo"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-69a672573f",
+      "title": "JSW Group to invest Rs 45,000 crore says West Bengal, Chief Minister",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYmtZb1hrcGJFR1htRDBRWUhTZFlVT0FZd29FV3ZYRHExOTRmSUtNSk5vbDRIVFNVS3NicFBlTXdpYzktZlJCeHQ5RzFDYWVhbFJobVVqaUNPMXBCMW9uU25OaUNIemQ3bEpaLWFubk5ZUWZRN1AzRG50cHcyY3I0MXlzYVgzVUltMFRoMEhWZHdKZEJZMndMS3B1TWtEWEFsS0pHOUQ2WlppRlpyN3c?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-26T15:08:36+05:30",
+      "publishers": [
+        "Inshorts"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-367660f30c",
+      "title": "CISF launches airport website, two digital apps at Bengaluru conference | Tap to know more | Inshorts",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSElnSVRVWll6MjdPMXI1d3pzSjhyeW1VamdMSVFzbnNQMHFyOUdfU1pFYzB4SHZzRTR5ZjBsbzMxTGYwQXNzVEpPSGppUk00TGlMV19sdUU4YlVZX1dNa2ppbXB4M0k0Ty1YTjNsclZQV2VlU2tQNG9Udm5CZUZYTjc4Q1NuV3FaeTc5X1ViZ2x3VjZpbzhwREtiSUlWUXQ3dERMRjJkTUFxNWdNMTJnNWphdEHSAboBQVVfeXFMT0VDWndEZVV4cmhRNWVpclhydmNiU3BMeWZmMS1kaFZsUGxJSFNmX3lnQUhCWDVWUm80bUhyd2h3ZDRNaG53d051d1FfYjAyZ2tFRkYyMVRLMzdzS1VWWU5DdWJjNVNycnNIUzJwcm9aWTM2azl4NGZSSGZZUHNRWnc3RXVhU1lPTjUzaDdtTlVfWi02aUlMbE9WZ2pKLXBERnBHcS1BZHUtMnUzNDBpdTVMUHhfYmFJVWt3?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T15:07:53+05:30",
+      "publishers": [
+        "Free Press Journal"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-f3452277dc",
+      "title": "Housing Sales Hit 3.99 Lakh Units In 2026, Luxury Demand Drives ₹6.13 Lakh Crore Market",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNElsd082eUNVeGtCbUotLTJMcFlFaFlZandFUEhoZHRudFNzRmh5V0JsQUQ4R3JVeksyUjZTamdBTHVENkw4djEzSnNIQVJUWVJnd1hfUGpfUmVEb0oxUzFGMWY5NEYxVnhCVG5VdUhjTzVNem85VjRLYUpmYnRCbU5mdHdRYnltekVwcVlBQnRuSVhGVVZfem1nOU01UTY4eGdBTF9IZVAzWXV3T2doYUN3T280QW9waUJ5al9mV1puUdIBxwFBVV95cUxNZHEyOER4QWZqM3NpZEZtXzJNbDloSjdSd19GdWlxNnVnNEF6NnB5cnRmUjI4a0NCVWxpTHd3SFlaSnczMG1NY24wMGNWd0FJZkRIODJKOF9IZlJKUjNrbmNCT1V2UUJnekJVd3k0RVl5UXRJUmV1V0JsVm1KVjB1RXBaNzIwa3dNamxZX29jaDFaWm9hX1pPbTVZbFZMVHVCeGgzTTR6c0ZYUkI3QmJ6X1RGNDJLenAwLU9YNGo1NnNva1hydTg0?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-26T18:13:00+05:30",
+      "publishers": [
+        "The Times of India"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-e20723d67a",
+      "title": "Gurgaon's BST Developers India sells booked plot to another buyer after taking Rs 10.5 lakh; consumer pan",
+      "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxQUVAzQUJSeEJKekpLMFlWckRINEtfdUhFMFNYY1VVUWluS0FqU1EtZ3FmRmEwNHVranQySG13MTYycGRjQUZmMUx3Tm9TeE5tSkN6QXFWNmhiX1BiOXl4dXVtZGtQekxsWWJTU2VTbHlERHlYU3B6ekZ2VUZQVERDbDNuUEZCQUF5anl2cGFxWlB2cWpVR0VCSVBIdF9EYWFudUZMWDFCR3FHQ3M5ZHhSdlpaOWM0YkNVM3huWno0TEdrMk16dEdWR1poMUZLR21ucTV2NEZmZ2YzQi1rM2dlbWxWSE1Ybm5ISl9PUEItUW5JWlVEZnR3cEVNR2syekJNcVNrRGRaQTFoMUt6WU1aQ3VBZVNZbmhURDlCUk9IQzVJbGFLNE9mWUpyd1ZHdnFEOTZqMmRFNVhudXd3UzA0SThDdGt5SDBkb19YeXNIT005eUd3S2JMT1ZiRG5mNE1Kc0pmYnVyREd3MnVqXzRBQmJvZFplU3UteHltajhZRmZEUDFhZ0MyVzJjRVdPQjFj0gGWA0FVX3lxTE1vdUdmWVVLMlE5N19scjR6bG9zdG1iWFB5S05PRDRIRVpKY0RsY2pjZWZKTUV3aDZudG5zc2RPLU5nMzZaWTdkT1J1LVRHMGF6eXNGVWo2RFh0c3BTMmdDeFJGVkhhdmlQY3doT01ld19FRnJWX251RGRZMms1UlgzeXhTZkw2dEoyOXFYcDc5YXYzNDBac1FDQ0E4RkRjclZ6ZDY0QXdacHdUQkVlay1SdVg1RWZkeTNLQzJ1WFJWMlFvVThMQjlKQy1URjgyRjV1RTFvVDNqdHBvSjZNTk15WDk2SmF3MFNnNFNveEdwSTQ3dERlc0MwSHBXaTVJUTdwREtmUkxTTVVrazVIcjR6aUNCZk1iRThETjdmRjZlc3JsQVNPVGdNeEdtZEdwYldwenBmbGtfX0VmQ3pDVWExWXdsYXZ1QzNOZTU5RUk0OW9ycFU5YVB6U0ZpaVBRU1B1SzVtaFJBVVRCVTVOV2g2ODFuMzJPNVVubzVnUF91RkhsUDBnend2aXhUUVg5NV80ZnJxU1E?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T19:19:38+05:30",
+      "publishers": [
+        "Business Standard"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-9bed3d2283",
+      "title": "Institutional capital cools on Delhi-NCR's overheated housing market",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUWpON0JmaUhNa0hWYW9PSUllS1pGSG9kaEs3WlU5XzR0M0Z4YzEwVTc3V0dDZDVMSGRqRm1wdHFnVEdJOXhGTFo4ZDFqbzRHWWZIaVVHQWhrU2szYjdDNXB2UmMyZXNVcUpZdkw3RXhxUDVZenEzOF9Xc2d3VXJFVFdoMlNnM3hHcGN2dEp2eUpCR3lmUXNtVTVVLTJhVUtZeS1XRHdHaFJqZzNsQXEzY3FORmZXQTM5TnhZUGw5RGJ5UTlmQUJYc2IxRGxGaVZGb2fSAdcBQVVfeXFMT0FIYkhaZUFVYk5fcU5ROTBNT00xUE1SODhuLUQ3MXBQTG5TWEFJZ2RLdVhGZTYzbHJEb3B2VVFxT2FWSFZqeDFJdDFrY3Z4WXltTkZOTzhUTE1lMGx1dWt5dG5yaVUyRDczS1BneHZEZUFya05jcC05U01lMmphMzVBZkZVTVlxNVBDalFDTzZ0N1lyeU55OGt2TGR6bWVJVzlPb01nbmtNVGZwVjR3Wm9DeEJoWnQ3TVFaajdXSnp1SThEMXdWeVpxWDlxaWlCaDljSDBfYlk?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T08:52:00+05:30",
+      "publishers": [
+        "Realty Plus Magazine"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-6a5c048814",
+      "title": "Why Chennai’s Property Prices Keep Rising Despite Uneven Job Growth",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQci15eHNBWV9qcW1RWkpNSUZHdXRPY0stN182dmJYdFJyMzRvekFZckNseEh0ZjNUSjM0M0F4U2JFTWVUNDR4cHZWMkJXZTVVNkJ5QVBPOWpLekE0VFhVT0N5U0E3eXVmVF9MMFhmRC0tR3c3blFzNXQ1S2JLbWhLQ2NSbHNHZ0VPNlZYTkUxdXVRY1ZjR2JMb1FTT3VZSElpU0VXVzRVdlVrOXp1Z2l1dUFvcmNBUUZYSkE?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T15:15:49+05:30",
+      "publishers": [
+        "Hindustan Times"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-57a09ab38d",
+      "title": "Domestic investors drive 77% of India's real estate PE inflows in 2026; Mumbai attracts highest investment at $900 million: Knight Frank India | Real Estate News",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQelQ3Y2dQQi1OLUZYN2pLVnY2LUhjM2JRd3dyY3RLT3N2UFJOelpTQTJDRktjYnNxbFFVaWpjTWw4YnF3SmFIU2x5c0RrWUdHdThOelV3QnFnUGxGalNvWGlsQU4ybjNUMmp6NlhERmZfZ0ZZcG1tWXdfYkFsZVI0MC03VnVYSmpBODltR0RkTGt4dGRnTGZlZWVreE1nRWFTWTBLaWwweW9SMEJiRnhWNnlxcTVCNjVRSndRT3JCa3lINzJRTmRjX3FSOGJrLW5zNnR2b0ZqM2l6aDJJdGFtVXlMVkNfMTBxWkNXa0RUbVhWeld6N0ZleThsZG5uWktSTjhaVjlZdjluNl9uMXpia0pUamU2YjBSQkdKU0tpbDhZWTRVeERSaNIBrgJBVV95cUxNSEZwQ2JOTXlEcnNaNEdsMmliM3ZiMnktanE2clNsYVJQUVlYZ3pJNS1jVmhNX2d0WE1kemdPQ1piN21FVjdrek5lT0tsc1BIYWxjREhvazRReFpBRnVKTUF2b3pfbGRyTWt4UGdiUm9KLXZHYU9Va0pHd2hpN18xQ085ZkNEQzNHbWp5V2tvVWpLMVhGR0pRX2tKdE1qT3RsUlRPb2M4OVEzcHZSX1ZzRTlmSllmMGxNOHFzNFN4T2hKd0JhYzhjZ2dnZzhUTTI3WkFGMlpTN2dZOHJsLVJWYktQVkFQWC1ZNnpyZmVfeUV0dHQ5eUtFMWJFSXR0LVhYaE1lQy1CeDZ4UENXVkhvOHNHSFhmdTV0NmdyUjNsUzlJc3MwbGh1NTc0OGJxUQ?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-29T10:00:00+05:30",
+      "publishers": [
+        "The Economic Times"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-a47eaf4a18",
+      "title": "Gold and stocks turn volatile, but real estate stays strong: 3 property segments drive growth in 2026",
+      "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxNRXhtTDBoSm1PUzRrWlJwX2lLRkdPV05YTUZqSWVHa0VQSGNTOFpHRzVlRDJiaWFNODZ6d2Jybm1YMUpVajNYcXg0X3AwblVNZklZdjNUQkJ4SGVUODJ3Rk1RbGx1dUhLUTBxajZLN29INThCM2FTVXM2YVZWTUJuZXZKaUhPMmUxcnhwOXlmWHJWVGdnNTQ3OHAycFBqOERzNUg1dDFoRzhWSE5aUDdER2RqQTRseUtIR2xlOGNtQ01EUGpfVzVYMXZaWC1XUDNfUUFwWWd0Umtoa28waW5MRGhBRDNjU0pjN18wa3dyY21YYzE5MkUzMnFJVkxMSm9YckFJajNnWEFEUWtodmI2aHRLb2pGM3g3X0JjUTZ5dkdpeXJTYUdKX1dDVkpmUUhqZU8xRlBaRHAtTVBKZU5QZEpFVnp0Q21pQzduSzV3WndOMHJ4aFcwN1JVU2FkWnlWcXl0ZERuOTRNTVk?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T16:43:17+05:30",
+      "publishers": [
+        "NDTV Profit"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-905ca95c48",
+      "title": "Budget 2027: Rent Or Buy In 2027? The Rate Hike Just Changed The Maths",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOHVEWGZBX2ZqZ093VGpPMjJTZU41Zmw1RWt0YXZvUmRRZGJOOG9uMnRaOWN5MURWX2tFelplUVo0RHdaOXJmbGhISENNOXMyUHhCU0J1MWZiWVdTU2VDZ2RtN0FPVUZUdDFwLW91MzZkb19SNEFlTlR3LTZkSmtESkFnc0dwWjNKdmtwYVRqMmZPUWlRN3h0NE5yNlFMbTJMdEZCRVZha1lCd3A4cFJuc0owRlpFV293TVE?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T04:55:00+05:30",
+      "publishers": [
+        "The Times of India"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-9cb8ee52ac",
+      "title": "Bengaluru woman earning Rs 2 lakh per month explains why buying a 1BHK even on the outskirts of the city",
+      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQUmI3MjV4S1BVZkxTU245UXRmVC0tOUIxdFRUYmhoTThTQzhhQ3M3bDUyN0RESlMwZFBzT1RzamxCRkNxeTFIX0VkX3FMa2lDRDNGSWZWdllYeGdxa3dtVUlIdVljSGtRM2psSDVydmxKOEoyTWZmYmpDNzVpZG1HcGlJYjI1b1Btc2xuVlRSUmRDNjRKeE50dXBHeWpBYWFzRmJlX2VYZkpRSUFWUWtVWmwyYWZ0M29qUWlUOHFGOEoyaEhGclk5VjIyZ0pZWGliSThSYWNNMGpYalo4bm1BTkRNdGw4TkhHc0s3aUxEeG40NGk3b3dnN0lxOFlpTDJLRUZvMDRGQ1REai1WNWVyUkVtbkthRmNFV0poblFxUEkycUVFT0pHaGxRYXRRZFdTRFBUYTB3RGhLSkMyVkxWa2xsclZsQ0XSAcwCQVVfeXFMTnhGM2YwdGVIQnlyM3NUNHJjb2hKdjhDVlJjS2tfU093TWE4UnN1bkNlQUwwZDJXZFRYYm1iUjJ0S3FfdDVIRTJjS21rUlctcmxPV01PSkM1LVNWMVZYMHZQc3ZxcE9Xd0dpaXpMS3doaThiUjZwY2xvTTA3VF8xS1dEVU1zZW00MEx1REMtZEEwMWJIb3lWbjQzREdHYkxSaWlPeGdiR29ObkNoTVp6UWp5Z2xqREJoejJoZFVvVEJxeWhtM0tiV3VmMGluVVV3SnZTbVZ4STQ1TFpzYXUwaHlqS1UtUF9kTlV5X05WZWJCeW1NRFB2YmdGY0ItZjlUaEt3eFhrS0twLXd6bm9NYlFPdDJEZGFKb0JPa1NPdU1PcEZ5eVFaWUhNQld0VW5vdF9jZGpyUUtudnJhWHhGS2FhMHFfcWxpM3B4TkE?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T09:08:00+05:30",
+      "publishers": [
+        "The Times of India"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-32c60518a7",
+      "title": "A Bengaluru real estate broker subscribed to NoBroker for Rs 3,538 to get property leads, company cancell",
+      "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxQQWV1Tm9mZ3dmM05MSXcwTkNOb1l1OGxpb3hEaWdXRm5rZFNTbVRqOHFrcmh2V3RHak9LRno5SkRfUGlyaFdhMnVIem1mODJNSUZIZmxrRVZOOGdLUU5hbXk2T3g3VHJuVVd0QmwxdDB4eHJkS0xQakxlYjBCMWlRcFJfYWlGLXo3U09uRm5KN24tTlB6eThfMXZOX19zZEthUldkVWprS3B5RW1Pb2dHZnJQQkdWTUFfcVIzaU8xVVZkc0dvSGkxUE5Nc3BvUDZvNTNQblIzS3gxWHltYm1yZ2tBQXJsSk53VXJWU3JFWGFsNG5Ta0gtM2hncnBJdnY0aml3SkVfVkZwWHVNX0x6dnY2Z1NPR0JzN2JneE1yVXBBcG5CVGFEVjFlZUtXSFdFcS1UbFpBQ0o0WXB5SERJSjR5VjEyNXN2ck9jazVnbER0MEZJbFpBZmtEVHcyTzYtS2w5UW9hT29janJQcVU0eGNBZlZRcjlsTmJNUkpTOU15bHA1am41QnQtaHMtY2M3TmRsdUQtS0lDd9IBmgNBVV95cUxQQWV1Tm9mZ3dmM05MSXcwTkNOb1l1OGxpb3hEaWdXRm5rZFNTbVRqOHFrcmh2V3RHak9LRno5SkRfUGlyaFdhMnVIem1mODJNSUZIZmxrRVZOOGdLUU5hbXk2T3g3VHJuVVd0QmwxdDB4eHJkS0xQakxlYjBCMWlRcFJfYWlGLXo3U09uRm5KN24tTlB6eThfMXZOX19zZEthUldkVWprS3B5RW1Pb2dHZnJQQkdWTUFfcVIzaU8xVVZkc0dvSGkxUE5Nc3BvUDZvNTNQblIzS3gxWHltYm1yZ2tBQXJsSk53VXJWU3JFWGFsNG5Ta0gtM2hncnBJdnY0aml3SkVfVkZwWHVNX0x6dnY2Z1NPR0JzN2JneE1yVXBBcG5CVGFEVjFlZUtXSFdFcS1UbFpBQ0o0WXB5SERJSjR5VjEyNXN2ck9jazVnbER0MEZJbFpBZmtEVHcyTzYtS2w5UW9hT29janJQcVU0eGNBZlZRcjlsTmJNUkpTOU15bHA1am41QnQtaHMtY2M3TmRsdUQtS0lDdw?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-27T10:40:34+05:30",
+      "publishers": [
+        "The Economic Times"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-56f65724de",
+      "title": "Young voice on eldercare: Why India’s silver generation could be real estate’s next big opportunity",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPNmpYcldWVlFtTmE5cFZyb2gtOThrQzFPaWVhY3h0TGx0RmZWVHlkdVNoaTRzYmd3QUJSSUNqeTgyYzZ6MTFlbi0xdk1WTDRzcDlHWTU3Tm1RdDYxaGljWDlid2hYVmtrQ1B5WFdlbk83ZmNlY2ZPSDd6VDVFV3BTak1JZlFpMHF0X0lJVHllMjA3TmlnT3pvR2hXRUJQUDBKQkxOeVZ6RFlRRVVNYmRGUkY2OG52V2lQdHNhb0RfQ2ZWa1pPYV9DZWJlVmdPY2lBc182NnZ0UUt5RzdhY2x3LWo3LU01VEIxeHRuZTEyaENKTXlkZVRDcmlidFhESl85RDBoNGIwdTB5Z2V5X2pNTmpZdzBIUVdwM2fSAZ8CQVVfeXFMUE5aeUJOaDQ4d2Vwc1djREhZUGhQa2FmOTR6OFFKQnRYZDRULWxrbVZ0Q2k2ZVNrVEtjbUlVSlNxRVFtUmNWNzFQSlJvaUxaVGpJVDVZSTlyLXJoRjBrUGxUZVhubmpPdFp5NzF4UjVGNGNNZ3hPYnZwTE51bFdqMkFSMG42ZGZiNzAzMmlSYURWaW9zMlVObWR4S3NfSmFrUWRueVdRNDBRZXlDZUx6T2c2YVlYWUlQQUdaQ19FNXhkS1BBVE9WaTd0U3JPaDREVTlwSkxlaGxPN2ZUSGJuVEdid3hzQTJXT3hfXy10aERlU2ZfcEFmdnlvcUtsRFJSWlBpcmNlc2dyT2FPZF9odUE4MFV6SjFyVUt5eUU2ZXc?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T05:51:00+05:30",
+      "publishers": [
+        "The Times of India"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-d3e8445bd7",
+      "title": "Sidhu promises affordable housing, canal water and police task force to secure Mohali borders",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQdGRjTDNqMnM3SnlCemdyYTM3M0NQRUJrVXBXTnFncklaSWI0dzVpUXVVeThaaWJXdl84S1czaGtQZzJMbWVac0FKTTdzZXp0QVJDZU0yNTRUeFoza1NoNUNKQ1NSRTFtX1BqSTNrR2xwVnNYZ1FkU05qdUltVzU3RnVHSHVDNjQ4NTU4QVhwZEZaN195RWRJemNncUgxNnJkVVFEamM3c0V5Zlh0TnNYZkdaR2pVcVNiT2hFVTVqbzlJdmlDQ3pmTjFqLXBJQXBFM3dYWHNyLTE2Y0FyNGlJLTVWVVpOa2VWX1dNNE9PRmtHazdhbEd6SWw2TS1iX2vSAYQCQVVfeXFMTllDMG8ySjU1MWxpSFNQODh6RkRzY2ZBcjd1VEQxR1hOejZrWG0yV2pJaTloSXo2b2d0bFVUNEVEVXNHaktwY1NZYnNudWVaQ0NsblZROW1RcG1uZy1fVXNUbzF6ZGN1YVpEa2ZXRC1wTjRBTjBMZ2dfVjBqUXEyYzR5U0Z6eGstLUF0TDUwWUNPdGtPQkdfdmhaTmNDTFNKUFZhT0RZcGV3dEY5MUNvMjZkRGJSY3N2Tjc3WThuRi1vd2xDMVNjSndRbXZqRjY0MHY5WjlGQ1hnU2hDREFKb3dqT0dvdzNIOEZSTWpCMmFqMm9SLWtFbGJUODNHeU5ESTEyTGU?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-26T12:38:48+05:30",
+      "publishers": [
+        "Business Today"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-164e28b18e",
+      "title": "Goa's luxury housing boom loses steam: Villa prices fall 3–5% as unsold inventory piles up",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWHBwcFlSbEtkMjRlTS1BNTdkb2JFSjhGYkxoZ1hCRTN6N3dRWldXVUhHVFdhYXU4OVJsUWpMNTE3T3JiNTRzZUlGc2kySElRdGJkdW5OVmpWUGl2UmdzYjNLY0ZpVXBHM1Q1Sld2S244d2lmTGdiVzNzbVBPX1Fwb0FFVXlSWkIxVXk4enE4WWE1Q1VVZTNZRUFHdGhkakIyWnUzN0dNdEpsTExXeHNaT3VXQUlZMFh6bzJEZUN4ak0xWVNyV1JLMGQzay11U21Qb045MFdrRU5ySTAtLXVrN29ZNHloRzjSAewBQVVfeXFMTkZySGU1aUlaY0hGVFlNTXZYT2pRZ1ZSN2lwYmJBX2pNdDJ1aENoYmJGTXBYRDBvMjRWZDJSRXRteTZfeEZsZm40NDRPX3ZHWHJTanhyR0tIWEJ6NkZiRzV5ZW1LSEFmQ3ZPMi1MX1VpZ0dzVDZFb3R0NGUwaDgxaWxxWHpRM0JGclNjdVZYSFVlRngyT1U1d2s4OU9wbUdHUk1oNW55aTNQMXltaTRobWJ5RUhtVXBlU1VYQ2ROaEwxZEY0YXpzQWRJRWFQNWdoRHJqNXBrNi12NnI1V3JBSHYzWWhrLWFrc00xa1U?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-26T15:59:38+05:30",
+      "publishers": [
+        "The Economic Times"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-f62fd5b518",
+      "title": "JEE, NIT, Oracle Bengaluru job but cannot rent a proper flat vs PG business: Techie feels financially defe",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNcVZMSHpmQ0ptNk5mTHljZzEtVXV6aGFET2pQbnlwUHpZYXdIS1FkNUdWQ2phVWJYNHRTMlhWYVJ3UWZwMkZVWEY5QXdLTWJfaXhMYkxFZmRvakpURXk2ODNvamFEV2F0N0lWeWRHTmpVRWVKN0ZzWHR6dldaZTRYZ2VTZlhOU3FwR3pwb2N2WHI3Z1RRUVhXZlB1TkZVaXJvTGM2U0o4b2xPSzYzQTdPUmMwWHBpZFR3ZlJNek1US3NrenZ4OHQ2b3ZyQ3JNbW9Bd2VZVE1HNDNLd1dkdXRrM1JQeWdsWl96YnR4SllOZ2N1TExSVUxhVDBuX3k3UVFGVU90ZTNiT09jVWE2dWNseU1NNGLSAZoCQVVfeXFMT0wzOXdiTGxDOGcwaENiS3pldE5fUUs1YkJVUlY4SjZPcElZb1lhQTY4S3R1UzhNM3Rkd2QwSXBNRFI4SkhvcEp6QU1FZHVkZWl3RjlscnFvdjY1QUlET3A5SG5PMFBFcG1EU1c3elh0VG5NNzdsQ2ZSUGM4NjhBUmhxWkZIQXZvdnBxaEJyYU9fdGpqcGxnaXpnMzZFTmlJaVhwNUk0eHdycURXeENzX1NBVVdSTl9mQ0FRXzVXZUlGVzYxTGk5cHRaLUJFNnk3QmJFVWpLeVpTcms1SnRXSUdlakxFRG8yMUJRb3ZXZUtOUld1ejJmcmpQeHNWTm5OVVBQVXBHS0xvWXBNcE83VzRlZXRtQVZ6M2NR?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-26T23:46:08+05:30",
+      "publishers": [
+        "The Realty Today"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-0f90010b59",
+      "title": "Godrej Ventures Leases 2.7 Lakh Sq. Ft. Office Space to PTC Software in Pune",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLVlzRWxiMl90SHM4OG8tSWhTMTBJLWZBRzBBUXZ2YjE4b252LWNqV1BRV1FyLXFnN2hVVUg0T29udDVsTnpZVmxqNFIzZG0yM2F6MGFGYTZIc3lTT08zWF9pZmdTYnJ6b3Y3MVRuMWliMzk1bGFYWHRDOTRjTlYxUnp1ZnRXa2RSY1pkTHp5X3pzcmV6YndOQjZYVHVyQk9ZalJXWEtiTDNsUHoxRGI3TjBzR1BNTkE?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-26T13:24:04+05:30",
+      "publishers": [
+        "The Realty Today"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-2a256d921b",
+      "title": "Amgen takes 3.13 lakh sq ft from WeWork India in Hyderabad in ₹464-crore deal",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcFJFcmhtdzR6RHlDTWtJdnU2Y2FPM041TFdfWWpUUVRnQlROVDJOdTRpekR5SG54UnVHcDl4dno1akwxYTYxbDN5NkVRT1VTazh3VEQ5V2pXNk1sMkJBVkJJVFVHQWVZOWNHV01vZS12cUtLZDJITlJWWXBmNjBYNU56ZGs1WWNOc3E3NzUydHMyLW5kb2ZZYmdRaTRkX2p6R0h5cWlVck5NSVBpV3U3OXlYeTU3RndDeVE?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-29T10:25:36+05:30",
+      "publishers": [
+        "Free Press Journal"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-7f77c79640",
+      "title": "Assetz Charts ₹1,200 Crore IPO Roadmap For Q2 2027, Targets New Real Estate Frontiers",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaHhWUElJTFNoSWVNcmhsdEZkdTVzSGtxbE9leS1pU2JndzVsVlh4WnRmeWJqck5aYWZZNzJ1Q25rRE9iUnVyNnFaTUZMRnAzd2R4OG5HcWhhUmxKMDVHUW14S1o1SjBPeU44NjMtRm9pZkxIQVlScGxLa3l2TlVZQkozOGdLUE9sT0pMTEZpdTJDN2I0TDF4WmIwNExJUlRXaG92NzJ0bzNzMmY0TWs5bDFOZzk4RTdnM2loZjlzdS3SAcYBQVVfeXFMTmhIeVFaZnRPUUUwOC1VVi1hbzN2STBYUnpNWGphTk5nU3hGcm1rbWVnOEFpTG5ZZ3paLTd6VXowUTRLSXVwUTVSQmdfc3JWeVg5Y3RhQ1JZdm55bUwyZ3V1RkdBMHZGanM5ZUQwd1R5V21vUjhGN0FLX0VLZWVPRXp1ZWJqOHB6Zk9oRzZuSjBjbUwwZDluR0VZNU5WQ3lyOWpHaXRtdjdFSnk2Q21hUTgzTnhVTDJFSDFSV19CZ2ZnLTBfdnhR?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T16:51:21+05:30",
+      "publishers": [
+        "NDTV Profit"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-5da817a3bd",
+      "title": "Rs 45,000 Rent Today, Rs 3.3 Lakh In 20 Years? Bengaluru Reddit User Discuss Renting Over Buying",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdnV4ZlRFNGEzV0swUFRmRHQ3U1IyRFFpNXhkc0djeThKakJRR2k3QzgyR2NDY1prMURRd3ZHbThRUGh0VkRVZFJfLXNKNEI2ZndlN3VtTkpwck1nTUxVek91RWM0R203Ylg0YTBBUC1yMWx0eDNsU0lBY1lpS3dESm5QR28zemxVbG5tZEU3ajRkR2NmQ01rdVlOeDc2Z0RwUkgzVHE4cHdLZjlEbXZldFBqWDlsZ1hybTRMY3JSTGtRM0d4Z3lmVUtjM1VSLTdWaXkyQ2p3?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-29T11:51:07+05:30",
+      "publishers": [
+        "The CSR Journal"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-a8ae961632",
+      "title": "Bengaluru and Hyderabad Top India’s Office Leasing Market in 2026",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTUl1bmRyRWc3RV9TUkxsTHE0Q0lLRVI2X3VmZkxXVk00OFRrR0VQZkUzdEF5RW02bmlCcUxaQ29BTExHZTRRMm03OGRUU2JFUl9VN3VNWUdfd1RKZTlxemgzejZZOUFQVVpSSkxxLVpLZ0VnQl94Yks0cHdOaXpvWTJ4c1lFZE5H?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-26T19:35:10+05:30",
+      "publishers": [
+        "The Manila Times"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-113f2f2e51",
+      "title": "Updated Water Purifier Rents in Bangalore for Cauvery, Borewell and Tanker Supply: Rentomojo's Nirapure UV+UF at ₹292 a Month, DriftGo Seven-Stage RO at ₹391 and DriftPro at ₹419 in 2026",
+      "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQRHBHcVk0REdMdUZjZGJid1dSTXRBZmVWckxfMTNFVkc4T2dlQmtCWkNqb0RlWFV2ZF9VMG9XcmxrWDBfNWloekxFSnZ4R3VNanRPQTBvZXN3Q013NFZRN01rUW13LUFQeDNrQW1sM1p6dF9KS1E2THRUaWJxWDZqTGhLbWNzbTBLX3JVYUVIcTFVdm9iM2tsaXZfbUVxUUZpSjBXby1CdVRHWVpEXzJUSjZKQUh0ZGFpekdSbVBLaGJXZ2FEdDRPVVdiZkI3QkMyRnFYOC1FeW9Xb0xyZlFwZW5pSHFnc1pMbEFaa3ZpWExyalpBLU9KTVJmRWtfbkQwdW5yYTR2cURmVlJReWhIeVdrVU9QanJZSGJOMEttMXhhaDctQ1QydW1xdFFITFM1aWF5VGtwRTJ4YXpydjJ4U0g0UV81U2lvdlZyX2Nfd1AwdWJzVDU3bEtyNVZmS3VNMFkxYkN1N3RZLVFZ0gHyAkFVX3lxTE9xQkRManlmYjdRVFNYNjJsRU9fOEpDc24tLWtPaWkyTnFfMzVvOVc4RERYTmZPS1RqdWFMckJYb0o0ZjVvaV9MZ09VVFd3enZrQ1FMN0NvX3RGUUp5OWJRaURrcmJ0eW41ckY5N2pkRnNQaHREYzJUVFJ0TElBLWVqMFN5X2QzS1J3dy1ZaVFFYlZVbTZ0OFQ5Mm40NUtqOVNrNXU5cE5SZEdBcldNZzZWdTFKcW5IaWlaYkxRbDFaQW5iRkdVRHQ1M0xhWnViNnZ5c2dpaHhCM2E5a0pLenBjekNrTm5MbWhuSm9PX09uaFpuQ19ndjR2Ui1uMllfYjZ3SHhMblJCSlNJbE1sVnBVZHU2SFlxQ1dwQ3NUTHFqRTBWVGVQMk9Qeld2Q1lJMXZWMHJzeEZHb2xQS2xVV1BIbjNFN0ViZE1QYzhwekpaREY5V1B0MTNxVXVqd0NuUzhUTC1WbG9ybkxBQzNrNHFObVE?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-26T16:15:01+05:30",
+      "publishers": [
+        "NYOOOZ"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-71c98a94fe",
+      "title": "Police arrest Bengaluru man accused of assaulting student after rental inquiry",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQN19ZUlpFdkhUNzVPdjFWRm5KOE5HemNLWFpxOF9ZWmtXZ0lSZHRUS3BMZ19XcjhrNnlfa1VlRWdoRDJ1QjloUVJBcHpXcDltUXo5WW0yU1RhRTJXR2N3NTNtYWZtQmpxMTJ1ZHVCNnQ3TFMwajBmLU9mOU1ydXd2X3ZWcWZzOXdZWXhsLU92Z0U5Rjg4WldKREdpVXFHQ3RyaFgwRzN2dw?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T10:24:17+05:30",
+      "publishers": [
+        "Construction Week India"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-797e6357cb",
+      "title": "India’s rental market sees premium segment expand in Q2 FY26: Report",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNnNRYXlERjhHT2E0OV9ya09oMTZSa3k0Y2lTWEx1ZTl5TXk3eHBmNnl2VnNvaTZvcTMtaW90WWFPZkhzNUtYTjIxdmx3bXFzMjBIRUZOa0pCTWNjV0Y5NnFjeXVvZ0Y5TzNBelpKQ3lYYWo3Q3JlZlo3ek9oTkFVNElFbWRJTW1jRTBvMG1aMlJLT1ZVSFZyUE4zVHdiVXgxTk5hNzd2N29YSlI2NW04NnlCRQ?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T16:25:17+05:30",
+      "publishers": [
+        "The Economic Times"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-c3938bc25f",
+      "title": "US pharmacist bought his first house at 23, lived with parents rent-free for five years; quit his job at 3",
+      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOZjNyVjZjUDd4UENBcmExWHNZTm11UjdseUl5M0tvSzRNZUtPZmExR0dJOFg4S2F4VlpWclA3ZEFDQldyMjgxSnY3eV9BOXcxa1BkSzFNTWhQdzlTMlM4clVqeTM0YWs0WmhuS05kbjVKUWVsVXhpTzVjdmFtTUplVWs5V1p1cGJtR0lyX0NuanJkeV9GMWR6VUtBMW1uYTBJa1pEQzhaV2owNUMtN3ZVS2d3SXdSZ3lMOVVWU2liRXYxZnFtX2JpdS01SDZpZjR6T2tTUGoydmtEWmxVcFBsZzBpcEVpUUlPMjcycVRyandkX2FGVzd6enN5QmRBMzl5R1pFZXdfZVMzVDlrT2NKV0NILVYtSEdXS20ycDBNQWRqcWpndVZUNGRQdUZOWnNvTEtjTkwtX2djb1FNaV9keTZUa9IByAJBVV95cUxPZVhhZVNBU2s5eXRGVG9jdnRwR01ZSnU4Q0h1NVNyVldObDFWUFFnUkZGY3E2WnVqOWxnQl9DUk5KcjlRUUJhWTE0Q2hDZlpRYmtkWlFPa0MybG96T1VyaENjNERKMjYzYXVQM1h1dlpJcWNyM3FwOGRuNE50V0ZfS2FCRFRHNVh3THprNnFWalpFZ0JjSnNYQzBGTWJhUURrNXVDRG4xaHd3MTJfOEgtOEdER1R1R3ZCSnYyeEFBYk1ldHhQODMtMXVfREVtWm42R09IdExMdDUtdGZBVU13bFp1c3B2ZmlITjRsYVdLeVFYRWVSU2k2TFRKdjFWazZPRmNkTFZzVGVlLXRFaUh0UlBjR05BTjBSVWJwS1ZkVlU2UHhrNlgzb0dNUXpaV2huT085N2lNRURCZ1VLcmszalVZa1ZLYXow?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-26T18:58:24+05:30",
+      "publishers": [
+        "The Economic Times"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-8db98cd0ca",
+      "title": "Ankur Warikoo, wife Ruchi reveal 5 unusual money decisions: No property investment, rented car and more",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNclZFVVFnY2laamUzaTZtS2JKWVZyVEJ3UmRoSDM5bmNXN281Tm1heHkyM2Vub0ZLM05qcVlyMlZMdlhQVkNnYTYtUG01VktQOW9zMGd5MWVoNFBWLUROYml3ejVvSGM1ZWE0Y3hKcHNaQjF4Vnd0UkxPRDRheTB6MF9iREs1NFJXeDZtZGlKaE5PeDFEZmFQNW43M1BuRktLTWR0NURqM3dTc2c3aDU0TUd3cm5QUkVFRU45dlFSZjZPSTZVOW03QmNwMzBrVkJRSURtamVuU29PRHZXMTdUQ1hicjNZTUJ3RkhaY0lGMWU4U3lzaXA2ZUlZMHdXVi0yQ0hFZVpsU3RXVU3SAZACQVVfeXFMT2ZqQngwZFFOTU9HVGRPa2pwUTF4c01qbnBvWDdlNUNCTEZNUVNvMnAwY3BaNXpsS3JkVmtoUXU3ZEttTk1Wa0NrRFhDbVRTZndxV0pfVlltUGRHbmtyek9sT3RnaE9VZkFNeTFRZ2tPUXlHT3h0MV9MRVR5S0dYejl6ZHRyd1JQR1hNX0dSNDhOR1g4Sk5RQ3JRdDRqTHQzOExqTURmSmZPcm9sT2MtankxY0VCN3AydTV1alZzbzlsbzE1cHJsRWt0NXRacWJnOFFWVmhwRjhSWFhVY1Y3aWFrd241T2pmUU02Rmt6VkRUVi12a3UwSm1ELU5IWHFZeWdhY1hxRC1TVEVYcFQ3XzY?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-26T12:41:06+05:30",
+      "publishers": [
+        "News18"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-665ace0a1f",
+      "title": "Tenant Says Gym And Pool Were Reasons For Paying Higher Rent, But Society Denies Access: ‘Being Treated Dif",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcmZ3b1ZLYUNKRnYwSTJkSzhwdkllXzRMNGNmSDB2M0pfeHpuWml4TkVvUEZzSk1QNk9jS2dJU291WUdmNm1HcVJQWi1TeGlNUTlHNkJuYjQwbVZ2WXJ5TGZVN3pwbENCbTAzdFBLdGNxRlA1amFPT1c2MUxnWjc0eGpRMW5sZWlzbjQ5REd3TTN5NXNoNWFtRl9xNDhncFBBMktGZnpXdnZQbVlJVkJJdndvN0hxaHZlOEtOblJGTW1JdGppUTJoZXV6UzdJNTFQd0pYeU5kenU3NHZFbFgtdDd5Vm9CclZkRG9TeFNDSFhkYTV3c1hCQdIB-AFBVV95cUxOcmZ3b1ZLYUNKRnYwSTJkSzhwdkllXzRMNGNmSDB2M0pfeHpuWml4TkVvUEZzSk1QNk9jS2dJU291WUdmNm1HcVJQWi1TeGlNUTlHNkJuYjQwbVZ2WXJ5TGZVN3pwbENCbTAzdFBLdGNxRlA1amFPT1c2MUxnWjc0eGpRMW5sZWlzbjQ5REd3TTN5NXNoNWFtRl9xNDhncFBBMktGZnpXdnZQbVlJVkJJdndvN0hxaHZlOEtOblJGTW1JdGppUTJoZXV6UzdJNTFQd0pYeU5kenU3NHZFbFgtdDd5Vm9CclZkRG9TeFNDSFhkYTV3c1hCQQ?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T11:25:07+05:30",
+      "publishers": [
+        "Inventiva"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-4697746f5b",
+      "title": "Top 10 Best Rental Property Management Companies In India In 2027",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYVQzalMyQmpHMnZ6WU5sOFo0cGYwTkZXWE1VM3dXVUU1S0ZfdnNtN2EtR09tTERWTHNWQjVWTllNdklGYk4xcXRPTkhLMmk4SVIzNWdOWVJVTVlxVmtQNmU2dmxkUU16eEVRSXROVXZvWWVHUDNWeXdDRUJ3MWhUUFpmSy05YXEyUTRkWWphc3hJcHNWcmNsSU51T1c5RE15VmFR?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T10:35:56+05:30",
+      "publishers": [
+        "Inventiva"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-db4298eb1e",
+      "title": "Top 10 Best Real Estate Technology Companies In India In 2027",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLUdWSTg2eWZrUGoxTFEwVThicUMwZUw5WHdQc2NCbUt5bzl0bkhSeldWVGFWWXV3ZEZ0YnE1eGdEeTZOdnRHTUlXZkZxMVVmejZPNVhNREhfU1VWRnU1VVFBcGJxUFVRdVI0TGhQQ09NODhabkZfZEF4WWFkdW9neGpfZkZhLUpCRTJIdkUxUHN2NFlFN3ZvVHNMMkRidw?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-28T23:19:51+05:30",
+      "publishers": [
+        "Inventiva"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-09e488823f",
+      "title": "Top 10 Best Furniture Rental Companies In India In 2027",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORkxzT3BHdl9ZenJNSUVIeURXYjVRc0o5NVZuaEJnUzNWYnVpM2dabUFOQmsyTFdSdHd4VzZNVTM3OVRlYnpNamJWV3lsMXI0VUNXTVp3ZkJaeTRYUnlscUtBWXZKazMxc01MWTNLNzBTbVRITi1GR3VUenJIc0FHMlVFbEdsSzZQUmlxcXR3S08zRjM4cFE?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-27T00:00:00+05:30",
+      "publishers": [
+        "PropNewsTime"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-7409856a4a",
+      "title": "Eat Repeat India opens 1,00,000 sq ft PHI – The Brewery on Kanakapura Main Road, Bengaluru",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZEZjemhZaG9hWUJFYlQtMVB3QUtxamcxdmVHS2g4U2J4X1hKd0lheG1iV2FZb0p6ZGFzcUd6ZjZ5a3NGRFVkeVc4WWlkdUtZOFE2eEdieXhXTFdQMXdkY0Jvd255LVlMQ2FSVm5aVUlwRE9naUE5bWZjR2N6YW1OTmFmamR5QW5VQ3g4UTNRbG5scnZieUZvT3pYUHhEQWpldnlZOFg3cDdsLUU3cHYyN0ZOd29PVkxBdGF1emtQWlZkMHFTeFdWX1hjN2NyZUNGVGVFTjBB?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-29T00:15:14+05:30",
+      "publishers": [
+        "TrackTollywood"
+      ],
+      "regions": [
+        "unmapped"
+      ],
+      "stale_flags": [],
+      "story_id": "S-0cec4e7f82",
+      "title": "Top Theatres by Box Office Collection: 28 Dec 2026 (Monday)",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE96NUFNUFBDVURpblA4d1pzaFliN3dJYzc5Uk9pdFJPRl8xTFk0LWVTWFYycnFuSi11YWJXYVFOdmRkUk5RY3doZXdUbkx1TUc5SVZzYmxRVndWUEJmMkRSQzF5d21qOWNKVkpzSTFuTGdDZFNaOFZuTDNYQWpSdw?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-26T13:10:48+05:30",
+      "publishers": [
+        "ZigWheels.com"
+      ],
+      "regions": [
+        "west"
+      ],
+      "stale_flags": [],
+      "story_id": "S-83cefb586e",
+      "title": "Hero Pleasure Plus On Road Price Nelamangala Dec 2026 - ₹90,238",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZmY3elJYSVlIaXpPSDlTZzlEUlZ4NzdvY1VETEtMa0puYnI3N2Jrd0V5RnZYWE5yb2lXOGlqdTJZVV9tdGwweVpJQ3VfSm1nUDlSd09WdXdPVzB0WVBjR2hlT2xuYi1xbXhxY3QyWUV0Nm9wN3pDekhmNXd4VmFLa3Ywdw?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-26T14:14:52+05:30",
+      "publishers": [
+        "ZigWheels.com"
+      ],
+      "regions": [
+        "west"
+      ],
+      "stale_flags": [],
+      "story_id": "S-3f91397aaf",
+      "title": "TVS Jupiter 125 On Road Price Nelamangala Dec 2026 - ₹95,965",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40N0F3QUpBd3F2UVhuZG9WV1R2TlJ3c0VnZjUtMnM2b19iWkQ2MEhjRExFWXJEa0FURzBGRGVQczlQOVBidV9mWVl3cTlhTEd6ZHVDQUtIWUVqM3drZk14ZTZTTkQ0eFZxa19MM3oyV1BocnlZUmRIZk1oWUJGWGc?oc=5"
+    },
+    {
+      "novelty": "new",
+      "published_at": "2026-12-26T13:12:19+05:30",
+      "publishers": [
+        "ZigWheels.com"
+      ],
+      "regions": [
+        "west"
+      ],
+      "stale_flags": [],
+      "story_id": "S-cca8755246",
+      "title": "Hero Xoom 110 On Road Price Nelamangala Dec 2026 - ₹96,525",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ERVFUcFJuZF91NUprR2pabXctel92TUtLS3ExejJrb0ZXWHFoajdxa25MYjc1Qzg5Slg2X3FiWE5SbWRELWl1enhOSGVyazBqS3dCX3ZONHNoOC1kSzk2MVBFU0VpZFJpa2EwNWVXQ3FsanNFWWNjMUhxMlM?oc=5"
+    }
+  ],
+  "unavailable": []
+}
